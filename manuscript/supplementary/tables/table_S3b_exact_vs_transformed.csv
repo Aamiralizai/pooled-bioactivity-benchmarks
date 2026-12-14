@@ -1,0 +1,10 @@
+dataset,grouping,pooled,AUC_W,AUC_B,f_within,f_between,max_reconstruction_residual
+26-organism panel,"study (arbitrary first document, as in c04)",0.79822,0.61217,0.79942,0.01212,0.98788,1.11e-16
+26-organism panel,study (pair-level sharing),0.79822,0.65563,0.79953,0.01501,0.98499,1.11e-16
+26-organism panel,study (single-study compounds only),0.78304,0.60744,0.78483,0.01579,0.98421,1.11e-16
+26-organism panel,study x Murcko scaffold (series proxy),0.79822,0.59376,0.79851,0.00145,0.99855,1.11e-16
+CN-MIC,"study (arbitrary first document, as in c04)",0.78213,0.61226,0.78325,0.00648,0.99352,2.22e-16
+CN-MIC,study (pair-level sharing),0.78213,0.6451,0.78321,0.00777,0.99223,1.11e-16
+CN-MIC,study (single-study compounds only),0.78005,0.60552,0.78124,0.0067,0.9933,1.11e-16
+CN-MIC,study x Murcko scaffold (series proxy),0.78213,0.58991,0.78242,0.00149,0.99851,1.11e-16
+26-organism panel,transformed-score diagnostic: AUC on group-mean / group-centred scores,0.79822,0.58446,0.79624,,,

@@ -1,0 +1,13 @@
+split,arm,roc_auc
+temporal >2022,"LightGBM, target only",0.5
+temporal >2022,"L2 logistic, target only",0.3123
+temporal >2022,"ExtraTrees, target only",0.3344
+temporal >2022,"LightGBM + pool, w=400",0.5237
+temporal >2022,"LightGBM + pool, rho=0.8",0.5162
+temporal >2022,"ExtraTrees + pool, rho=0.8",0.5257
+temporal >2023,"LightGBM, target only",0.2512
+temporal >2023,"L2 logistic, target only",0.5786
+temporal >2023,"ExtraTrees, target only",0.5618
+temporal >2023,"LightGBM + pool, w=400",0.7881
+temporal >2023,"LightGBM + pool, rho=0.8",0.7676
+temporal >2023,"ExtraTrees + pool, rho=0.8",0.8613

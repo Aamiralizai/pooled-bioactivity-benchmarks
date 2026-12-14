@@ -1,0 +1,7 @@
+arm,mean_roc_auc,sd
+"LightGBM, target only",0.3406,0.1304
+"L2 logistic, target only",0.4107,0.1342
+"ExtraTrees, target only",0.3681,0.1278
+"LightGBM + pool, w=400",0.5847,0.2287
+"LightGBM + pool, rho=0.8",0.5911,0.2289
+"ExtraTrees + pool, rho=0.8",0.5724,0.2135

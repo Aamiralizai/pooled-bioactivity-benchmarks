@@ -1,0 +1,15 @@
+model,pooled,rank_pooled,within_study,rank_within,rank_shift,within_series,between_study
+ExtraTrees[min_samples_leaf=1],0.78918,1,0.64199,7,-6,0.58483,0.79031
+RandomForest[min_samples_leaf=2],0.78788,2,0.65292,3,-1,0.59886,0.78893
+ExtraTrees[min_samples_leaf=4],0.78149,3,0.63511,8,-5,0.57032,0.78263
+"XGBoost[max_depth=4,learning_rate=0.05]",0.77489,4,0.64313,6,-2,0.61689,0.77588
+"XGBoost[max_depth=6,learning_rate=0.05]",0.7745,5,0.65262,4,1,0.61629,0.77542
+"LightGBM[num_leaves=63,learning_rate=0.05]",0.77186,6,0.65604,2,4,0.61649,0.77273
+"LightGBM[num_leaves=15,learning_rate=0.02,reg_lambda=10.0]",0.77025,7,0.65678,1,6,0.61552,0.77112
+"XGBoost[max_depth=3,learning_rate=0.02,reg_lambda=10.0]",0.76823,8,0.62567,9,-1,0.58768,0.76932
+"LightGBM[num_leaves=31,learning_rate=0.05]",0.76764,9,0.6485,5,4,0.622,0.76853
+"MLP[hidden_layer_sizes=(256, 64),alpha=0.0001]",0.74429,10,0.61614,10,0,0.5851,0.74528
+Logistic[C=0.01],0.71542,11,0.59385,12,-1,0.56604,0.71634
+"MLP[hidden_layer_sizes=(512,),alpha=0.001]",0.71328,12,0.61043,11,1,0.57674,0.71406
+Logistic[C=0.05],0.68668,13,0.58452,13,0,0.56371,0.68746
+Logistic[C=0.5],0.65552,14,0.57254,14,0,0.55346,0.65618

@@ -1,0 +1,23 @@
+{
+ "cut_nm": 100.0,
+ "n_measurements": 109915,
+ "n_censored_seen": 16795,
+ "n_censored_decisive_retained": 16616,
+ "n_censored_dropped": 141,
+ "endpoint_mix": {
+  "IC50 (nM)": 57575,
+  "Ki (nM)": 49914,
+  "Kd (nM)": 2426
+ },
+ "relation_mix": {
+  "=": 93299,
+  ">": 16265,
+  "<": 351
+ },
+ "n_targets": 20,
+ "n_pairs": 17429,
+ "n_compounds": 14094,
+ "n_pmids": 788,
+ "min_cpd": 400,
+ "min_doc": 30
+}

@@ -1,0 +1,60 @@
+{
+ "n_sources": 142,
+ "total_live_assays": 1982401,
+ "chembl_assays": 1953598,
+ "bindingdb_assays": 15866,
+ "ours_assays": 1969464,
+ "ours_frac": 0.99347,
+ "other_assays": 12937,
+ "other_frac": 0.00653,
+ "top_other": [
+  {
+   "source": "IUPHAR/BPS Guide to PHARMACOLOGY",
+   "live_assays": 1917,
+   "linked_substances": 6887,
+   "substances_per_assay": 3.6
+  },
+  {
+   "source": "National Center for Advancing Translational Sciences (NCATS)",
+   "live_assays": 1843,
+   "linked_substances": 834670,
+   "substances_per_assay": 452.9
+  },
+  {
+   "source": "The Scripps Research Institute Molecular Screening Center",
+   "live_assays": 1638,
+   "linked_substances": 1066340,
+   "substances_per_assay": 651.0
+  },
+  {
+   "source": "EPA ToxCast",
+   "live_assays": 1536,
+   "linked_substances": 47950,
+   "substances_per_assay": 31.2
+  },
+  {
+   "source": "Broad Institute",
+   "live_assays": 1326,
+   "linked_substances": 596338,
+   "substances_per_assay": 449.7
+  },
+  {
+   "source": "Sanford-Burnham Center for Chemical Genomics",
+   "live_assays": 1029,
+   "linked_substances": 464359,
+   "substances_per_assay": 451.3
+  },
+  {
+   "source": "NMMLSC",
+   "live_assays": 493,
+   "linked_substances": 388794,
+   "substances_per_assay": 788.6
+  },
+  {
+   "source": "Molecular Pharmacology Branch, DTP, NCI",
+   "live_assays": 323,
+   "linked_substances": 979,
+   "substances_per_assay": 3.0
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+species,compounds,documents,pos_rate,kappa_diff_doc,n_diff_doc,reliable
+Trichophyton rubrum,2335,169,0.392,0.585,131,yes
+Cryptococcus neoformans,8683,557,0.383,0.526,931,yes
+Candida albicans,24003,1921,0.227,0.456,2301,yes
+Candida parapsilosis,5182,380,0.397,0.399,278,yes
+Pichia kudriavzevii,3897,346,0.357,0.373,222,yes
+Candida dubliniensis,80,19,0.475,0.333,6,NO
+Candidozyma auris,202,29,0.475,0.333,9,NO
+Candida tropicalis,5239,374,0.393,0.273,329,yes
+Nakaseomyces glabratus,4111,396,0.413,0.264,283,yes
+Sporothrix schenckii,783,53,0.149,0.228,46,weak
+Microsporum canis,516,42,0.329,0.138,21,NO
+Aspergillus niger,5925,488,0.086,0.083,285,yes
+Aspergillus fumigatus,8316,603,0.174,0.003,423,yes
+Aspergillus flavus,3958,302,0.093,-0.03,149,yes
+Fusarium oxysporum,840,98,0.123,-0.051,44,weak
+Saccharomyces cerevisiae,2772,275,0.124,-0.074,202,yes
+Fusarium solani,399,49,0.083,-0.099,36,NO
+Aspergillus terreus,260,39,0.285,-0.154,17,NO
+Epidermophyton floccosum,321,32,0.255,-0.447,20,NO
+Trichophyton mentagrophytes,2118,192,0.117,-0.652,120,yes
+Talaromyces marneffei,492,36,0.03,-1.155,8,NO

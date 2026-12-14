@@ -1,0 +1,50 @@
+{
+  "means": {
+    "lgb_target": {
+      "mean": 0.6939985742978876,
+      "sd": 0.0921217800420086
+    },
+    "lgb_pooled": {
+      "mean": 0.7824532578985034,
+      "sd": 0.07450330984656807
+    },
+    "logit_target": {
+      "mean": 0.8513679540082905,
+      "sd": 0.07357782192934381
+    },
+    "logit_pooled": {
+      "mean": 0.7601811865921554,
+      "sd": 0.07770388772649961
+    }
+  },
+  "logit_target_minus_lgb_pooled": {
+    "delta": 0.06891469610978704,
+    "p": 0.064453125,
+    "wins": 8,
+    "n": 10
+  },
+  "logit_target_minus_lgb_target": {
+    "delta": 0.15736937971040282,
+    "p": 0.00390625,
+    "wins": 9,
+    "n": 10
+  },
+  "lgb_pooled_minus_lgb_target": {
+    "delta": 0.0884546836006158,
+    "p": 0.01953125,
+    "wins": 8,
+    "n": 10
+  },
+  "logit_target_minus_logit_pooled": {
+    "delta": 0.09118676741613516,
+    "p": 0.064453125,
+    "wins": 8,
+    "n": 10
+  },
+  "logit_pooled_minus_lgb_pooled": {
+    "delta": -0.022272071306348118,
+    "p": 0.375,
+    "wins": 4,
+    "n": 10
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "doc_type_counts": {
+  "PUBLICATION": 8714,
+  "DATASET": 43,
+  "PATENT": 12
+ },
+ "cn_mic": {
+  "auc_w_all": 0.645103512503321,
+  "auc_w_article": 0.6374401546987156,
+  "auc_w_deposit": 0.6724343546390694,
+  "nonarticle_pair_share": 0.2636693371597114,
+  "shift_article_minus_all": -0.007663357804605364
+ },
+ "panel": {
+  "auc_w_all": 0.6556333116143328,
+  "auc_w_article": 0.6557981467863867,
+  "auc_w_deposit": 0.7622100854339567,
+  "nonarticle_pair_share": 0.5237627528458247,
+  "shift_article_minus_all": 0.00016483517205390097
+ }
+}

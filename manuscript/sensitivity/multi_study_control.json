@@ -1,0 +1,37 @@
+{
+ "all test compounds": {
+  "folds": 10.0,
+  "compounds": 2578.8,
+  "active_frac": 0.3865,
+  "pooled": 0.7821,
+  "AUC_W": 0.6451,
+  "AUC_B": 0.7832,
+  "f_B": 0.9922,
+  "within_pairs": 12544.5,
+  "gap": 0.1381
+ },
+ "single-study compounds": {
+  "folds": 10.0,
+  "compounds": 2491.1,
+  "active_frac": 0.3783,
+  "pooled": 0.7801,
+  "AUC_W": 0.6055,
+  "AUC_B": 0.7812,
+  "f_B": 0.9933,
+  "within_pairs": 9997.8,
+  "gap": 0.1757
+ },
+ "multi-study compounds": {
+  "folds": 10.0,
+  "compounds": 87.7,
+  "active_frac": 0.6229,
+  "pooled": 0.8449,
+  "AUC_W": 0.8937,
+  "AUC_B": 0.8416,
+  "f_B": 0.9352,
+  "within_pairs": 121.4,
+  "gap": -0.0521
+ },
+ "n_single": 8531,
+ "n_multi": 152
+}

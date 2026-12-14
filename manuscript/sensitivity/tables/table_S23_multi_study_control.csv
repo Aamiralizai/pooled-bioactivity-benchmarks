@@ -1,0 +1,4 @@
+subset,folds,compounds,active_frac,pooled,AUC_W,AUC_B,f_B,gap,gap_positive_folds
+all test compounds,10,2578.8,0.3865,0.7821,0.6451,0.7832,0.9922,0.1381,10 of 10
+single-study compounds,10,2491.1,0.3783,0.7801,0.6055,0.7812,0.9933,0.1757,10 of 10
+multi-study compounds,10,87.7,0.6229,0.8449,0.8937,0.8416,0.9352,-0.0521,3 of 10

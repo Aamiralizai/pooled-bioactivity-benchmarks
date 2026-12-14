@@ -1,0 +1,16 @@
+source,category,live_assays,frac_of_assays,linked_substances,substances_per_assay
+ChEMBL,"Literature Extracted, Other",1953598,0.98547,1912069,1.0
+BindingDB,Literature Extracted,15866,0.008,727526,45.9
+IUPHAR/BPS Guide to PHARMACOLOGY,Literature Extracted,1917,0.00097,6887,3.6
+National Center for Advancing Translational Sciences (NCATS),"MLSCN Assay Provider, Molecular Libraries Probe Production Centers Network, Molecular Libraries Screening Center Network, Other",1843,0.00093,834670,452.9
+The Scripps Research Institute Molecular Screening Center,"MLPCN Assay Provider, MLSCN Assay Provider, Molecular Libraries Probe Production Centers Network, Molecular Libraries Screening Center Network, Other",1638,0.00083,1066340,651.0
+EPA ToxCast,,1536,0.00077,47950,31.2
+Broad Institute,"Assay Vendor, MLPCN Assay Provider, MLSCN Assay Provider, Molecular Libraries Probe Production Centers Network, Other",1326,0.00067,596338,449.7
+Sanford-Burnham Center for Chemical Genomics,"MLPCN Assay Provider, Molecular Libraries Probe Production Centers Network, Molecular Libraries Screening Center Network, Other",1029,0.00052,464359,451.3
+NMMLSC,"MLPCN Assay Provider, Molecular Libraries Probe Production Centers Network, Molecular Libraries Screening Center Network",493,0.00025,388794,788.6
+"Molecular Pharmacology Branch, DTP, NCI",Other,323,0.00016,979,3.0
+Southern Research Specialized Biocontainment Screening Center,Molecular Libraries Probe Production Centers Network,308,0.00016,366774,1190.8
+DTP/NCI,Other,305,0.00015,262768,861.5
+Tox21,Other,269,0.00014,14406,53.6
+Pistoia Alliance DataFAIRy Bioassay Pilot,Other,245,0.00012,8,0.0
+Johns Hopkins Ion Channel Center,"MLPCN Assay Provider, Molecular Libraries Probe Production Centers Network, Molecular Libraries Screening Center Network",245,0.00012,354331,1446.2

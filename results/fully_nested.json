@@ -1,0 +1,38 @@
+{
+  "n_folds": 10,
+  "nested_target": 0.8216763012630753,
+  "nested_pooled": 0.787672540035552,
+  "delta": -0.03400376122752326,
+  "ci_low": -0.08427080745954794,
+  "ci_high": 0.016946932233319566,
+  "p": 0.275390625,
+  "wins": 4,
+  "ref": {
+    "nested_target": 0.8216763012630753,
+    "nested_pooled": 0.787672540035552,
+    "ref_logit_target": 0.8513679540082905,
+    "ref_lgb_target": 0.6939985742978876,
+    "ref_lgb_pooled_w400": 0.7903814134867575
+  },
+  "best_target_cfg": {
+    "ExtraTrees[min_samples_leaf=1]": 4,
+    "ExtraTrees[min_samples_leaf=4]": 3,
+    "XGBoost[max_depth=3,learning_rate=0.05]": 1,
+    "Logistic[C=0.05]": 1,
+    "MLP[hidden_layer_sizes=(256, 64),alpha=0.0001]": 1
+  },
+  "best_pooled_cfg": {
+    "MLP[hidden_layer_sizes=(256, 64),alpha=0.0001]": 4,
+    "XGBoost[max_depth=3,learning_rate=0.05]": 2,
+    "LightGBM[num_leaves=15,learning_rate=0.05]": 2,
+    "Logistic[C=0.005]": 1,
+    "XGBoost[max_depth=6,learning_rate=0.05]": 1
+  },
+  "best_rho_per_family": {
+    "ExtraTrees": 0.8,
+    "LightGBM": 0.8,
+    "Logistic": 0.8,
+    "MLP": 0.8,
+    "XGBoost": 0.8
+  }
+}

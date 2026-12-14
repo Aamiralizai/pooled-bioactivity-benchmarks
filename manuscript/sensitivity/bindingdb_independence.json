@@ -1,0 +1,47 @@
+[
+ {
+  "max_pairwise_overlap": "none",
+  "targets": 20,
+  "mean_drop": 0.0836,
+  "drop_positive": "17 of 20",
+  "mean_gap": 0.1214,
+  "gap_positive": "18 of 20",
+  "gap_p": 0.00013
+ },
+ {
+  "max_pairwise_overlap": "0.50",
+  "targets": 16,
+  "mean_drop": 0.0873,
+  "drop_positive": "14 of 16",
+  "mean_gap": 0.1126,
+  "gap_positive": "14 of 16",
+  "gap_p": 0.0017
+ },
+ {
+  "max_pairwise_overlap": "0.25",
+  "targets": 15,
+  "mean_drop": 0.09,
+  "drop_positive": "13 of 15",
+  "mean_gap": 0.1137,
+  "gap_positive": "13 of 15",
+  "gap_p": 0.0026
+ },
+ {
+  "max_pairwise_overlap": "0.10",
+  "targets": 12,
+  "mean_drop": 0.1012,
+  "drop_positive": "11 of 12",
+  "mean_gap": 0.0996,
+  "gap_positive": "10 of 12",
+  "gap_p": 0.021
+ },
+ {
+  "max_pairwise_overlap": "0.05",
+  "targets": 11,
+  "mean_drop": 0.111,
+  "drop_positive": "11 of 11",
+  "mean_gap": 0.0881,
+  "gap_positive": "9 of 11",
+  "gap_p": 0.042
+ }
+]

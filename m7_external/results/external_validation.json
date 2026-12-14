@@ -1,0 +1,79 @@
+{
+  "doc_disjoint": {
+    "LightGBM, target only": {
+      "mean": 0.34058459955199005,
+      "sd": 0.13037101746360874
+    },
+    "L2 logistic, target only": {
+      "mean": 0.4107309540887463,
+      "sd": 0.13418552488595795
+    },
+    "ExtraTrees, target only": {
+      "mean": 0.36811777022112274,
+      "sd": 0.12781022913790047
+    },
+    "LightGBM + pool, w=400": {
+      "mean": 0.5847045366529849,
+      "sd": 0.22871404824882965
+    },
+    "LightGBM + pool, rho=0.8": {
+      "mean": 0.5910864347024757,
+      "sd": 0.2289121057624026
+    },
+    "ExtraTrees + pool, rho=0.8": {
+      "mean": 0.5724322253712749,
+      "sd": 0.21350166326485734
+    }
+  },
+  "contrasts": {
+    "LightGBM + pool, w=400 - LightGBM, target only": {
+      "delta": 0.24411993710099497,
+      "p": 0.01611328125,
+      "wins": 10,
+      "n": 12
+    },
+    "ExtraTrees, target only - LightGBM, target only": {
+      "delta": 0.027533170669132762,
+      "p": 0.67724609375,
+      "wins": 7,
+      "n": 12
+    },
+    "ExtraTrees, target only - LightGBM + pool, w=400": {
+      "delta": -0.21658676643186217,
+      "p": 0.0048828125,
+      "wins": 2,
+      "n": 12
+    },
+    "L2 logistic, target only - LightGBM + pool, w=400": {
+      "delta": -0.17397358256423867,
+      "p": 0.00927734375,
+      "wins": 2,
+      "n": 12
+    },
+    "ExtraTrees + pool, rho=0.8 - ExtraTrees, target only": {
+      "delta": 0.2043144551501521,
+      "p": 0.0048828125,
+      "wins": 11,
+      "n": 12
+    }
+  },
+  "temporal": {
+    "temporal >2022": {
+      "LightGBM, target only": 0.5,
+      "L2 logistic, target only": 0.31228627259404007,
+      "ExtraTrees, target only": 0.3343917928676111,
+      "LightGBM + pool, w=400": 0.5236932095749878,
+      "LightGBM + pool, rho=0.8": 0.5162432828529555,
+      "ExtraTrees + pool, rho=0.8": 0.5257083536883244
+    },
+    "temporal >2023": {
+      "LightGBM, target only": 0.251227495908347,
+      "L2 logistic, target only": 0.5785597381342064,
+      "ExtraTrees, target only": 0.5617839607201309,
+      "LightGBM + pool, w=400": 0.7880523731587561,
+      "LightGBM + pool, rho=0.8": 0.7675941080196399,
+      "ExtraTrees + pool, rho=0.8": 0.8612929623567921
+    }
+  },
+  "note": "PubChem: 672/672 C. auris assays are ChEMBL depositions; no independent public dataset found"
+}

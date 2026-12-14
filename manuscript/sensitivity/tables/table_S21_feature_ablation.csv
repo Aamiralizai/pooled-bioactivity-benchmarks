@@ -1,0 +1,5 @@
+features,n_features,pooled,AUC_W,AUC_B,share_pooled_above_chance,share_AUC_W_above_chance,share_AUC_B_above_chance,mean_paired_loss_vs_full,paired_loss_sd
+"ECFP4 (2,048 bits) + 11 descriptors",2059,0.7717,0.6657,0.7725,1.0,1.0,1.0,0.0,0.0
+11 physicochemical descriptors,11,0.7241,0.6226,0.7249,0.825,0.739,0.825,0.0475,0.0275
+molecular weight,1,0.6488,0.5694,0.6494,0.548,0.419,0.548,0.1229,0.0317
+"nested selection, full features (not an arm)",2059,0.7821,0.6451,0.7832,,,,,

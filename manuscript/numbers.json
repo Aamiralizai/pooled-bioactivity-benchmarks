@@ -1,0 +1,548 @@
+{
+ "n_org": 25,
+ "scaf_mean": 0.8836,
+ "doc_mean": 0.7984,
+ "drop_mean": 0.0852,
+ "drop_min": 0.0382,
+ "drop_max": 0.1628,
+ "drop_p": 5.960464477539063e-08,
+ "drop_wins": 25,
+ "pool_scaf": -0.0018,
+ "pool_doc": -0.006,
+ "pool_scaf_p": 0.4741646647453308,
+ "pool_doc_p": 0.10731470584869385,
+ "pool_scaf_wins": 13,
+ "pool_doc_wins": 8,
+ "hitrate_sd": 0.4173,
+ "cn": {
+  "name": "CN-MIC",
+  "organism": "Cryptococcus neoformans",
+  "endpoint": "MIC-like (MIC/MIC50/MIC80/MIC90)",
+  "activity_cutoff_uM": 10.0,
+  "compounds": 8683,
+  "documents": 557,
+  "records": 11338,
+  "assays": 884,
+  "pos_rate": 0.3828169987331567,
+  "censored_record_frac": 0.23337449285588288,
+  "ambiguous_dropped": 89,
+  "source": "ChEMBL via target_organism",
+  "note": "each compound carries its source ChEMBL document and assay IDs, pipe-separated, so that publication-disjoint and assay-disjoint evaluation are both possible without re-querying ChEMBL",
+  "scaffold": {
+   "auc": 0.8749126904817353,
+   "auc_sd": 0.011849204966926615,
+   "pr": 0.8235688974201064,
+   "pooled": 0.8625450253462098,
+   "lgb_ref": 0.872533052726995,
+   "n": 10
+  },
+  "document": {
+   "auc": 0.7821299722131546,
+   "auc_sd": 0.02053258036956667,
+   "pr": 0.7320559974365318,
+   "pooled": 0.7670259012804861,
+   "lgb_ref": 0.7721863527585568,
+   "n": 10
+  },
+  "overstatement": 0.09278271826858064,
+  "pool_gain": -0.013735868034096954,
+  "records_labelled": 11338,
+  "records_retained": 10584,
+  "assays_retained": 884,
+  "censored_record_frac_retained": 0.2478,
+  "records_note": "`records` and `censored_record_frac` are the pre-consensus labelled stage; `records_retained` is after consensus"
+ },
+ "cn_scaf": 0.8749,
+ "cn_scaf_sd": 0.0118,
+ "cn_doc": 0.7821,
+ "cn_doc_sd": 0.0205,
+ "cn_mw_p": 9.133589555477501e-05,
+ "cn_families": [
+  "ExtraTrees",
+  "RandomForest",
+  "XGBoost"
+ ],
+ "auris": {
+  "LightGBM, target only": {
+   "mean": 0.34058459955199005,
+   "sd": 0.13037101746360874
+  },
+  "L2 logistic, target only": {
+   "mean": 0.4107309540887463,
+   "sd": 0.13418552488595795
+  },
+  "ExtraTrees, target only": {
+   "mean": 0.36811777022112274,
+   "sd": 0.12781022913790047
+  },
+  "LightGBM + pool, w=400": {
+   "mean": 0.5847045366529849,
+   "sd": 0.22871404824882965
+  },
+  "LightGBM + pool, rho=0.8": {
+   "mean": 0.5910864347024757,
+   "sd": 0.2289121057624026
+  },
+  "ExtraTrees + pool, rho=0.8": {
+   "mean": 0.5724322253712749,
+   "sd": 0.21350166326485734
+  }
+ },
+ "auris_contrasts": {
+  "LightGBM + pool, w=400 - LightGBM, target only": {
+   "delta": 0.24411993710099497,
+   "p": 0.01611328125,
+   "wins": 10,
+   "n": 12
+  },
+  "ExtraTrees, target only - LightGBM, target only": {
+   "delta": 0.027533170669132762,
+   "p": 0.67724609375,
+   "wins": 7,
+   "n": 12
+  },
+  "ExtraTrees, target only - LightGBM + pool, w=400": {
+   "delta": -0.21658676643186217,
+   "p": 0.0048828125,
+   "wins": 2,
+   "n": 12
+  },
+  "L2 logistic, target only - LightGBM + pool, w=400": {
+   "delta": -0.17397358256423867,
+   "p": 0.00927734375,
+   "wins": 2,
+   "n": 12
+  },
+  "ExtraTrees + pool, rho=0.8 - ExtraTrees, target only": {
+   "delta": 0.2043144551501521,
+   "p": 0.0048828125,
+   "wins": 11,
+   "n": 12
+  }
+ },
+ "auris_temporal": {
+  "temporal >2022": {
+   "LightGBM, target only": 0.5,
+   "L2 logistic, target only": 0.31228627259404007,
+   "ExtraTrees, target only": 0.3343917928676111,
+   "LightGBM + pool, w=400": 0.5236932095749878,
+   "LightGBM + pool, rho=0.8": 0.5162432828529555,
+   "ExtraTrees + pool, rho=0.8": 0.5257083536883244
+  },
+  "temporal >2023": {
+   "LightGBM, target only": 0.251227495908347,
+   "L2 logistic, target only": 0.5785597381342064,
+   "ExtraTrees, target only": 0.5617839607201309,
+   "LightGBM + pool, w=400": 0.7880523731587561,
+   "LightGBM + pool, rho=0.8": 0.7675941080196399,
+   "ExtraTrees + pool, rho=0.8": 0.8612929623567921
+  }
+ },
+ "panel_pool_cap": 8000,
+ "cn_pool_cap": 8000,
+ "cn_pool_candidates": 103244,
+ "cn_pool_size": 103242,
+ "reps": {
+  "panel_protocol": 6,
+  "decomposition": 4,
+  "cn_case_study": 10,
+  "auris": 12
+ },
+ "cn_threshold": {
+  "1.0": {
+   "n_compounds": 8698.0,
+   "active_frac": 0.1584,
+   "document": 0.8741,
+   "scaffold": 0.8996,
+   "drop": 0.0256
+  },
+  "5.0": {
+   "n_compounds": 8679.0,
+   "active_frac": 0.3075,
+   "document": 0.8145,
+   "scaffold": 0.8841,
+   "drop": 0.0696
+  },
+  "10.0": {
+   "n_compounds": 8683.0,
+   "active_frac": 0.3828,
+   "document": 0.7911,
+   "scaffold": 0.8741,
+   "drop": 0.083
+  },
+  "20.0": {
+   "n_compounds": 8449.0,
+   "active_frac": 0.4633,
+   "document": 0.768,
+   "scaffold": 0.8668,
+   "drop": 0.0989
+  },
+  "50.0": {
+   "n_compounds": 7878.0,
+   "active_frac": 0.6068,
+   "document": 0.7598,
+   "scaffold": 0.8757,
+   "drop": 0.1159
+  }
+ },
+ "cn_threshold_drop_range": [
+  0.0256,
+  0.1159
+ ],
+ "auris_cpds_arms": 213,
+ "auris_cpds_panel": 210,
+ "auris_cpds_miclike": 202,
+ "auris_cpds_arms_check": 213,
+ "exact": {
+  "panel": {
+   "publication (arbitrary first document, as in c04)": {
+    "pooled": 0.79822,
+    "auc_within": 0.61217,
+    "auc_between": 0.79942,
+    "f_within": 0.01212,
+    "f_between": 0.98788
+   },
+   "publication (pair-level sharing)": {
+    "pooled": 0.79822,
+    "auc_within": 0.65563,
+    "auc_between": 0.79953,
+    "f_within": 0.01501,
+    "f_between": 0.98499
+   },
+   "publication (single-publication compounds only)": {
+    "pooled": 0.78304,
+    "auc_within": 0.60744,
+    "auc_between": 0.78483,
+    "f_within": 0.01579,
+    "f_between": 0.98421
+   },
+   "publication x Murcko scaffold (series proxy)": {
+    "pooled": 0.79822,
+    "auc_within": 0.59376,
+    "auc_between": 0.79851,
+    "f_within": 0.00145,
+    "f_between": 0.99855
+   }
+  },
+  "cn": {
+   "publication (arbitrary first document, as in c04)": {
+    "pooled": 0.78213,
+    "auc_within": 0.61226,
+    "auc_between": 0.78325,
+    "f_within": 0.00648,
+    "f_between": 0.99352
+   },
+   "publication (pair-level sharing)": {
+    "pooled": 0.78213,
+    "auc_within": 0.6451,
+    "auc_between": 0.78321,
+    "f_within": 0.00777,
+    "f_between": 0.99223
+   },
+   "publication (single-publication compounds only)": {
+    "pooled": 0.78005,
+    "auc_within": 0.60552,
+    "auc_between": 0.78124,
+    "f_within": 0.0067,
+    "f_between": 0.9933
+   },
+   "publication x Murcko scaffold (series proxy)": {
+    "pooled": 0.78213,
+    "auc_within": 0.58991,
+    "auc_between": 0.78242,
+    "f_within": 0.00149,
+    "f_between": 0.99851
+   }
+  },
+  "panel_n_org": 25,
+  "panel_gap": 0.14389,
+  "panel_gap_wins": 25,
+  "panel_gap_p": 5.960464477539063e-08,
+  "panel_within_min": 0.57512,
+  "panel_within_max": 0.72539,
+  "panel_within_min_org": "Aspergillus fumigatus",
+  "panel_within_max_org": "Escherichia coli",
+  "panel_within_below_070": 21,
+  "panel_within_below_065": 10,
+  "panel_fb_min": 0.85194,
+  "panel_fb_max": 0.99841,
+  "panel_fb_min_org": "Leishmania infantum",
+  "pooled_vs_between_r": 0.99989,
+  "pooled_vs_between_absdiff": 0.0013,
+  "pooled_vs_within_r": 0.54895,
+  "max_residual": 2.220446049250313e-16
+ },
+ "assay": {
+  "scaffold": 0.872,
+  "assay": 0.7826,
+  "publication": 0.7852,
+  "scaffold_minus_assay": 0.08940000000000003,
+  "scaffold_minus_publication": 0.08679999999999999,
+  "assay_minus_publication": -0.0026000000000000467,
+  "n_assays": 884,
+  "n_publications": 557,
+  "max_residual": 1.1102230246251565e-16
+ },
+ "model_ranking": {
+  "n_models": 14,
+  "n_folds": 6,
+  "spearman": 0.6967032967032967,
+  "spearman_p": 0.005628677002967547,
+  "kendall": 0.5164835164835165,
+  "kendall_p": 0.009753043266808148,
+  "spearman_series": 0.4813186813186813,
+  "spearman_series_p": 0.08141829504280486,
+  "top_by_pooled": "ExtraTrees[min_samples_leaf=1]",
+  "top_by_pooled_within": 0.6419933333333333,
+  "top_by_pooled_within_rank": 7,
+  "top_by_within": "LightGBM[num_leaves=15,learning_rate=0.02,reg_lambda=10.0]",
+  "top_by_within_pooled": 0.7702483333333334,
+  "top_by_within_pooled_rank": 7,
+  "same_winner": false,
+  "max_rank_shift": 6,
+  "pooled_spread": 0.13365499999999997,
+  "within_spread": 0.08424500000000013,
+  "max_residual": 1.1102230246251565e-16
+ },
+ "per_pub_ci": {
+  "n_bootstrap": 600,
+  "n_evaluable": 380,
+  "median_auc": 0.6777,
+  "iqr": [
+   0.516,
+   0.8571
+  ],
+  "median_ci_width": 0.36,
+  "n_below_chance": 86,
+  "frac_below_chance": 0.2263,
+  "n_below_chance_significant": 17,
+  "frac_below_chance_significant": 0.0447,
+  "n_above_chance_significant": 155,
+  "frac_above_chance_significant": 0.4079,
+  "n_indeterminate": 208,
+  "median_n": 30,
+  "median_positives": 11,
+  "spearman_n_vs_auc": 0.017,
+  "spearman_n_vs_auc_p": 0.741668222316891
+ },
+ "miclike": {
+  "n_organisms": 19,
+  "scaffold": 0.8961223591705066,
+  "document": 0.8189859169772707,
+  "drop": 0.07713644219323586,
+  "drop_min": 0.03382122301306423,
+  "drop_max": 0.14250741800004119,
+  "drop_wins": 19,
+  "drop_p": 3.814697265625e-06,
+  "auc_within": 0.6470047129251725,
+  "auc_between": 0.8201178616088052,
+  "f_between": 0.9929115221160679,
+  "gap": 0.1731131486836327,
+  "gap_wins": 19,
+  "organisms": [
+   "Aspergillus fumigatus",
+   "Bacillus subtilis",
+   "Cryptococcus neoformans",
+   "Enterococcus faecium",
+   "Mycobacterium avium",
+   "Mycobacterium tuberculosis",
+   "Candida albicans",
+   "Acinetobacter baumannii",
+   "Haemophilus influenzae",
+   "Streptococcus pyogenes",
+   "Streptococcus pneumoniae",
+   "Klebsiella pneumoniae",
+   "Candida parapsilosis",
+   "Staphylococcus aureus",
+   "Pseudomonas aeruginosa",
+   "Enterococcus faecalis",
+   "Escherichia coli",
+   "Enterobacter cloacae",
+   "Candida tropicalis"
+  ]
+ },
+ "strict": {
+  "full corpus": {
+   "n_compounds": 8683,
+   "scaffold": 0.872956212739583,
+   "document": 0.7727346345070749,
+   "drop": 0.1002215782325081,
+   "auc_within": 0.6678414133265905,
+   "auc_between": 0.773532395904997,
+   "gap": 0.10569098257840648,
+   "f_between": 0.9922309223248256,
+   "frac_bridged_mean": 0.02807509092539881,
+   "frac_bridged_min": 0.02205607476635514,
+   "frac_bridged_max": 0.03614457831325301,
+   "n_folds": 10,
+   "direct_all_ok": true,
+   "folds_scaffold_higher": 10,
+   "scaffold_min": 0.8548135427625609,
+   "document_max": 0.814
+  },
+  "single-publication compounds only": {
+   "n_compounds": 8531,
+   "scaffold": 0.8653826926495164,
+   "document": 0.783488919388202,
+   "drop": 0.08189377326131442,
+   "auc_within": 0.6135761090246634,
+   "auc_between": 0.7846094517767851,
+   "gap": 0.17103334275212168,
+   "f_between": 0.9935365808112394,
+   "frac_bridged_mean": 0.0,
+   "frac_bridged_min": 0.0,
+   "frac_bridged_max": 0.0,
+   "n_folds": 10,
+   "direct_all_ok": true,
+   "folds_scaffold_higher": 10,
+   "scaffold_min": 0.8306461498173876,
+   "document_max": 0.8053851732200199
+  }
+ },
+ "strict_panel": {
+  "full corpus": {
+   "n_organisms": 25,
+   "scaffold": 0.8836209065804023,
+   "document": 0.7984174649539851,
+   "drop": 0.08520344162641706,
+   "drop_wins": 25,
+   "drop_min": 0.038181158978332186,
+   "drop_max": 0.1627478500968622,
+   "drop_p": 5.960464477539063e-08,
+   "auc_within": 0.6534489541565566,
+   "auc_between": 0.7997583581886007,
+   "gap": 0.1463094040320442,
+   "gap_wins": 25,
+   "gap_p": 5.960464477539063e-08,
+   "f_between": 0.9846529815781679,
+   "frac_bridged_mean": 0.11606378548418272,
+   "frac_bridged_max": 0.508724832214765
+  },
+  "single-publication compounds only": {
+   "n_organisms": 25,
+   "scaffold": 0.8798093119404057,
+   "document": 0.7897821240468275,
+   "drop": 0.09002718789357811,
+   "drop_wins": 25,
+   "drop_min": 0.017489609400741624,
+   "drop_max": 0.18892371690041943,
+   "drop_p": 5.960464477539063e-08,
+   "auc_within": 0.6055087311017875,
+   "auc_between": 0.7921446049846608,
+   "gap": 0.18663587388287337,
+   "gap_wins": 25,
+   "gap_p": 5.960464477539063e-08,
+   "f_between": 0.9829963681483579,
+   "frac_bridged_mean": 0.0,
+   "frac_bridged_max": 0.0
+  },
+  "n_dropped_for_eligibility": 0,
+  "dropped_organisms": [],
+  "frac_compounds_kept": 0.91935086803675
+ },
+ "bindingdb": {
+  "database": "BindingDB (ChEMBL-sourced rows excluded)",
+  "endpoint": "protein-target Ki/IC50/Kd",
+  "group_unit": "PMID",
+  "n_targets": 20,
+  "scaffold": 0.8609520050983163,
+  "document": 0.777302328328162,
+  "drop": 0.08364967677015409,
+  "drop_min": -0.01816451361801985,
+  "drop_max": 0.18628954403949716,
+  "drop_wins": 17,
+  "auc_within": 0.6642483565637882,
+  "auc_between": 0.7855910360278001,
+  "f_between": 0.9230213038122249,
+  "f_between_min": 0.8623882326960626,
+  "f_between_max": 0.9695779571204182,
+  "gap": 0.12134267946401187,
+  "gap_wins": 18,
+  "within_min": 0.4677574555172301,
+  "within_max": 0.870829380400809,
+  "within_min_target": "P03367",
+  "within_max_target": "P18031",
+  "pooled_vs_between_r": 0.9951563266703211,
+  "max_residual": 1.1102230246251565e-16,
+  "direct_checks": 20,
+  "direct_all_ok": true
+ },
+ "bindingdb_bootstrap": {
+  "n_targets": 20,
+  "n_excludes_zero": 1,
+  "n_interval_above_zero": 1,
+  "n_interval_below_zero": 0,
+  "n_positive_mean": 18,
+  "nboot": 600,
+  "median_ci_width": 0.46427622750003616
+ },
+ "bindingdb_endpoint": {
+  "Ki only": {
+   "n_targets": 5,
+   "n_compounds": 2248,
+   "scaffold": 0.8714947604121306,
+   "document": 0.743009118016883,
+   "drop": 0.1284856423952478,
+   "drop_wins": 5,
+   "auc_within": 0.5995673794713117,
+   "auc_between": 0.7583654911617445,
+   "gap": 0.15879811169043284,
+   "gap_wins": 5,
+   "f_between": 0.9070303763762907,
+   "targets": [
+    "P00734",
+    "P00742",
+    "P00915",
+    "P00918",
+    "P12497"
+   ]
+  },
+  "IC50 only": {
+   "n_targets": 12,
+   "n_compounds": 8854,
+   "scaffold": 0.8546391998830534,
+   "document": 0.7783876760498409,
+   "drop": 0.07625152383321239,
+   "drop_wins": 10,
+   "auc_within": 0.6656048166281495,
+   "auc_between": 0.7849661729066345,
+   "gap": 0.11936135627848495,
+   "gap_wins": 11,
+   "f_between": 0.9298691545027791,
+   "targets": [
+    "O42275",
+    "P00533",
+    "P04585",
+    "P06493",
+    "P11511",
+    "P11802",
+    "P12497",
+    "P12931",
+    "P22303",
+    "P24941",
+    "P35968",
+    "P56817"
+   ]
+  },
+  "overlap": {
+   "ki_only": 4,
+   "ic50_only": 11,
+   "both": 1
+  }
+ },
+ "auris_exact": {
+  "pooled": 0.35775908517530125,
+  "auc_within": 0.48990228013029313,
+  "auc_between": 0.3564606777534534,
+  "n_within": 1535.0,
+  "n_between": 156222.0,
+  "n_pairs": 157757.0,
+  "f_within": 0.009730154604866979,
+  "f_between": 0.9902698453951331,
+  "reconstructed": 0.35775908517530125,
+  "residual": 0.0,
+  "n_folds_pooled": 12,
+  "note": "twelve document-disjoint folds pooled, with the group key formed from the fold index and the publication, because no single fold holds out enough publications to decompose on its own. All of a compound's publications are used, not the first alphabetically."
+ },
+ "_note": "generated by make_numbers.py from the result files. Do not edit by hand: a hand-edited copy silently went stale once already."
+}

@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+title: >-
+  Code and data for "Pooled bioactivity benchmarks overstate within-study
+  discrimination"
+message: >-
+  If you use this software or the CN-MIC benchmark, please cite the article in
+  preferred-citation. Cite this record as well if you reuse the code itself.
+type: software
+authors:
+  - given-names: Aamir
+    family-names: Fahira
+    email: aamirfahiraalizai@gmail.com
+    affiliation: >-
+      NHC Key Laboratory of Nuclear Technology Medical Transformation, Mianyang
+      Central Hospital, School of Medicine, University of Electronic Science and
+      Technology of China, Mianyang, China
+abstract: >-
+  Code, curated data and figures for an analysis of how bioactivity
+  prediction models are evaluated. Holding out whole source studies rather
+  than Bemis-Murcko scaffolds reduces ROC-AUC by 0.085 across 25 pathogens,
+  and an exact pairwise decomposition of the remaining metric shows that it
+  is almost entirely a cross-study quantity. The analysis is replicated on
+  20 BindingDB protein targets. Includes CN-MIC, a study- and
+  assay-annotated Cryptococcus neoformans activity benchmark of 8,683
+  compounds across 557 source studies and 884 assays.
+keywords:
+  - bioactivity prediction
+  - model evaluation
+  - data splitting
+  - benchmark design
+  - ChEMBL
+  - BindingDB
+  - antifungal
+license: MIT
+date-released: 2026-10-01
+preferred-citation:
+  type: article
+  title: >-
+    Pooled bioactivity benchmarks overstate within-study discrimination
+  authors:
+    - given-names: Ishrat
+      family-names: Khan
+    - given-names: Aamir
+      family-names: Fahira
+    - given-names: Syed Mansoor
+      family-names: Jan
+    - given-names: Muhammad
+      family-names: Shahab
+    - given-names: Zaheer
+      family-names: Ud Din
+    - given-names: Abdul
+      family-names: Wadood
+    - given-names: Xiaoan
+      family-names: Li
+    - given-names: Xuemin
+      family-names: Jian
+  journal: Journal of Cheminformatics
+  year: 2026
+  status: submitted

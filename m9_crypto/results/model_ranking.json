@@ -1,0 +1,21 @@
+{
+ "n_models": 14,
+ "n_folds": 6,
+ "spearman": 0.6967032967032967,
+ "spearman_p": 0.005628677002967547,
+ "kendall": 0.5164835164835165,
+ "kendall_p": 0.009753043266808148,
+ "spearman_series": 0.4813186813186813,
+ "spearman_series_p": 0.08141829504280486,
+ "top_by_pooled": "ExtraTrees[min_samples_leaf=1]",
+ "top_by_pooled_within": 0.6419933333333333,
+ "top_by_pooled_within_rank": 7,
+ "top_by_within": "LightGBM[num_leaves=15,learning_rate=0.02,reg_lambda=10.0]",
+ "top_by_within_pooled": 0.7702483333333334,
+ "top_by_within_pooled_rank": 7,
+ "same_winner": false,
+ "max_rank_shift": 6,
+ "pooled_spread": 0.13365499999999997,
+ "within_spread": 0.08424500000000013,
+ "max_residual": 1.1102230246251565e-16
+}

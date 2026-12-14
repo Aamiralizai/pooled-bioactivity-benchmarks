@@ -1,0 +1,109 @@
+{
+ "rows": [
+  {
+   "quantity": "panel scaffold-to-study drop",
+   "estimate": 0.0852,
+   "ci_low": 0.0714,
+   "ci_high": 0.0993,
+   "resampling_unit": "organism",
+   "n_units": 25.0,
+   "retained_frac": "",
+   "caveat": "resampling interval over organisms that share compounds and source studies, which are not independent of one another, so it does not account for cross-unit dependence and is not a confidence interval"
+  },
+  {
+   "quantity": "panel AUC_B minus AUC_W, study-disjoint",
+   "estimate": 0.1445,
+   "ci_low": 0.1215,
+   "ci_high": 0.1674,
+   "resampling_unit": "organism",
+   "n_units": 25.0,
+   "retained_frac": "",
+   "caveat": "resampling interval over organisms that share compounds and source studies, which are not independent of one another, so it does not account for cross-unit dependence and is not a confidence interval"
+  },
+  {
+   "quantity": "CN-MIC AUC_W, study-disjoint",
+   "estimate": 0.6451,
+   "ci_low": 0.6254,
+   "ci_high": 0.6666,
+   "resampling_unit": "genuinely held-out source study",
+   "n_units": 178.0,
+   "retained_frac": "0.63 of studies and 0.64 of test compounds retained per draw",
+   "caveat": "subset resampling over unique studies, not a cluster bootstrap, computed on the stored fold predictions, so it excludes variation from refitting the model"
+  },
+  {
+   "quantity": "CN-MIC AUC_B, study-disjoint",
+   "estimate": 0.7832,
+   "ci_low": 0.7635,
+   "ci_high": 0.8027,
+   "resampling_unit": "genuinely held-out source study",
+   "n_units": 178.0,
+   "retained_frac": "0.63 of studies and 0.64 of test compounds retained per draw",
+   "caveat": "subset resampling over unique studies, not a cluster bootstrap, computed on the stored fold predictions, so it excludes variation from refitting the model"
+  },
+  {
+   "quantity": "CN-MIC AUC_B minus AUC_W",
+   "estimate": 0.1381,
+   "ci_low": 0.1182,
+   "ci_high": 0.1582,
+   "resampling_unit": "genuinely held-out source study",
+   "n_units": 178.0,
+   "retained_frac": "0.63 of studies and 0.64 of test compounds retained per draw",
+   "caveat": "subset resampling over unique studies, not a cluster bootstrap, computed on the stored fold predictions, so it excludes variation from refitting the model"
+  },
+  {
+   "quantity": "BindingDB AUC_B minus AUC_W",
+   "estimate": 0.1214,
+   "ci_low": 0.0724,
+   "ci_high": 0.1682,
+   "resampling_unit": "target",
+   "n_units": 20.0,
+   "retained_frac": "",
+   "caveat": "resampling interval over targets that share compounds and source studies, which are not independent of one another, so it does not account for cross-unit dependence and is not a confidence interval"
+  },
+  {
+   "quantity": "BindingDB AUC_B minus AUC_W, components at 5% overlap",
+   "estimate": 0.1214,
+   "ci_low": 0.0827,
+   "ci_high": 0.1652,
+   "resampling_unit": "component of targets sharing >=5% of the smaller compound set",
+   "n_units": 11.0,
+   "retained_frac": "component sizes 4,3,3,2,2,1,1,1,1,1,1",
+   "caveat": "components are drawn, then the equal-target mean is recomputed, so the interval is about the same statistic as the estimate"
+  },
+  {
+   "quantity": "BindingDB AUC_B minus AUC_W, components at 10% overlap",
+   "estimate": 0.1214,
+   "ci_low": 0.0842,
+   "ci_high": 0.1696,
+   "resampling_unit": "component of targets sharing >=10% of the smaller compound set",
+   "n_units": 11.0,
+   "retained_frac": "component sizes 4,3,3,2,2,1,1,1,1,1,1",
+   "caveat": "components are drawn, then the equal-target mean is recomputed, so the interval is about the same statistic as the estimate"
+  },
+  {
+   "quantity": "BindingDB AUC_B minus AUC_W, components at 20% overlap",
+   "estimate": 0.1214,
+   "ci_low": 0.0768,
+   "ci_high": 0.1719,
+   "resampling_unit": "component of targets sharing >=20% of the smaller compound set",
+   "n_units": 15.0,
+   "retained_frac": "component sizes 3,2,2,2,1,1,1,1,1,1,1,1,1,1,1",
+   "caveat": "components are drawn, then the equal-target mean is recomputed, so the interval is about the same statistic as the estimate"
+  },
+  {
+   "quantity": "BindingDB gap, equal-component mean (a different statistic)",
+   "estimate": 0.132,
+   "ci_low": 0.0839,
+   "ci_high": 0.1884,
+   "resampling_unit": "component of targets sharing >=10% of the smaller compound set",
+   "n_units": 11.0,
+   "retained_frac": "",
+   "caveat": "each component weighs the same regardless of how many targets it holds, so this is not the equal-target mean reported above"
+  }
+ ],
+ "n_linked": 389.4,
+ "n_held": 178.0,
+ "frac_true_holdout": 0.4571,
+ "retained_studies": 0.6332,
+ "retained_compounds": 0.6369
+}

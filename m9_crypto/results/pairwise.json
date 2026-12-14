@@ -1,0 +1,22 @@
+{
+ "n_organisms": 25,
+ "panel_pooled": 0.7982243450497054,
+ "panel_auc_within": 0.6556333116143328,
+ "panel_auc_between": 0.7995257665153107,
+ "panel_f_between": 0.9849870484113673,
+ "panel_f_between_min": 0.8519389408774957,
+ "panel_f_between_max": 0.9984118511234191,
+ "gap_between_minus_within": 0.14389245490097793,
+ "gap_wins": 25,
+ "gap_p": 5.960464477539063e-08,
+ "within_min": 0.5751161226999771,
+ "within_max": 0.7253866130965837,
+ "within_min_org": "Aspergillus fumigatus",
+ "within_max_org": "Escherichia coli",
+ "max_residual_panel": 1.1102230246251565e-16,
+ "max_residual_cn": 2.220446049250313e-16,
+ "cn_pooled": 0.7821299722131547,
+ "cn_auc_within": 0.645103512503321,
+ "cn_auc_between": 0.783208946712827,
+ "cn_f_between": 0.9922309223248256
+}

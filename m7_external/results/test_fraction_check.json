@@ -1,0 +1,15 @@
+{
+ "scaffold_test_frac": 0.3017280934159841,
+ "document_test_frac": 0.33026335835281506,
+ "mean_excess": 0.028535264936830926,
+ "n_folds": 150,
+ "n_organisms": 25,
+ "spearman_fold": -0.2008213698386595,
+ "p_fold": 0.013734586823029901,
+ "pearson_fold": -0.07284031264144797,
+ "p_fold_pearson": 0.37571316591773474,
+ "spearman_organism": -0.3469230769230769,
+ "p_organism": 0.08931140864220488,
+ "pearson_organism": -0.23784101856458364,
+ "p_organism_pearson": 0.25227340416045774
+}

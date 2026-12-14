@@ -1,0 +1,33 @@
+{
+  "target_only_document": {
+    "pearson_r": 0.8873037073135132,
+    "pearson_p": 3.4107012620449527e-09,
+    "spearman_r": 0.8543950917809533,
+    "spearman_p": 5.4869025506273735e-08
+  },
+  "drop_target": {
+    "pearson_r": -0.762158193916032,
+    "pearson_p": 9.535569806376237e-06,
+    "spearman_r": -0.7282169782716545,
+    "spearman_p": 3.679036057915699e-05
+  },
+  "target_only_scaffold": {
+    "pearson_r": 0.8962977701858703,
+    "pearson_p": 1.371613374011089e-09,
+    "spearman_r": 0.8555491598923188,
+    "spearman_p": 5.0369210342374886e-08
+  },
+  "pool_gain_document": {
+    "pearson_r": -0.02053334692034866,
+    "pearson_p": 0.9223924380105342,
+    "spearman_r": -0.07967668026721887,
+    "spearman_p": 0.7049919889796394
+  },
+  "r2_size_only": 0.0021575232239743336,
+  "r2_size_plus_kappa": 0.7954759789824942,
+  "c_auris": {
+    "kappa": 0.333,
+    "observed": 0.341,
+    "predicted": 0.8167971599079173
+  }
+}

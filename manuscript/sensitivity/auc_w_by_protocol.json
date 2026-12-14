@@ -1,0 +1,18 @@
+{
+ "document": {
+  "folds": 10.0,
+  "pooled": 0.7821,
+  "AUC_W": 0.6451,
+  "AUC_B": 0.7832,
+  "f_B": 0.9922,
+  "within_pairs": 12544.5
+ },
+ "scaffold": {
+  "folds": 10.0,
+  "pooled": 0.8749,
+  "AUC_W": 0.6535,
+  "AUC_B": 0.8757,
+  "f_B": 0.9966,
+  "within_pairs": 5415.3
+ }
+}

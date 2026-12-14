@@ -1,0 +1,5 @@
+arm,protocol,mean_training_compounds,pooled_AUC,AUC_W,AUC_B
+full training set,scaffold-disjoint,6071,0.8735,0.6682,0.8742
+full training set,study-disjoint,6104,0.7717,0.6657,0.7725
+matched training size,scaffold-disjoint,5990,0.873,0.6719,0.8737
+matched training size,study-disjoint,5990,0.7701,0.6627,0.7709

@@ -1,0 +1,5 @@
+protocol,stratum,n,active_frac,roc_auc
+scaffold,censored measurements only,7210,0.037,0.9138
+scaffold,at least one exact value,18909,0.486,0.867
+document,censored measurements only,6763,0.04,0.8359
+document,at least one exact value,19025,0.51,0.7732

@@ -1,0 +1,6 @@
+contrast,mean_delta,wins,p_wilcoxon
+"LightGBM + pool, w=400 - LightGBM, target only",0.2441,10/12,0.0161
+"ExtraTrees, target only - LightGBM, target only",0.0275,7/12,0.6772
+"ExtraTrees, target only - LightGBM + pool, w=400",-0.2166,2/12,0.0049
+"L2 logistic, target only - LightGBM + pool, w=400",-0.174,2/12,0.0093
+"ExtraTrees + pool, rho=0.8 - ExtraTrees, target only",0.2043,11/12,0.0049

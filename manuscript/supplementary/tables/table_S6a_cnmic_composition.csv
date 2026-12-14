@@ -1,0 +1,15 @@
+property,value
+Records labelled before consensus filter,11338
+Compounds dropped as ambiguous (30-70% disagreement),89
+Compounds retained,8683
+Records carried by retained compounds,10584
+Distinct assays,884
+Source studies,557
+Active at 10 uM (fraction),0.3828
+"Records censored (fraction, retained)",0.2478
+Compounds in >1 study,152
+Median records per compound,1
+Max records per compound,291
+Compounds with only censored records,2358
+Median compounds per study,11
+Max compounds per study,394

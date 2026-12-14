@@ -1,0 +1,41 @@
+arm,rank,feature,mean_abs_shap,kind,substructure
+target only,1,FractionCSP3,1.0559296275856398,descriptor,
+target only,2,MolLogP,0.7719210474259894,descriptor,
+target only,3,bit_656,0.5304300820174882,ECFP bit,
+target only,4,bit_695,0.5146828034395913,ECFP bit,
+target only,5,HeavyAtomCount,0.5103567249099199,descriptor,
+target only,6,bit_875,0.47894665098451633,ECFP bit,
+target only,7,qed,0.4706343796123361,descriptor,
+target only,8,TPSA,0.4596950897856826,descriptor,
+target only,9,MolWt,0.41640078869368097,descriptor,
+target only,10,NOCount,0.3850600191138113,descriptor,
+target only,11,NHOHCount,0.37336256730168504,descriptor,
+target only,12,NumRotatableBonds,0.3505388194098958,descriptor,
+target only,13,NumAromaticRings,0.3238237605625518,descriptor,
+target only,14,NumHAcceptors,0.2938631133347327,descriptor,
+target only,15,NumHDonors,0.2784023289041506,descriptor,
+target only,16,bit_1199,0.2598938676304253,ECFP bit,
+target only,17,bit_1683,0.25921950075795547,ECFP bit,
+target only,18,RingCount,0.2400738976174124,descriptor,
+target only,19,bit_1607,0.19785593357166933,ECFP bit,
+target only,20,bit_489,0.17564584888152215,ECFP bit,
+pooled (w=400),1,bit_1971,0.23426007663113566,ECFP bit,ccc(cc)-c(c)n
+pooled (w=400),2,bit_1068,0.16454261185224447,ECFP bit,cNN
+pooled (w=400),3,MolWt,0.1449395070400666,descriptor,
+pooled (w=400),4,bit_1775,0.1379423574853782,ECFP bit,cNNC(c)=O
+pooled (w=400),5,BertzCT,0.13609000207494112,descriptor,
+pooled (w=400),6,MolLogP,0.124419991386367,descriptor,
+pooled (w=400),7,bit_117,0.10257740517063313,ECFP bit,[C@@H]NC
+pooled (w=400),8,FractionCSP3,0.0986916451759813,descriptor,
+pooled (w=400),9,NumAromaticRings,0.09716464936437422,descriptor,
+pooled (w=400),10,HeavyAtomCount,0.0826805924752128,descriptor,
+pooled (w=400),11,bit_1108,0.07524879301249597,ECFP bit,cc(n)C(=O)NN
+pooled (w=400),12,TPSA,0.0721006027655639,descriptor,
+pooled (w=400),13,bit_623,0.06649152580005949,ECFP bit,[C@]c(c)ccc
+pooled (w=400),14,bit_43,0.06589496772683208,ECFP bit,cnn
+pooled (w=400),15,bit_245,0.06528473321702817,ECFP bit,CC(N)=O
+pooled (w=400),16,bit_1753,0.06156125009824794,ECFP bit,OCCCO
+pooled (w=400),17,qed,0.06029151314939711,descriptor,
+pooled (w=400),18,bit_1603,0.05765083920195644,ECFP bit,cnc
+pooled (w=400),19,bit_283,0.05198644883975743,ECFP bit,[C@@H]C
+pooled (w=400),20,bit_745,0.05129463471741942,ECFP bit,CNN

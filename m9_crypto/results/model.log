@@ -1,0 +1,40 @@
+CN-MIC: 8683 compounds, 557 documents, 38.3% active
+  donor pool: 103,242 compounds carry document IDs; 2 without them were dropped
+pool 103242 | 14 configs | 10 outer x 2 inner x 2 protocols
+
+  scaffold  rep 0: n_test= 2610 best=RandomForest AUC=0.877 PR=0.826 pooled=0.861  [2m]
+  scaffold  rep 1: n_test= 2619 best=RandomForest AUC=0.859 PR=0.768 pooled=0.854  [4m]
+  scaffold  rep 2: n_test= 2632 best=RandomForest AUC=0.893 PR=0.867 pooled=0.895  [6m]
+  scaffold  rep 3: n_test= 2606 best=RandomForest AUC=0.895 PR=0.859 pooled=0.886  [7m]
+  scaffold  rep 4: n_test= 2611 best=RandomForest AUC=0.871 PR=0.839 pooled=0.849  [9m]
+  scaffold  rep 5: n_test= 2605 best=RandomForest AUC=0.878 PR=0.840 pooled=0.864  [10m]
+  scaffold  rep 6: n_test= 2613 best=ExtraTrees   AUC=0.861 PR=0.815 pooled=0.849  [12m]
+  scaffold  rep 7: n_test= 2607 best=ExtraTrees   AUC=0.872 PR=0.807 pooled=0.856  [14m]
+  scaffold  rep 8: n_test= 2605 best=RandomForest AUC=0.876 PR=0.831 pooled=0.862  [16m]
+  scaffold  rep 9: n_test= 2611 best=RandomForest AUC=0.867 PR=0.783 pooled=0.849  [17m]
+  document  rep 0: n_test= 2675 best=ExtraTrees   AUC=0.774 PR=0.691 pooled=0.750  [19m]
+  document  rep 1: n_test= 2879 best=RandomForest AUC=0.753 PR=0.709 pooled=0.727  [20m]
+  document  rep 2: n_test= 2412 best=ExtraTrees   AUC=0.761 PR=0.715 pooled=0.752  [22m]
+  document  rep 3: n_test= 2627 best=RandomForest AUC=0.804 PR=0.767 pooled=0.783  [24m]
+  document  rep 4: n_test= 2320 best=XGBoost      AUC=0.803 PR=0.707 pooled=0.792  [26m]
+  document  rep 5: n_test= 2577 best=RandomForest AUC=0.789 PR=0.771 pooled=0.767  [27m]
+  document  rep 6: n_test= 2761 best=ExtraTrees   AUC=0.754 PR=0.707 pooled=0.761  [29m]
+  document  rep 7: n_test= 2928 best=RandomForest AUC=0.787 PR=0.716 pooled=0.740  [31m]
+  document  rep 8: n_test= 2119 best=RandomForest AUC=0.793 PR=0.728 pooled=0.792  [32m]
+  document  rep 9: n_test= 2490 best=RandomForest AUC=0.804 PR=0.810 pooled=0.805  [34m]
+
+========================================================================================
+C. NEOFORMANS WHOLE-CELL ACTIVITY — honest performance
+========================================================================================
+protocol                       ROC-AUC          PR-AUC        pooled   LightGBM ref
+-----------------------------------------------------------------------------------
+scaffold-disjoint         0.875 ±0.012    0.824 ±0.031    0.863          0.873
+document-disjoint         0.782 ±0.021    0.732 ±0.038    0.767          0.772
+
+  scaffold − document = +0.093  (Mann-Whitney p = 0.0002)
+  the standard protocol would overstate this model by 12% of its honest AUC
+
+  families chosen: {'RandomForest': np.int64(14), 'ExtraTrees': np.int64(5), 'XGBoost': np.int64(1)}
+  cross-organism pool: -0.014 (p = 0.000)
+
+wrote results/cn_model.{csv,json}, cn_predictions.parquet (34 min)

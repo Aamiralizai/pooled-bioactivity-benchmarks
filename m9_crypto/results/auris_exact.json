@@ -1,0 +1,14 @@
+{
+ "pooled": 0.35775908517530125,
+ "auc_within": 0.48990228013029313,
+ "auc_between": 0.3564606777534534,
+ "n_within": 1535.0,
+ "n_between": 156222.0,
+ "n_pairs": 157757.0,
+ "f_within": 0.009730154604866979,
+ "f_between": 0.9902698453951331,
+ "reconstructed": 0.35775908517530125,
+ "residual": 0.0,
+ "n_folds_pooled": 12,
+ "note": "twelve document-disjoint folds pooled, with the group key formed from the fold index and the publication, because no single fold holds out enough publications to decompose on its own. All of a compound's publications are used, not the first alphabetically."
+}

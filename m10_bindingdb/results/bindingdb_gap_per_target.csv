@@ -1,0 +1,21 @@
+uniprot,target,organism,n_folds,gap,gap_sd,gap_min,gap_max,folds_positive,mean_n_within,ic50_frac
+O42275,Acetylcholinesterase,Electrophorus electricus,6,-0.1029,0.219,-0.3203,0.175,2,194,0.988
+P06493,Cyclin-dependent kinase/G2/mitotic-specific cyclin- 1,Homo sapiens,6,-0.0783,0.2268,-0.2785,0.3429,1,790,0.933
+P27487,Dipeptidyl peptidase 4,Homo sapiens,6,0.0004,0.0688,-0.0994,0.0816,2,1447,0.734
+P35968,Vascular endothelial growth factor receptor 2,Homo sapiens,6,0.0062,0.0562,-0.0576,0.0976,3,1788,0.959
+P00915,Carbonic anhydrase 1,Homo sapiens,6,0.0708,0.0784,-0.0121,0.1646,4,1223,0.208
+P18031,Tyrosine-protein phosphatase non-receptor type 1 [1-298],Homo sapiens,6,0.0787,0.1292,-0.1081,0.2209,4,208,0.688
+P11802,Cyclin-dependent kinase 4/G1/S-specific cyclin-D1,Homo sapiens,6,0.0969,0.0895,-0.0089,0.2121,5,1222,0.917
+P00742,Coagulation factor X,Homo sapiens,6,0.0985,0.084,0.0068,0.2051,6,2029,0.18
+P04585,Dimer of Gag-Pol polyprotein [489-587],Human immunodeficiency virus 1,6,0.1168,0.0767,0.0384,0.253,6,2365,0.884
+P06276,Cholinesterase,Homo sapiens,6,0.1196,0.1235,-0.0097,0.3177,5,381,0.708
+P24941,Cyclin-A2 [171-432]/Cyclin-dependent kinase 2,Homo sapiens,6,0.1356,0.0535,0.0647,0.1981,6,3191,0.929
+P00734,Prothrombin,Homo sapiens,6,0.1525,0.1148,0.0378,0.3539,6,626,0.373
+P00918,Carbonic anhydrase 2,Homo sapiens,6,0.1653,0.0532,0.0889,0.2352,6,1151,0.256
+P12931,Proto-oncogene tyrosine-protein kinase Src,Homo sapiens,6,0.1672,0.0918,0.0565,0.2866,6,1066,0.973
+P12497,Dimer of Gag-Pol polyprotein [489-587],Human immunodeficiency virus 1,6,0.1756,0.0779,0.0557,0.2464,6,1066,0.624
+P56817,Beta-secretase 1,Homo sapiens,6,0.1765,0.0987,0.044,0.3255,6,267,0.89
+P00533,Epidermal growth factor receptor,Homo sapiens,6,0.1951,0.0379,0.1516,0.2626,6,1632,0.96
+P22303,Acetylcholinesterase,Homo sapiens,6,0.2253,0.1492,0.0136,0.4618,6,455,0.706
+P11511,Aromatase,Homo sapiens,6,0.2542,0.0927,0.1603,0.3582,6,265,0.887
+P03367,Dimer of Gag-Pol polyprotein [501-599],Human immunodeficiency virus 1,6,0.3731,0.1756,0.1368,0.5791,6,1596,0.163

@@ -1,0 +1,3 @@
+protocol,roc_auc,roc_auc_sd,pr_auc,brier,n_folds
+scaffold-disjoint,0.8749,0.0118,0.8236,0.131,10
+study-disjoint,0.7821,0.0205,0.7321,0.1781,10

@@ -1,0 +1,38 @@
+{
+ "full corpus": {
+  "n_compounds": 8683,
+  "scaffold": 0.872956212739583,
+  "document": 0.7727346345070749,
+  "drop": 0.1002215782325081,
+  "auc_within": 0.6678414133265905,
+  "auc_between": 0.773532395904997,
+  "gap": 0.10569098257840648,
+  "f_between": 0.9922309223248256,
+  "frac_bridged_mean": 0.02807509092539881,
+  "frac_bridged_min": 0.02205607476635514,
+  "frac_bridged_max": 0.03614457831325301,
+  "n_folds": 10,
+  "direct_all_ok": true,
+  "folds_scaffold_higher": 10,
+  "scaffold_min": 0.8548135427625609,
+  "document_max": 0.814
+ },
+ "single-publication compounds only": {
+  "n_compounds": 8531,
+  "scaffold": 0.8653826926495164,
+  "document": 0.783488919388202,
+  "drop": 0.08189377326131442,
+  "auc_within": 0.6135761090246634,
+  "auc_between": 0.7846094517767851,
+  "gap": 0.17103334275212168,
+  "f_between": 0.9935365808112394,
+  "frac_bridged_mean": 0.0,
+  "frac_bridged_min": 0.0,
+  "frac_bridged_max": 0.0,
+  "n_folds": 10,
+  "direct_all_ok": true,
+  "folds_scaffold_higher": 10,
+  "scaffold_min": 0.8306461498173876,
+  "document_max": 0.8053851732200199
+ }
+}

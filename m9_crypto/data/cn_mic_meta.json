@@ -1,0 +1,15 @@
+{
+  "name": "CN-MIC",
+  "organism": "Cryptococcus neoformans",
+  "endpoint": "MIC-like (MIC/MIC50/MIC80/MIC90)",
+  "activity_cutoff_uM": 10.0,
+  "compounds": 8683,
+  "documents": 557,
+  "records": 11338,
+  "assays": 884,
+  "pos_rate": 0.3828169987331567,
+  "censored_record_frac": 0.23337449285588288,
+  "ambiguous_dropped": 89,
+  "source": "ChEMBL via target_organism",
+  "note": "each compound carries its source ChEMBL document and assay IDs, pipe-separated, so that publication-disjoint and assay-disjoint evaluation are both possible without re-querying ChEMBL"
+}

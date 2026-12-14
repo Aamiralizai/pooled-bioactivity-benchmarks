@@ -1,0 +1,291 @@
+assay_chembl_id,desc,stype,atype,target,ep,cc,retained,n,item_id
+CHEMBL4042366,Cytotoxicity against human HuH5.2 cells assessed as reduction in cell viability after 72 hrs by MTS assay,CC50,A,Huh-5-2,direct_cytotox,cancer_panel,True,1,A000
+CHEMBL5245221,Cytotoxicity against human HepG2 cells,CC50,F,HepG2,direct_cytotox,hepatic,True,1,A001
+CHEMBL4139783,Cytotoxicity against HEK293 cells reduction in cell viability after 20 hrs by resazurin dye based fluorescence assay,CC50,A,HEK293,direct_cytotox,non_cancer,True,13,A002
+CHEMBL5628561,Cytotoxicity against human Calu-3 cells measured after 2 days by MTT assay,CC50,T,Calu-3,direct_cytotox,cancer_panel,True,1,A003
+CHEMBL4146250,Cytotoxicity against human HepG2(2.2.15) cells assessed as reduction in cell viability after 72 hrs by MTT assay,CC50,A,HepG2 2.2.15,direct_cytotox,cancer_panel,True,1,A004
+CHEMBL871287,Cytotoxicity against human CEM cells,CC50,F,CCRF-CEM,direct_cytotox,cancer_panel,True,2,A005
+CHEMBL5326034,Cytotoxicity against human Huh-7 cells infected with ZIKV MR766 pretreated with virus for 1 hr followed by infection of cells with compound treated-virus for 30 hrs by MTS assay,CC50,T,Huh-7,direct_cytotox,hepatic,True,1,A006
+CHEMBL994726,Antiproliferative activity against human HCT15 cells after 72 hrs by ViaLight assay,LC50,F,HCT-15,direct_cytotox,cancer_panel,True,4,A007
+CHEMBL5341531,Cytotoxicity against human ARPE-19 cells assessed as reduction in cell viability treated for 72 hrs by neutral red assay,CC50,T,ARPE-19,direct_cytotox,cancer_panel,True,1,A008
+CHEMBL3607190,Cytotoxicity against human HepG2(2.2.1) cells,CC50,A,HepG2,direct_cytotox,hepatic,True,1,A009
+CHEMBL3074491,Anticancer activity against Homo sapiens (human) DU145 cells after 48 hr by SRB assay,LC50,F,DU-145,direct_cytotox,cancer_panel,True,6,A010
+CHEMBL5127488,Cytotoxicity against human MT2 cells assessed as reduction in cell viability incubated for 4 days by XTT assay,CC50,T,MT2,direct_cytotox,cancer_panel,True,1,A011
+CHEMBL837284,Cytotoxic concentration to inhibit replication in HFF cells in cytopathic effect inhibition assay,CC50,F,HFF,direct_cytotox,non_cancer,True,1,A012
+CHEMBL5047270,Cytotoxicity against human Huh7.5 cells assessed as inhibition of cell growth measured after 96 hrs by MTT assay,CC50,T,Huh-7.5,direct_cytotox,cancer_panel,True,1,A013
+CHEMBL4135966,Cytotoxic activity in human KB cells by sulforhodamine B assay,CC50,F,KB,direct_cytotox,cancer_panel,True,6,A014
+CHEMBL883049,Concentration required to reduce the viability of mock-infected human CEM cells,CC50,F,CCRF-CEM,direct_cytotox,cancer_panel,True,1,A015
+CHEMBL2039295,Cytostatic against human HEL cells assessed as reduction in cell growth after 3 days by coulter counter,CC50,A,HEL,direct_cytotox,cancer_panel,True,2,A016
+CHEMBL948204,Cytotoxicity against human U937 cells by trypan blue assay after 48 hrs,CC50,F,U-937,direct_cytotox,cancer_panel,True,6,A017
+CHEMBL977226,Cytotoxicity against human MCF7 cells after 72 hrs,CC50,F,MCF7,direct_cytotox,cancer_panel,True,1,A018
+CHEMBL4730515,Cytotoxicity in human CEM cells assessed as reduction in cell proliferation,CC50,A,CCRF-CEM,direct_cytotox,cancer_panel,True,1,A019
+CHEMBL4316997,Cytotoxicity against human MT4 cells assessed as reduction in cell viability after 3 days by CellTiter-Glo luminescent assay,CC50,A,MT4,direct_cytotox,cancer_panel,True,1,A020
+CHEMBL5346149,Cytotoxicity against human CEM/0 cells assessed as inhibition of cell proliferation,CC50,T,CCRF-CEM,direct_cytotox,cancer_panel,True,1,A021
+CHEMBL5241640,Antiproliferative activity against human MOLM-13 cells assessed as inhibition of cell growth measured after 96 hrs by WST-8 assay,CC50,F,MOLM-13,direct_cytotox,cancer_panel,True,1,A022
+CHEMBL3063301,Cytotoxicity against Homo sapiens (human) MT4 cells after 4 days by MTT assay,CC50,A,MT4,direct_cytotox,cancer_panel,True,13,A023
+CHEMBL4252679,Cytotoxicity against HEK293T cells after 24 hrs by MTT assay,CC50,A,HEK-293T,direct_cytotox,non_cancer,True,1,A024
+CHEMBL4269310,Cytotoxicity against human HepG2 cells after 24 hrs by resazurin dye-based fluorescence analysis,CC50,A,HepG2,direct_cytotox,hepatic,True,16,A025
+CHEMBL949708,Cytotoxicity against human HSC2 cells,CC50,F,HSC-2,direct_cytotox,cancer_panel,True,11,A026
+CHEMBL4019387,Cytotoxicity against human HEL cells assessed as cell growth inhibition by cell counting method,CC50,A,HEL,direct_cytotox,cancer_panel,True,3,A027
+CHEMBL3069647,Anticancer activity against Homo sapiens (human) CAKI-1 cells after 48 hr by SRB assay,LC50,F,CAKI-1,direct_cytotox,cancer_panel,True,2,A028
+CHEMBL1925381,Cytotoxicity against human K562 cells by sulforhodamine B assay,LC50,F,K562,direct_cytotox,cancer_panel,True,4,A029
+CHEMBL2421828,Cytotoxicity against human OVCAR5 cells after 48 hrs by SRB assay,LC50,F,OVCAR-5,direct_cytotox,cancer_panel,True,2,A030
+CHEMBL4119310,Cytotoxicity against human K562 cells by MTT assay,LC50,F,K562,direct_cytotox,cancer_panel,True,2,A031
+CHEMBL702983,Compound concentration required to reduce the exponential growth of KB cells by 50%,CC50,F,KB,direct_cytotox,cancer_panel,True,10,A032
+CHEMBL691593,"Tested for the cytotoxic concentration, required to reduce cell growth by 50% in human embryonic lung (HEL) cells.",CC50,F,HEL,direct_cytotox,cancer_panel,True,2,A033
+CHEMBL1017425,Growth inhibition of human NCI/ADR-RES cells,LC50,F,NCI/ADR-RES,direct_cytotox,cancer_panel,True,1,A034
+CHEMBL4007004,Cytotoxicity against human HSC4 cells after 48 hrs by MTT assay,CC50,F,HSC-4,direct_cytotox,cancer_panel,True,1,A035
+CHEMBL1225606,Cytotoxicity against human HeLa cells,CC50,F,HeLa,direct_cytotox,cancer_panel,True,2,A036
+CHEMBL1247481,Cytotoxicity against human A375 cells after 24 hrs by MTT assay,CC50,F,A-375,direct_cytotox,cancer_panel,True,1,A037
+CHEMBL4007003,Cytotoxicity against human HSC3 cells after 48 hrs by MTT assay,CC50,F,HSC-3,direct_cytotox,cancer_panel,True,1,A038
+CHEMBL5524480,Cytotoxicity against human HeLa cells assessed as reduction in cell viability incubated for 24 hrs by MTT assay,CC50,T,HeLa,direct_cytotox,cancer_panel,True,1,A039
+CHEMBL6138655,Cytotoxicity against human MRC5 cells,CC50,T,MRC5,direct_cytotox,non_cancer,True,1,A040
+CHEMBL4194394,Cytotoxicity in mock-infected human MT4 cells assessed as reduction in cell viability by MTT assay,CC50,A,MT4,direct_cytotox,cancer_panel,True,3,A041
+CHEMBL1941352,Cytotoxicity against human CCRF-CEM cells after 96 hrs by MTT assay,CC50,F,CCRF-CEM,direct_cytotox,cancer_panel,True,1,A042
+CHEMBL1017407,Growth inhibition of human UACC62 cells,LC50,F,UACC-62,direct_cytotox,cancer_panel,True,1,A043
+CHEMBL4156215,Cytostatic activity against human HEL cells after 3 days by coulter counter method,CC50,A,HEL,direct_cytotox,cancer_panel,True,1,A044
+CHEMBL1016569,Growth inhibition of human HT-29 cells,LC50,F,HT-29,direct_cytotox,cancer_panel,True,1,A045
+CHEMBL994734,Antiproliferative activity against human SNB75 cells after 72 hrs by ViaLight assay,LC50,F,SNB-75,direct_cytotox,cancer_panel,True,4,A046
+CHEMBL895185,Cytotoxicity against human MT4 cells by MTT assay,CC50,A,MT4,direct_cytotox,cancer_panel,True,2,A047
+CHEMBL2421850,Cytotoxicity against human HT-29 cells after 48 hrs by SRB assay,LC50,F,HT-29,direct_cytotox,cancer_panel,True,2,A048
+CHEMBL4767848,Antiproliferative activity against human HEK293T cells incubated for 48 hrs by MTT assay,CC50,A,HEK-293T,direct_cytotox,non_cancer,True,2,A049
+CHEMBL1036584,Cytotoxicity against human K562 cells after 48 hrs,GI50,F,K562,growth_inhibition,cancer_panel,True,1,A050
+CHEMBL4056047,Antiproliferative activity against human K562 cells after 48 hrs by MTT assay,GI50,F,K562,growth_inhibition,cancer_panel,True,1,A051
+CHEMBL1963866,PUBCHEM_BIOASSAY: NCI human tumor cell line growth inhibition assay. Data for the SNB-75 Central Nervous System cell line. (Class of assay: confirmatory) ,GI50,F,SNB-75,growth_inhibition,cancer_panel,True,593,A052
+CHEMBL4819411,Cytotoxicity against human K562/A02 cells by SRB assay,GI50,F,K562/A02,growth_inhibition,cancer_panel,True,2,A053
+CHEMBL1043013,Anticancer activity against human MOLT4 cells after 48 hrs by sulforhodamine B assay,GI50,F,MOLT-4,growth_inhibition,cancer_panel,True,1,A054
+CHEMBL1292892,Growth inhibition of human U251 cells after 48 hrs by sulforhodamine B assay,GI50,F,U-251,growth_inhibition,cancer_panel,True,1,A055
+CHEMBL4340918,Antiproliferative activity against human PC3 cells incubated for 72 hrs by CellTiter-Glo luminescence assay,GI50,F,PC-3,growth_inhibition,cancer_panel,True,1,A056
+CHEMBL1033330,Cytotoxicity against human MKN28 cells,GI50,F,MKN-28,growth_inhibition,cancer_panel,True,3,A057
+CHEMBL968079,Cytotoxicity against human HT29 cells by MTT assay,GI50,F,HT-29,growth_inhibition,cancer_panel,True,1,A058
+CHEMBL836379,Growth inhibitory activity against human prostate DU-145 cell line,GI50,F,DU-145,growth_inhibition,cancer_panel,True,1,A059
+CHEMBL6084320,Antiproliferative activity against human CAKI-1 cells assessed as growth inhibition incubated for 48 hrs by SRB method,GI50,F,CAKI-1,growth_inhibition,cancer_panel,True,1,A060
+CHEMBL4613344,Antiproliferative activity against human MDA-MB-231 cells assessed as growth inhibition,GI50,F,MDA-MB-231,growth_inhibition,cancer_panel,True,1,A061
+CHEMBL3405271,Antiproliferative activity against human A549 cells after 48 hrs by SRB assay,GI50,F,A549,growth_inhibition,cancer_panel,True,3,A062
+CHEMBL3995810,Growth inhibition of human HT-29 cells incubated for 48 hrs by sulforhodamine B assay,GI50,F,HT-29,growth_inhibition,cancer_panel,True,1,A063
+CHEMBL898005,Growth inhibition of human PC3 cells after 21 hrs by MTT assay,GI50,F,PC-3,growth_inhibition,cancer_panel,True,2,A064
+CHEMBL5159333,Anticancer activity against human OVCAR-4 cells assessed as cell growth inhibition incubated for 48 hrs by SRB assay,GI50,F,OVCAR-4,growth_inhibition,cancer_panel,True,2,A065
+CHEMBL991228,Growth inhibition of human KM20L2 cells,GI50,F,KM-20L2,growth_inhibition,cancer_panel,True,1,A066
+CHEMBL1113584,Growth inhibition of human SW1573 cells after 48 hrs by sulforhodamine B assay,GI50,F,SW1573,growth_inhibition,cancer_panel,True,2,A067
+CHEMBL836386,Growth inhibitory activity against human breast MDA-MB-435 cell line,GI50,F,MDA-MB-435,growth_inhibition,cancer_panel,True,1,A068
+CHEMBL2423921,Growth inhibition of human OVCAR3 cells after 48 hrs by sulforhodamine B assay,GI50,F,OVCAR-3,growth_inhibition,cancer_panel,True,1,A069
+CHEMBL4038937,Growth inhibition of human UACC257 cells incubated for 48 hrs by sulforhodamine B assay,GI50,F,UACC-257,growth_inhibition,cancer_panel,True,10,A070
+CHEMBL747104,Cytotoxicity against ovarian OVCAR-3 cancer cell cultures.,GI50,F,OVCAR-3,growth_inhibition,cancer_panel,True,1,A071
+CHEMBL3062537,Cytotoxicity against Homo sapiens (human) A498 cells after 48 hr by SRB assay,GI50,F,A498,growth_inhibition,cancer_panel,True,1,A072
+CHEMBL973539,Cytotoxicity against human Colo205 cells after 48 hrs by sulforhodamine B assay,GI50,F,COLO 205,growth_inhibition,cancer_panel,True,1,A073
+CHEMBL924468,Growth inhibition of human ACHN cells by SRB assay,GI50,F,ACHN,growth_inhibition,cancer_panel,True,1,A074
+CHEMBL5115197,Anticancer activity against human UO-31 cells assessed as cell growth inhibition incubated for 48 hrs by SRB assay,GI50,F,UO-31,growth_inhibition,cancer_panel,True,1,A075
+CHEMBL4132331,Antiproliferative activity against human K562 cells after 48 hrs by MTT assay,GI50,F,K562,growth_inhibition,cancer_panel,True,2,A076
+CHEMBL4256280,Cytotoxicity against human PC3 cells assessed as growth inhibition after 72 hrs by MTT assay,GI50,F,PC-3,growth_inhibition,cancer_panel,True,2,A077
+CHEMBL892466,Growth inhibition of human IGROV1 cells after 48 hrs by SRB protein assay,GI50,F,IGROV-1,growth_inhibition,cancer_panel,True,2,A078
+CHEMBL3757587,Cytotoxicity against human SK-MEL-5 cells after 48 hrs by SRB method,GI50,F,SK-MEL-5,growth_inhibition,cancer_panel,True,1,A079
+CHEMBL1072040,Anticancer activity against human EKVX cells after 48 hrs by sulforhodamine B assay,GI50,F,EKVX,growth_inhibition,cancer_panel,True,2,A080
+CHEMBL6129254,Growth inhibition of human HL-60 cells assessed as reduction in cell viability measured after 48 hrs by SRB method,GI50,F,HL-60,growth_inhibition,cancer_panel,True,1,A081
+CHEMBL4135945,Cytotoxicity against human MDA-MB-231 cells after 48 hrs by sulforhodamine B assay,GI50,F,MDA-MB-231,growth_inhibition,cancer_panel,True,2,A082
+CHEMBL2013991,Cytotoxicity against human RXF393 cells after 48 hrs by trypan blue dye exclusion assay,GI50,F,RXF 393,growth_inhibition,cancer_panel,True,1,A083
+CHEMBL6129258,Growth inhibition of human K562 cells assessed as reduction in cell viability measured after 48 hrs by SRB method,GI50,F,K562,growth_inhibition,cancer_panel,True,1,A084
+CHEMBL4354085,Antiproliferative activity against human PC3 cells assessed as growth inhibition after 48 hrs by sulforhodamine B assay,GI50,F,PC-3,growth_inhibition,cancer_panel,True,1,A085
+CHEMBL6084501,Growth inhibition of human COLO 205 cells,GI50,F,COLO 205,growth_inhibition,cancer_panel,True,1,A086
+CHEMBL3811819,Cytotoxicity against human MDA-MB-231 cells after 72 hrs by sulforhodamine B assay,GI50,F,MDA-MB-231,growth_inhibition,cancer_panel,True,1,A087
+CHEMBL6129248,Growth inhibition of human MDA-MB-231 cells assessed as reduction in cell viability measured after 48 hrs by SRB method,GI50,F,MDA-MB-231,growth_inhibition,cancer_panel,True,1,A088
+CHEMBL763709,In vivo growth inhibitory activity against human neoplastic PC3 cell line,GI50,F,PC-3,growth_inhibition,cancer_panel,True,1,A089
+CHEMBL5585245,Antiproliferative activity against human DU-145 cells assessed as cell growth inhibition,GI50,F,DU-145,growth_inhibition,cancer_panel,True,1,A090
+CHEMBL761964,Antitumor cytotoxic activity against PC-3 cell line was determined,GI50,F,PC-3,growth_inhibition,cancer_panel,True,1,A091
+CHEMBL1926125,Growth inhibition of cisplatin-resistant human A2780 cells after 96 hrs by sulforhodamine B assay,GI50,F,A2780,growth_inhibition,cancer_panel,True,1,A092
+CHEMBL942353,Growth inhibition of human OVCAR8 cells after 48 hrs by sulforhodamine B assay,GI50,F,OVCAR-8,growth_inhibition,cancer_panel,True,1,A093
+CHEMBL4038932,Growth inhibition of human MALME-3M cells incubated for 48 hrs by sulforhodamine B assay,GI50,F,Malme-3M,growth_inhibition,cancer_panel,True,10,A094
+CHEMBL1058473,Anticancer activity against human SN12C cells after 48 hrs by sulforhodamine B assay,GI50,F,SN12C,growth_inhibition,cancer_panel,True,1,A095
+CHEMBL1021804,Growth inhibition of human U251 cells,GI50,F,U-251,growth_inhibition,cancer_panel,True,2,A096
+CHEMBL6084524,Growth inhibition of human NCI-H226 cells,GI50,F,NCI-H226,growth_inhibition,cancer_panel,True,1,A097
+CHEMBL5119585,Cytotoxicity against human GES1 cells assessed as cell growth inhibition measured after 48 hrs by MTT assay,GI50,T,GES1,growth_inhibition,cancer_panel,True,1,A098
+CHEMBL6084323,Antiproliferative activity against human UACC-257 cells assessed as growth inhibition incubated for 48 hrs by SRB method,GI50,F,UACC-257,growth_inhibition,cancer_panel,True,2,A099
+CHEMBL961673,Cytotoxicity against human PC3 cells after 72 hrs by MTT assay,IC50,F,PC-3,ic50_cytotox,cancer_panel,True,6,A100
+CHEMBL898399,Antiproliferative activity against human HCT116 cells after 72 hrs,IC50,F,HCT-116,ic50_cytotox,cancer_panel,True,1,A101
+CHEMBL4150587,Antiproliferative activity against human K562 cells after 48 hrs by CCK-8 assay,IC50,F,K562,ic50_cytotox,cancer_panel,True,21,A102
+CHEMBL5323787,Cytotoxicity against human HUVEC cells incubated for 48 hrs by CCK-8 assay,IC50,T,HUVEC,ic50_cytotox,non_cancer,True,1,A103
+CHEMBL4629439,Effect on topotecan-induced cytotoxicity against human H460 cells by measuring topotecan IC50 at 1 uM after 72 hrs by MTT assay (Rvb = 37.42 +/- 5.45 nM),IC50,F,NCI-H460,ic50_cytotox,cancer_panel,True,1,A104
+CHEMBL5614532,Antiproliferative activity against human K562 cells assessed as inhibition of cell growth incubated for 48 hrs by MTT assay,IC50,F,K562,ic50_cytotox,cancer_panel,True,1,A105
+CHEMBL4047336,Cytotoxicity against human MDA-MB-231 cells after 72 hrs by SRB assay,IC50,F,MDA-MB-231,ic50_cytotox,cancer_panel,True,1,A106
+CHEMBL4267608,Antiproliferative activity against human Caco2 cells by MTT assay,IC50,F,Caco-2,ic50_cytotox,cancer_panel,True,2,A107
+CHEMBL5040298,Antiproliferative activity against human MDA-MB-231 cells assessed as reduction in cell viability after 48 hrs by MTT assay,IC50,F,MDA-MB-231,ic50_cytotox,cancer_panel,True,1,A108
+CHEMBL5614813,Antiproliferative activity against human A549 cells assessed as reduction in cell viability incubated for 48 hrs by MTT assay,IC50,F,A549,ic50_cytotox,cancer_panel,True,1,A109
+CHEMBL2363851,SANGER: Inhibition of human COLO-684 cell growth in a cell viability assay.,IC50,F,COLO-684,ic50_cytotox,cancer_panel,True,16,A110
+CHEMBL5158470,Antiproliferative activity against human HepG2 cells assessed as reduction in cell viability after 72 hrs by CCK-8 assay,IC50,F,HepG2,ic50_cytotox,hepatic,True,1,A111
+CHEMBL3777389,Cytotoxicity against human Raji cells assessed as cell growth inhibition after 72 hrs by MTT assay,IC50,F,Raji,ic50_cytotox,cancer_panel,True,1,A112
+CHEMBL815116,Inhibition of U937 cell proliferation,IC50,F,U-937,ic50_cytotox,cancer_panel,True,1,A113
+CHEMBL6132346,Cytotoxicity against human L02 cells assessed as inhibition of cell proliferation incubated for 48 hrs by MTT assay,IC50,F,L02,ic50_cytotox,hepatic,True,1,A114
+CHEMBL6183338,Cytotoxicity against human HepG2 cells assessed as inhibition of cell growth incubated for 48 hrs by MTT assay,IC50,F,HepG2,ic50_cytotox,hepatic,True,1,A115
+CHEMBL5249269,Antiproliferative activity against human K562 cells assessed as inhibition of cell growth measured after 72 hrs by CCK8 assay,IC50,F,K562,ic50_cytotox,cancer_panel,True,2,A116
+CHEMBL5151230,Anticancer activity against human BT-474 cells assessed as cell growth inhibition incubated for 48 hrs by MTT assay,IC50,F,BT-474,ic50_cytotox,cancer_panel,True,1,A117
+CHEMBL2049684,Cytotoxicity against human SGC7901 cells after 72 hrs by MTT assay,IC50,F,SGC-7901,ic50_cytotox,cancer_panel,True,3,A118
+CHEMBL2410227,Cytotoxicity against human MCF7 cells by SRB assay,IC50,F,MCF7,ic50_cytotox,cancer_panel,True,2,A119
+CHEMBL1249213,Antiproliferative activity against human HL60 Bcr-abl negative cells assessed as cell viability after 48 hrs by MTT assay,IC50,F,HL-60,ic50_cytotox,cancer_panel,True,1,A120
+CHEMBL3772612,Antiproliferative activity against human MDA-MB-231 cells assessed as reduction in cell viability after 96 hrs by sulforhodamine B assay,IC50,F,MDA-MB-231,ic50_cytotox,cancer_panel,True,1,A121
+CHEMBL4018860,Antiproliferative activity against human MM1S cells measured after 72 hrs by CellTiter-Blue assay,IC50,F,MM1.S,ic50_cytotox,cancer_panel,True,1,A122
+CHEMBL1821148,Cytotoxicity against human A549 cells after 48 hrs by MTT assay,IC50,F,A549,ic50_cytotox,cancer_panel,True,1,A123
+CHEMBL6072710,Cytotoxicity against human IMR-90 cells preincubated 48 hrs with compound followed by 48 incubation in compound free medium by MTT assay,IC50,T,IMR-90,ic50_cytotox,non_cancer,True,1,A124
+CHEMBL5129118,Antiproliferative activity against human HEK293T cells assessed as reduction in cell viability for 48 hrs by MTT assay,IC50,F,HEK-293T,ic50_cytotox,non_cancer,True,1,A125
+CHEMBL4364506,Cytotoxicity against human HL-7702 cells,IC50,F,L02,ic50_cytotox,hepatic,True,1,A126
+CHEMBL5138559,Antiproliferative activity against human SK-HEP1 cells measured after 72 hrs by SRB assay,IC50,F,SK-HEP1,ic50_cytotox,cancer_panel,True,1,A127
+CHEMBL4234612,Cytotoxicity against human 2008 cells,IC50,F,2008,ic50_cytotox,cancer_panel,True,1,A128
+CHEMBL4350041,Antiproliferative activity against human HepG2 cells after 24 hrs by MTT assay,IC50,F,HepG2,ic50_cytotox,hepatic,True,1,A129
+CHEMBL6096816,Antiproliferative activity against human NCI-H2228 cells incubated for 24 hrs by MTT assay,IC50,F,NCI-H2228,ic50_cytotox,cancer_panel,True,2,A130
+CHEMBL4307518,Antiproliferative activity against human HCT116 cells measured after 72 hrs by MTT assay,IC50,F,HCT-116,ic50_cytotox,cancer_panel,True,2,A131
+CHEMBL701201,"Cytotoxicity against mouse K-562 leukemic cell line, by means of standard proliferation assay",IC50,F,K562,ic50_cytotox,cancer_panel,True,1,A132
+CHEMBL5150121,Cytotoxicity against human HepG2 cells by MTT assay,IC50,F,HepG2,ic50_cytotox,hepatic,True,1,A133
+CHEMBL1036041,Cytotoxicity against human U937/GTB cells after 72 hrs by trypan blue exclusion method,IC50,F,U-937/GTB,ic50_cytotox,cancer_panel,True,1,A134
+CHEMBL1292964,Cytotoxicity against human HL60 cells,IC50,F,HL-60,ic50_cytotox,cancer_panel,True,1,A135
+CHEMBL5146923,Cytotoxicity against human PC-3 cells assessed as cell growth inhibition incubated for 48 hrs by SRB method,IC50,F,PC-3,ic50_cytotox,cancer_panel,True,1,A136
+CHEMBL4268712,Antiproliferative activity against human A549 cells after 48 hrs by CCK-8 assay,IC50,F,A549,ic50_cytotox,cancer_panel,True,1,A137
+CHEMBL1926436,Cytotoxicity against c-DDP-resistant human A2780 cells after 24 hrs by crystal violet dye assay,IC50,F,A2780,ic50_cytotox,cancer_panel,True,1,A138
+CHEMBL2363152,SANGER: Inhibition of human CTB-1 cell growth in a cell viability assay.,IC50,F,CTB-1,ic50_cytotox,cancer_panel,True,17,A139
+CHEMBL5249030,Antiproliferative activity against human L02 cells assessed as cell growth inhibition incubated for 72 hrs by MTT assay,IC50,T,L02,ic50_cytotox,hepatic,True,1,A140
+CHEMBL860492,Tumor killing activity in MCF7/ADR drug-resistant cell line by MTT assay,IC50,F,NCI/ADR-RES,ic50_cytotox,cancer_panel,True,1,A141
+CHEMBL3368507,Antiproliferative activity against human KB cells after 48 hrs by MTT assay,IC50,F,KB,ic50_cytotox,cancer_panel,True,1,A142
+CHEMBL2443625,Antiproliferative activity against human MCF7 cells assessed as cell viability after 72 hrs by MTT assay,IC50,F,MCF7,ic50_cytotox,cancer_panel,True,2,A143
+CHEMBL888932,Antiproliferative activity against HT29 cells,IC50,F,HT-29,ic50_cytotox,cancer_panel,True,1,A144
+CHEMBL6084735,Antiproliferative activity against human ZR-75-1 cells assessed as inhibition of cell growth incubated for 48 hrs by MTT assay,IC50,F,ZR-75-1,ic50_cytotox,cancer_panel,True,1,A145
+CHEMBL5637783,Cytotoxicity against human WI-38 cells assessed as inhibition of cell growth incubated for 72 hrs by MTT assay,IC50,T,WI-38,ic50_cytotox,non_cancer,True,1,A146
+CHEMBL4709193,Antiproliferative activity against human MCF7 cells assessed as inhibition of cell proliferation measured after 72 hrs by MTT assay,IC50,F,MCF7,ic50_cytotox,cancer_panel,True,1,A147
+CHEMBL5146448,Antiproliferative activity against human A549 cells after 72 hrs by MTT assay,IC50,F,A549,ic50_cytotox,cancer_panel,True,1,A148
+CHEMBL2156712,Cytotoxicity against human HT-29 cells incubated for 48 hrs by MTT assay,IC50,F,HT-29,ic50_cytotox,cancer_panel,True,1,A149
+CHEMBL1243972,Inhibition of recombinant c-Abl by radioactive phosphotransfer assay in presence of 10 uM ATP,IC50,B,Tyrosine-protein kinase ABL1,EXCLUDE_pharmacology,non_cell,False,2,A150
+CHEMBL4133558,Inhibition of human COX2 assessed as reduction in PGF2alpha production by ELISA,IC50,B,Cytochrome c oxidase subunit 2,EXCLUDE_pharmacology,non_cell,False,3,A151
+CHEMBL4259780,Inhibition of tubulin beta polymerization in human Caco2 cells after 48 hrs by ELISA,IC50,B,Tubulin beta-5 chain,EXCLUDE_pharmacology,non_cell,False,1,A152
+CHEMBL4720830,Inhibition of human Aurora A using [H-LRRASLG] as substrate by [gamma-33P]-ATP assay,IC50,B,Aurora kinase A,EXCLUDE_pharmacology,non_cell,False,1,A153
+CHEMBL4328510,Inhibition of human MSK1 using GRPRTSSFAEG as substrate by [gamma-33P]-ATP assay,IC50,B,Ribosomal protein S6 kinase alpha-5,EXCLUDE_pharmacology,non_cell,False,1,A154
+CHEMBL911029,Displacement of [3H]DHT from human SHBG,IC50,B,Sex hormone-binding globulin,EXCLUDE_pharmacology,non_cell,False,2,A155
+CHEMBL2387798,Inhibition of HDAC8 (unknown origin),IC50,B,Histone deacetylase 8,EXCLUDE_pharmacology,non_cell,False,1,A156
+CHEMBL5628886,Inhibition of HDAC4 (unknown origin) expressed in baculovirus infected in Sf9 cells using RHKKAc as substrate preincubated for 5 to 10 mins followed by substrate addition measured after 2 hrs by fluorescence based assay,IC50,B,Histone deacetylase 4,EXCLUDE_pharmacology,non_cell,False,1,A157
+CHEMBL3869877,Inhibition of COX-2 (unknown origin),IC50,B,Prostaglandin G/H synthase 2,EXCLUDE_pharmacology,non_cell,False,1,A158
+CHEMBL1176163,Cytotoxicity against human H9 cells after 4 days by coulter counter,IC50,A,H9,EXCLUDE_pharmacology,cancer_panel,False,1,A159
+CHEMBL5731541,"Enzyme Assay: The potential of the compounds of the present invention to inhibit acetylcholinesterase and butyrylcholinesterase enzymes were tested according to the method of Ellman et.al. (i.e., Ellman, G. L., Courtney, K. D., Andres, V., and Featherstone, R. M., Biochem. Pharmacol., 1961, 7, 88-95).Human recombinant acetylcholinesterase and human recombinant butyrylcholinesterase were employed. Each reaction mixture contained the enzyme (either ACHE or BCHE) solution, DTNB and sample in Tris HCl buffer solution. The reactions were initiated by the addition of the substrate (either acetylthiocholine iodide or butyrylthiocholine iodide, respectively for ACHE and BCHE enzymes). The enzyme catalyzed formation of the yellow color was measured at 412 nm in terms of the calculation of enzyme activity concomitant to the presence of an inhibitor activity.",IC50,B,Cholinesterase,EXCLUDE_pharmacology,cancer_panel,False,1,A160
+CHEMBL4311836,Inhibition of human PARP10 catalytic domain assessed as reduction in MARylation of His6-tagged SRPK2 substrate after 60 mins in presence of NAD+ by chemifluorescence assay,IC50,B,Protein mono-ADP-ribosyltransferase PARP10,EXCLUDE_pharmacology,non_cell,False,2,A161
+CHEMBL4310101,Displacement of Fl-JQ1 from BRD4 C-terminal bromodomain 2 H437D mutant (unknown origin) expressed in Escherichia coli Bl21(DE3) by fluorescence polarization assay,IC50,B,Bromodomain-containing protein 4,EXCLUDE_pharmacology,non_cell,False,1,A162
+CHEMBL830982,Inhibition of AR-dimerization in CHO-K1 cells expressing human androgen receptor,IC50,B,Androgen receptor,EXCLUDE_pharmacology,non_cell,False,1,A163
+CHEMBL3421371,Cytotoxicity against human HUVEC cells after 2 days by MTT assay,IC50,A,HUVEC,EXCLUDE_pharmacology,non_cancer,False,1,A164
+CHEMBL3108316,Inhibition of SRC (unknown origin),IC50,B,Proto-oncogene tyrosine-protein kinase Src,EXCLUDE_pharmacology,non_cell,False,2,A165
+CHEMBL3112166,Inhibition of HDAC4 in human Jurkat E6.1 cells using Boc-Lys-Ac as substrate incubated for 2 hrs prior to substrate addition measured after 3 hrs by fluorescence assay,IC50,B,Histone deacetylase 4,EXCLUDE_pharmacology,non_cell,False,1,A166
+CHEMBL3630474,Inhibition of human ROCK1 by kinase inhibition assay,IC50,B,Rho-associated protein kinase 1,EXCLUDE_pharmacology,non_cell,False,1,A167
+CHEMBL4679402,Cytotoxicity against human MCF-10A cells after 48 hrs by MTT assay,IC50,A,MCF-10A,EXCLUDE_pharmacology,non_cancer,False,1,A168
+CHEMBL5735569,Enzyme Assay: The inhibitory activity of panobinostat dissolved in DMSO and that of the HP-β-CD panobinostat adduct (prepared as described in Example 1) were compared against HDAC types 1-11. Both were tested in singlicate 10-dose IC50 mode with 3-fold serial dilution starting at 10 μM against 11 HDACs.,IC50,B,Histone deacetylase 3,EXCLUDE_pharmacology,non_cell,False,1,A169
+CHEMBL980081,Antiinflammatory activity against human A549 cells assessed as inhibition of IL-1-alpha-induced ICAM1 expression treated after 1 hr before IL1alpha challenge,IC50,F,A549,EXCLUDE_pharmacology,cancer_panel,False,3,A170
+CHEMBL4673925,Inhibition of HDAC8 (unknown origin) using MAZ-1675 as substrate preincubated for 10 mins followed by substrate addition and shaken for 60 secs,IC50,B,Histone deacetylase 8,EXCLUDE_pharmacology,non_cell,False,1,A171
+CHEMBL4823889,Inhibition of recombinant human HDAC1 using Ac-GAK(Ac)-AMC as substrate preincubated for 10 mins followed by substrate addition and measured after 30 mins by fluorescence-based assay,IC50,B,Histone deacetylase 1,EXCLUDE_pharmacology,non_cell,False,1,A172
+CHEMBL4012004,Cytotoxicity against human HaCaT cells after 72 hrs by neutral red uptake assay,IC50,A,HaCaT,EXCLUDE_pharmacology,non_cancer,False,1,A173
+CHEMBL2169014,Inhibition of DNA polymerase beta,IC50,B,DNA polymerase beta,EXCLUDE_pharmacology,non_cell,False,1,A174
+CHEMBL677887,Inhibition of Epidermal growth factor receptor,IC50,B,Epidermal growth factor receptor,EXCLUDE_pharmacology,non_cell,False,1,A175
+CHEMBL2039069,Cytotoxicity against human HeLa cells,IC50,A,HeLa,EXCLUDE_pharmacology,cancer_panel,False,1,A176
+CHEMBL3745493,Inhibition of recombinant human COX-2 preincubated for 15 mins by fluorescence analysis,IC50,B,Prostaglandin G/H synthase 2,EXCLUDE_pharmacology,non_cell,False,4,A177
+CHEMBL1067316,Cytotoxicity against human HS27 cells by MTT assay,IC50,A,HS27,EXCLUDE_pharmacology,cancer_panel,False,1,A178
+CHEMBL3379942,Anticancer activity against human A549 cells by HTS assay,IC50,F,A549,EXCLUDE_pharmacology,cancer_panel,False,2,A179
+CHEMBL4328455,Inhibition of human IRAK4 using MBP as substrate by [gamma-33P]-ATP assay,IC50,B,Interleukin-1 receptor-associated kinase 4,EXCLUDE_pharmacology,non_cell,False,1,A180
+CHEMBL1804216,Antiproliferative activity against human MRC5 cells,IC50,A,MRC5,EXCLUDE_pharmacology,non_cancer,False,1,A181
+CHEMBL700472,Inhibition of adenosine diphosphate (ADP) induced human platelet aggregation,IC50,F,Homo sapiens,EXCLUDE_pharmacology,cancer_panel,False,1,A182
+CHEMBL648337,Inhibitory activity against angiotensin converting enzyme (ACE),IC50,F,Angiotensin-converting enzyme,EXCLUDE_pharmacology,non_cell,False,1,A183
+CHEMBL4773579,Inhibition of recombinant human GST-fused HDAC3/NCOR1 (397 to 503 residues) expressed in baculovirus infected insect cells using Ac-Leu-Gly-Lys(Ac)-AMC as substrate measured after 30 mins by fluorescence assay,IC50,B,Histone deacetylase 3/NCoR1,EXCLUDE_pharmacology,non_cell,False,1,A184
+CHEMBL4328601,Inhibition of human SGK2 using KGSGSGRPRTSSFAEG as substrate by [gamma-33P]-ATP assay,IC50,B,Serine/threonine-protein kinase Sgk2,EXCLUDE_pharmacology,non_cell,False,1,A185
+CHEMBL2338929,Cytotoxicity against human A431 cells after 72 hrs by crystal violet staining method,IC50,A,A-431,EXCLUDE_pharmacology,cancer_panel,False,1,A186
+CHEMBL4832359,Inhibition of KDM4D (unknown origin),IC50,B,Lysine-specific demethylase 4D,EXCLUDE_pharmacology,non_cell,False,1,A187
+CHEMBL702328,Compound was evaluated for production of leukotriene B4 in human whole blood (HWB) activated with ionophore A-23187.,IC50,F,Homo sapiens,EXCLUDE_pharmacology,cancer_panel,False,1,A188
+CHEMBL3812743,Inhibition of Abl (unknown origin),IC50,B,Tyrosine-protein kinase ABL1,EXCLUDE_pharmacology,non_cell,False,2,A189
+CHEMBL4711836,Cytotoxicity against HUVEC assessed as reduction in cell viability by MTT assay,IC50,A,HUVEC,EXCLUDE_pharmacology,non_cancer,False,1,A190
+CHEMBL3819956,Inhibition of of human TREK1 expressed in CHO cells assessed as reduction in channel currents,IC50,B,Potassium channel subfamily K member 2,EXCLUDE_pharmacology,non_cell,False,1,A191
+CHEMBL815282,The IC50 value was measured on UO-31 cell line in renal tumor type.,IC50,F,UO-31,EXCLUDE_pharmacology,cancer_panel,False,1,A192
+CHEMBL616807,Binding affinity against 5-hydroxytryptamine 1B receptor,IC50,B,5-hydroxytryptamine receptor 1B,EXCLUDE_pharmacology,non_cell,False,1,A193
+CHEMBL1285706,Inhibition of human carbonic anhydrase 1 esterase activity by spectrophotometry,IC50,B,Carbonic anhydrase 1,EXCLUDE_pharmacology,non_cell,False,2,A194
+CHEMBL999597,Inhibition of human PDE4D3 in cytosolic fraction of lung,IC50,B,"3',5'-cyclic-AMP phosphodiesterase 4D",EXCLUDE_pharmacology,non_cell,False,1,A195
+CHEMBL1963930,PUBCHEM_BIOASSAY: Dose Response selectivity of inhibitors of Striatal-Enriched Phosphatase (STEP) in a SHP2 (PTPN11) Inhibition Assay. (Class of assay: confirmatory) ,IC50,F,Tyrosine-protein phosphatase non-receptor type 11,EXCLUDE_pharmacology,non_cell,False,1,A196
+CHEMBL806860,Plasma renin inhibitory activity was evaluated in lyophilized human plasma with 0.1%EDTA,IC50,B,Renin,EXCLUDE_pharmacology,cancer_panel,False,1,A197
+CHEMBL3579953,Inhibition of human placental HexA using MUGS substrate incubated for 1 to 2 hrs at pH 4.5 by spectrofluorometry,IC50,B,Beta-N-acetyl-D-hexosaminidase-A/B,EXCLUDE_pharmacology,non_cell,False,1,A198
+CHEMBL4629504,Reversal of human ABCG2-mediated multidrug resistance in HEK293/R482 cells assessed as effect on mitoxantrone-induced cytotoxicity by measuring mitoxantrone IC50 at 3 uM after 72 hrs by CCK8 assay (Rvb = 50.66 +/- 6.88 nM),IC50,B,Broad substrate specificity ATP-binding cassette transporter ABCG2,EXCLUDE_pharmacology,non_cell,False,1,A199
+CHEMBL834478,Effective concentration of the compound to inhibit HIV-1 mutant Y181C replication in HIV-infected MT-4 cells,EC50,F,MT4,EXCLUDE_other,cancer_panel,False,2,A200
+CHEMBL655472,Concentration required to protect CEM/0 cells against the cytopathicity of HIV-1 by 50%.,EC50,F,CCRF-CEM,EXCLUDE_other,cancer_panel,False,1,A201
+CHEMBL828176,Effective concentration to stimulate human Dopamine receptor D4.2 mediated [3H]thymidine incorporation into growing cells using mitogenesis assay,EC50,B,D(4) dopamine receptor,EXCLUDE_other,non_cell,False,1,A202
+CHEMBL883270,Concentration required to protect CEM/0 cells against the cytopathicity of HIV-2 by 50%.,EC50,F,CCRF-CEM,EXCLUDE_other,cancer_panel,False,1,A203
+CHEMBL1013731,Agonist activity at human recombinant motilin receptor expressed in HEK293 cells by FLIPR assay,EC50,F,Motilin receptor,EXCLUDE_other,non_cell,False,1,A204
+CHEMBL6137936,Activation of human PXR transfected in HEK293T cells assessed as regulation of CYP3A4 expression incubated for 1 hrs and measured after 45 mins of shaking by chemiluminescence based dual fluorescence reporter gene assay,EC50,T,Nuclear receptor subfamily 1 group I member 2,EXCLUDE_other,non_cell,False,1,A205
+CHEMBL5367012,Inhibition of NOX2 (unknown origin) transfected in HEK cells,EC50,B,NADPH oxidase 2,EXCLUDE_other,non_cell,False,1,A206
+CHEMBL911055,Activation of MMTV in HeLa cells measured by luciferase activity,EC50,F,HeLa,EXCLUDE_other,cancer_panel,False,2,A207
+CHEMBL4343756,Agonist activity at recombinant human GPR84 expressed in CHO cell membranes co-expressing beta-arrestin2 assessed as inhibition of forskolin-stimulated [3H]cAMP accumulation preincubated for 5 mins followed by forskolin stimulation and measured after 15 mins by radioactive assay,EC50,F,G-protein coupled receptor 84,EXCLUDE_other,non_cell,False,1,A208
+CHEMBL837184,Compound concentration required to achieve 50% protection of infected MT-4 cells from K103N-Y181C strain was determined by the MTT method,EC50,F,MT4,EXCLUDE_other,cancer_panel,False,2,A209
+CHEMBL701216,Evaluated for K-ATP activity in terms of stable twitch response through field-stimulated landrace pig detrusor assay,EC50,F,Sulfonylurea receptors; K-ATP channels,EXCLUDE_other,non_cell,False,1,A210
+CHEMBL4428413,Cytotoxicity against human A549 cells assessed as reduction in cell proliferation after 96 hrs by sulforhodamine B assay,EC50,F,A549,EXCLUDE_other,cancer_panel,False,3,A211
+CHEMBL4476913,Cytotoxic activity against human NCI-H2171 cells assessed as reduction in cell viability incubated for 3 days by ATPlite assay,EC50,F,NCI-H2171,EXCLUDE_other,cancer_panel,False,1,A212
+CHEMBL711807,Effective concentration of compound against HIV-1 IIIB strain in MT-4 cells,EC50,F,MT4,EXCLUDE_other,cancer_panel,False,2,A213
+CHEMBL665576,Tested for caspase activation activity in colorectal DLD-1 cell line,EC50,F,DLD-1,EXCLUDE_other,cancer_panel,False,1,A214
+CHEMBL5372615,Phototoxicity against human AGS cells assessed as reduction in cell growth preincubated with compound for 24 hrs under dark condition and measured after 48 hrs by SRB assay,EC50,F,AGS,EXCLUDE_other,cancer_panel,False,5,A215
+CHEMBL698888,The compound was tested for inhibition of human splenocyte proliferation by [3H]thymidine incorporation,EC50,F,Homo sapiens,EXCLUDE_other,cancer_panel,False,1,A216
+CHEMBL805023,Transactivation potency for Retinoic acid receptor gamma,EC50,B,Retinoic acid receptor gamma,EXCLUDE_other,non_cell,False,1,A217
+CHEMBL4414389,Agonist activity RARbeta (unknown origin) assessed as induction of receptor transactivation,EC50,B,Retinoic acid receptor beta,EXCLUDE_other,non_cell,False,1,A218
+CHEMBL3531532,Activation of human PXR expressed in human HepG2 (DPX-2) cells assessed as induction of CYP3A4 after 24 hrs by luminescent analysis,EC50,A,Nuclear receptor subfamily 1 group I member 2,EXCLUDE_other,non_cell,False,13,A219
+CHEMBL4013760,Agonist activity at human 5-HT2A receptor expressed in Flp-IN HEK293 cells assessed as induction of calcium flux measured every second for 5 mins by Fluo-4 dye based FLIPR assay,EC50,A,5-hydroxytryptamine receptor 2A,EXCLUDE_other,non_cell,False,2,A220
+CHEMBL4374490,Agonist activity at ER (unknown origin) by Alpha Screen assay,EC50,B,Estrogen receptor,EXCLUDE_other,non_cell,False,1,A221
+CHEMBL4196481,Antiproliferative activity against human SEM cells after 72 hrs by CelTiter-Glo assay,EC50,F,SEM,EXCLUDE_other,cancer_panel,False,1,A222
+CHEMBL701976,Ability to stimulate Rb+ efflux from human K177 cell preparations containing human alpha4-beta2 receptors,EC50,F,K177 cell line,EXCLUDE_other,cancer_panel,False,1,A223
+CHEMBL3535223,Induction of CYP3A4 in human hepatocytes after 72 hrs relative to vehicle-treated control,EC50,A,Cytochrome P450 3A4,EXCLUDE_other,non_cell,False,1,A224
+CHEMBL804949,Transcriptional activation in CV-1 cells expressing Retinoic acid receptor RAR gamma,EC50,F,Retinoic acid receptor gamma,EXCLUDE_other,non_cell,False,1,A225
+CHEMBL3618598,Cytotoxicity against human SK-MEL-28 cells after 96 hrs by MTT assay,EC50,F,SK-MEL-28,EXCLUDE_other,cancer_panel,False,1,A226
+CHEMBL2390171,Antagonist activity at FXR (unknown origin) expressed in human HepG2 cells co-expressing RXR assessed as inhibition of CDCA-induced transactivation after 18 hrs by luciferase reporter gene assay,EC50,B,Bile acid receptor,EXCLUDE_other,non_cell,False,1,A227
+CHEMBL838106,Cytotoxicity against HeLa cell lines,EC50,F,HeLa,EXCLUDE_other,cancer_panel,False,1,A228
+CHEMBL713019,Effective concentration of peptide at 50% maximal cAMP generation,EC50,F,Melanocortin receptor 5,EXCLUDE_other,non_cell,False,1,A229
+CHEMBL5317650,Antiproliferative activity against androgen-insensitive human PC-3 cells assessed as reduction in cell viability measured after 72 hrs by MTS assay,EC50,F,PC-3,EXCLUDE_other,cancer_panel,False,2,A230
+CHEMBL5550985,Inhibition of 6His-tagged wild type CDK12/cyclin K (unknown origin) infected in insect cells incubated for 1 hr by TR-FRET assay,EC50,B,CDK12/Cyclin K,EXCLUDE_other,cancer_panel,False,1,A231
+CHEMBL4397570,Agonist activity at beta2-adrenergic receptor (unknown origin) expressed in HEK293T cells harboring GFP/Rluc2-tagged beta-arrestin2 assessed as increase in beta-arrestin2 recruitment incubated for 5 mins in presence of GSK2 and coelenterazine 400a by BRET assay,EC50,B,Beta-2 adrenergic receptor,EXCLUDE_other,non_cell,False,1,A232
+CHEMBL5255830,Agonist activity at 5-HT2AR (unknown origin) stably expressed in HEK293 cells measured after 1 hr by fluorescence based Ca2+/Fluo-4 assay,EC50,B,5-hydroxytryptamine receptor 2A,EXCLUDE_other,non_cell,False,2,A233
+CHEMBL4809363,Cytotoxicity against human K562 cells after 72 hrs by CellTiter Glo assay,EC50,F,K562,EXCLUDE_other,cancer_panel,False,1,A234
+CHEMBL957594,Agonist activity at human 5HT2C receptor expressed in HEK293 cells assessed as calcium flux by FLIPR assay,EC50,F,5-hydroxytryptamine receptor 2C,EXCLUDE_other,non_cell,False,1,A235
+CHEMBL5152969,Agonist activity at FXR (unknown origin) expressed in human HepG2 cells co-transfected with human RXR incubated for 24 hrs by cell-based luciferase transactivation assay,EC50,B,Bile acid receptor,EXCLUDE_other,non_cell,False,1,A236
+CHEMBL3998503,Cytotoxicity against human A2780 cells after 96 hrs by SRB assay,EC50,F,A2780,EXCLUDE_other,cancer_panel,False,3,A237
+CHEMBL796050,Transcriptional activation in CV-1 cells expressing Retinoic acid receptor RAR beta,EC50,F,Retinoic acid receptor beta,EXCLUDE_other,non_cell,False,1,A238
+CHEMBL824830,Effective Concentration of compound to inhibit the growth of human LOX-IMVI cells,EC50,F,LOX IMVI,EXCLUDE_other,cancer_panel,False,1,A239
+CHEMBL4196484,Antiproliferative activity against human HepG2 cells after 72 hrs by CelTiter-Glo assay,EC50,F,HepG2,EXCLUDE_other,hepatic,False,2,A240
+CHEMBL716356,Evaluated for agonist activity at cloned Melanocortin 3 receptor,EC50,F,Melanocortin receptor 3,EXCLUDE_other,non_cell,False,1,A241
+CHEMBL4198094,Cytotoxicity against human THP1 cells assessed as reduction in cell viability after 24 hrs by propidium iodide staining based fluorescence microscopic analysis,EC50,A,THP-1,EXCLUDE_other,cancer_panel,False,2,A242
+CHEMBL4268985,Cytotoxicity against human 8505C cells after 96 hrs by sulforhodamine B assay,EC50,F,8505C,EXCLUDE_other,cancer_panel,False,1,A243
+CHEMBL1614446,PUBCHEM_BIOASSAY: Confirmation Dose Response screen for compounds that protect hERG from block by proarrhythmic agents. (Class of assay: confirmatory) [Related pubchem assays: 1511 (Primary HTS assay for 305616 compounds.)],EC50,A,Voltage-gated inwardly rectifying potassium channel KCNH2,EXCLUDE_other,non_cell,False,2,A244
+CHEMBL1805666,Transrepression activity of glucocorticoid receptor in human A549 cells assessed as inhibition of IL1beta-stimulated NFkappaB-dependent E-selectin transcription by luciferase reporter gene assay,EC50,B,Glucocorticoid receptor,EXCLUDE_other,non_cell,False,2,A245
+CHEMBL4681041,Agonist activity at human GR,EC50,B,Glucocorticoid receptor,EXCLUDE_other,non_cell,False,1,A246
+CHEMBL2060400,Antiproliferative activity against human TPC1 cells,EC50,F,TPC1,EXCLUDE_other,cancer_panel,False,1,A247
+CHEMBL1260650,Agonist activity at human nAChR alpha4beta2 in human SH-EP1 cells assessed as induction in rubidium efflux,EC50,F,Neuronal acetylcholine receptor; alpha4/beta2,EXCLUDE_other,non_cell,False,1,A248
+CHEMBL673864,Ability to activate estrogen receptor 2-mediated transcription.,EC50,F,Estrogen receptor beta,EXCLUDE_other,non_cell,False,2,A249
+CHEMBL3528877,Activation of human PXR expressed in human LS174T cells,EC50,A,Nuclear receptor subfamily 1 group I member 2,EXCLUDE_other,non_cell,False,1,A250
+CHEMBL5625289,Inhibition of wild type IDH1 (unknown origin),IC50,B,Isocitrate dehydrogenase [NADP] cytoplasmic,EXCLUDE_pharmacology,non_cell,False,1,A251
+CHEMBL5230436,Inhibition of human recombinant ACE2 at 50 uM using (7Mca-Y-V-A- D -A-P- K(Knp) as a flurogenic substrate measured after 10 mins by fluorescence based analysis,IC50,B,Angiotensin-converting enzyme 2,EXCLUDE_pharmacology,non_cell,False,1,A252
+CHEMBL5720637,Inhibition of human c-Src using poly[Glu:Tyr] (4:1) as substrate preincubated for 20 mins followed by [gamma-33P]-ATP addition and measured after 120 mins by radiometric Hot-SpotSM Kinase assay,IC50,B,Proto-oncogene tyrosine-protein kinase Src,EXCLUDE_pharmacology,non_cell,False,1,A253
+CHEMBL4146405,Inhibition of CYP2D6 (unknown origin) after 2 hrs by firefly luciferase-luminescence based P450-glo assay,IC50,A,Cytochrome P450 2D6,EXCLUDE_pharmacology,non_cell,False,1,A254
+CHEMBL3225460,Inhibition of TrkA (unknown origin),IC50,B,High affinity nerve growth factor receptor,EXCLUDE_pharmacology,non_cell,False,1,A255
+CHEMBL4620320,Inhibition of HDAC6 (unknown origin),IC50,B,Protein deacetylase HDAC6,EXCLUDE_pharmacology,non_cell,False,1,A256
+CHEMBL3888529,"Fluorescent Activity Assay: The HDAC activity was performed using the HDAC fluorescent activity assay kit (BIOMOL, Plymouth Meeting, Pa., USA) according to the manufacturer's instructions. Briefly, recombinant proteins of HDAC1 or HDAC6 were incubated with test compounds, and HDAC reaction was initiated by addition of Fluor-de-Lys substrate. Samples were incubated for 10 min at room temperature, followed by adding developer to stop the reaction. Fluorescence was measured by fluorometric reader with excitation at 360 nm and emission at 460 nm. The HDAC activity was expressed as arbitrary fluorescence units (AFU).",IC50,B,Protein deacetylase HDAC6,EXCLUDE_pharmacology,non_cell,False,2,A257
+CHEMBL5445239,"Affinity Phenotypic Cellular interaction: (MTT assay (cytotoxicity using MCF7 cells, 72 h incubation)) EUB0000650a CDK2",IC50,F,Cyclin-dependent kinase 2,ic50_cytotox,non_cell,False,1,A258
+CHEMBL3830439,Inhibition of chymotrypsin like activity of 20S proteasome (unknown origin) using suc-leu-leu-val-tyr-AMC as substrate after 40 mins in presence of 100 nM copper by fluorescence assay,IC50,B,Proteasome Macropain subunit MB1,EXCLUDE_pharmacology,non_cell,False,1,A259
+CHEMBL5381006,Inhibition of human recombinant HDAC1 using Boc-Lys(Ac)-AMC as substrate incubated for 1 hrs in presence of illumination with 365 nm light by fluorescence based assay,IC50,B,Histone deacetylase 1,EXCLUDE_pharmacology,non_cell,False,1,A260
+CHEMBL4810364,Inhibition of COX1 (unknown origin) expressed in HEK293 TRex cells assessed as reduction in PGE2 production using arachidonic acid as substrate preincubated for 60 mins followed by substrate addition for 1 hr in presence of 10% FBS by RapidFire High-Throughput Mass Spectrometry,IC50,A,Prostaglandin G/H synthase 1,EXCLUDE_pharmacology,non_cell,False,1,A261
+CHEMBL805433,Inhibition of recombinant human Steroid 5-alpha-reductase type 2,IC50,B,3-oxo-5-alpha-steroid 4-dehydrogenase 2,EXCLUDE_pharmacology,non_cell,False,1,A262
+CHEMBL3789696,Inhibition of full length insulin receptor (unknown origin) transfected in Ba/F3 cells assessed as cell proliferation,IC50,B,Insulin receptor,EXCLUDE_pharmacology,non_cell,False,1,A263
+CHEMBL3366443,Inhibition of human CYP11B1 expressed in V79 MZ cells pretreated with compound for 1 hr followed by addition of 500 nM 11-deoxycorticosterone for 3 hrs by HPLC analysis,IC50,B,"Cytochrome P450 11B1, mitochondrial",EXCLUDE_pharmacology,non_cell,False,2,A264
+CHEMBL5238063,Inhibition of alpha-glucosidase (unknown origin) using pNPG as substrate preincubated with enzyme for 15 mins followed by substrate addition and measured after 10 mins by microplate reader analysis,IC50,B,Maltase-glucoamylase,EXCLUDE_pharmacology,non_cell,False,1,A265
+CHEMBL4720712,Inhibition of human GRK7 using casein as substrate by [gamma-33P]-ATP assay,IC50,B,Rhodopsin kinase GRK7,EXCLUDE_pharmacology,non_cell,False,1,A266
+CHEMBL5370346,Inhibition of N-terminal GST tagged human recombinant HDAC6 (1 to 1215 residues) expressed in Sf9 insect cells using Z-Lys(Ac)-AMC as fluorogenic substrate preincubated for 2 hrs followed by substrate addition and measured after 90 mins by microplate reader analysis,IC50,B,Protein deacetylase HDAC6,EXCLUDE_pharmacology,non_cell,False,1,A267
+CHEMBL4388239,Inhibition of human CYP2C9 expressed in baculovirus infected insect cells using beetle D-luciferin as substrate preincubated for 30 mins followed by NADPH addition and measured after 30 mins by CYP450-Glo assay,IC50,A,Cytochrome P450 2C9,EXCLUDE_pharmacology,non_cell,False,4,A268
+CHEMBL1638138,Inhibition of human HDAC in HeLa cells by fluorescent activity assay,IC50,B,Histone deacetylase,EXCLUDE_pharmacology,non_cell,False,1,A269
+CHEMBL932452,Inhibition of HDAC8 expressed in Escherichia coli,IC50,B,Histone deacetylase 8,EXCLUDE_pharmacology,non_cell,False,1,A270
+CHEMBL5365558,Inhibition of ABCG2 (unknown origin)-mediated mitoxantrone efflux,EC50,B,Broad substrate specificity ATP-binding cassette transporter ABCG2,EXCLUDE_other,non_cell,False,1,A271
+CHEMBL692133,Tested in vitro for the inhibition of HMG-CoA reductase from partially purified microsomal preparations.,IC50,B,3-hydroxy-3-methylglutaryl-coenzyme A reductase,EXCLUDE_pharmacology,non_cell,False,2,A272
+CHEMBL3599826,Inhibition of estrogen receptor alpha (unknown origin)-SRC1 coactivator interaction incubated for 1 hr by receptor cofactor assay system based method,IC50,B,Estrogen receptor,EXCLUDE_pharmacology,non_cell,False,1,A273
+CHEMBL2404670,Inhibition of human AChE using acetylthiocholine iodide as substrate treated 5 mins before substrate addition measured up to 4 mins by Ellman's method,IC50,B,Acetylcholinesterase,EXCLUDE_pharmacology,non_cell,False,1,A274
+CHEMBL4625056,Inhibition of recombinant human N-terminal GST-tagged EGFR (669 to 1210 residues) expressed in baculovirus expression system by competitive binding assay,IC50,B,Epidermal growth factor receptor,EXCLUDE_pharmacology,non_cell,False,1,A275
+CHEMBL828940,Inhibition of GR-mediated tyrosine amino transferase activity in human HepG2 cells,EC50,B,Glucocorticoid receptor,EXCLUDE_other,non_cell,False,1,A276
+CHEMBL3791187,Inhibition of human N-terminal His6-tagged KDM4E catalytic domain (1 to 337 residues) expressed in Escherichia coli using ARK(me3)STGGK as substrate preincubated for 15 mins measured after 30 mins by FDH coupled enzyme assay,IC50,B,Lysine-specific demethylase 4E,EXCLUDE_pharmacology,non_cell,False,1,A277
+CHEMBL4187356,Inhibition of alpha-glucosidase (unknown origin) using PNP-G as substrate measured for 15 mins by spectrophotometry,IC50,B,Alpha glucosidase,EXCLUDE_pharmacology,non_cell,False,1,A278
+CHEMBL5261134,Inhibition of Alpha-glucosidase (unknown origin),IC50,B,Maltase-glucoamylase,EXCLUDE_pharmacology,non_cell,False,1,A279
+CHEMBL5735575,Enzyme Assay: The inhibitory activity of panobinostat dissolved in DMSO and that of the HP-β-CD panobinostat adduct (prepared as described in Example 1) were compared against HDAC types 1-11. Both were tested in singlicate 10-dose IC50 mode with 3-fold serial dilution starting at 10 μM against 11 HDACs.,IC50,B,Histone deacetylase 9,EXCLUDE_pharmacology,non_cell,False,1,A280
+CHEMBL5580336,Inhibition of HDAC1 (unknown origin) using fluorophore tripeptide substrate preincubated for 10 mins followed by substrate addition and measured for 30 mins by microtiter plate reader analysis,IC50,B,Histone deacetylase 1,EXCLUDE_pharmacology,non_cell,False,1,A281
+CHEMBL6138477,Inhibition of recombinant HDAC6 (unknown origin) using Boc-Lys (acetyl)-AMC as substrate preincubated for 15 mins followed by substrate addition and measured after 2 hrs by fluorescence based plate reader analysis,IC50,B,Protein deacetylase HDAC6,EXCLUDE_pharmacology,non_cell,False,1,A282
+CHEMBL4709991,Inhibition of recombinant human N-terminal GST-HIS6 fused RET V804M mutant C-terminal domain (H658 to S1114 residues) expressed in Sf9 insect cells using TRK-C-derived peptide as substrate in presence of [33P]-ATP by filter binding assay,IC50,B,Proto-oncogene tyrosine-protein kinase receptor Ret,EXCLUDE_pharmacology,non_cell,False,1,A283
+CHEMBL1115822,Inhibition of PTP1B mediated pNPP hydrolysis,IC50,B,Tyrosine-protein phosphatase non-receptor type 1,EXCLUDE_pharmacology,non_cell,False,1,A284
+CHEMBL884437,In vitro inhibition of human dihydrofolate reductase (DHFR),IC50,B,Dihydrofolate reductase,EXCLUDE_pharmacology,non_cell,False,1,A285
+CHEMBL3584716,Modulation of P-gp (unknown origin) transfected in human MDA435/LCC6MDR cells assessed as reversible of paclitaxel resistance measured as IC50 for paclitaxel at 10 uM after 5 days by CellTiter 96 Aqueous assay,IC50,B,ATP-dependent translocase ABCB1,EXCLUDE_pharmacology,non_cell,False,1,A286
+CHEMBL1119431,Agonist activity at ERbeta expressed in yeast assessed as alpha-galactosidase activity,EC50,F,Estrogen receptor beta,EXCLUDE_other,non_cell,False,1,A287
+CHEMBL4720605,Inhibition of human PDK1 using MBP as substrate by [gamma-33P]-ATP assay,IC50,B,"[Pyruvate dehydrogenase (acetyl-transferring)] kinase isozyme 1, mitochondrial",EXCLUDE_pharmacology,non_cell,False,1,A288
+CHEMBL5720668,Inhibition of human CDK7/Cyclin H/MNAT1 using myelin basic protein as substrate preincubated for 20 mins followed by [gamma-33P]-ATP addition and measured after 120 mins by radiometric Hot-SpotSM Kinase assay,IC50,B,CDK7/Cyclin H/MNAT1,EXCLUDE_pharmacology,non_cell,False,1,A289

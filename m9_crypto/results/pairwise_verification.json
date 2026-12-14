@@ -1,0 +1,435 @@
+{
+ "folds": [
+  {
+   "fold": "CN-MIC rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 16221,
+   "n_between": 1601703
+  },
+  {
+   "fold": "CN-MIC rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 15230,
+   "n_between": 2028200
+  },
+  {
+   "fold": "CN-MIC rep 2",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 10160,
+   "n_between": 1369200
+  },
+  {
+   "fold": "CN-MIC rep 3",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 14734,
+   "n_between": 1660596
+  },
+  {
+   "fold": "CN-MIC rep 4",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 7595,
+   "n_between": 1280405
+  },
+  {
+   "fold": "CN-MIC rep 5",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 10311,
+   "n_between": 1623839
+  },
+  {
+   "fold": "CN-MIC rep 6",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 17907,
+   "n_between": 1731453
+  },
+  {
+   "fold": "CN-MIC rep 7",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 17152,
+   "n_between": 1881119
+  },
+  {
+   "fold": "CN-MIC rep 8",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 5399,
+   "n_between": 970069
+  },
+  {
+   "fold": "CN-MIC rep 9",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 10736,
+   "n_between": 1514640
+  },
+  {
+   "fold": "C. auris pooled folds",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 1535,
+   "n_between": 156222
+  },
+  {
+   "fold": "Leishmania infantum rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 171165,
+   "n_between": 715655
+  },
+  {
+   "fold": "Leishmania infantum rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 147847,
+   "n_between": 636838
+  },
+  {
+   "fold": "Aspergillus fumigatus rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 8474,
+   "n_between": 1149018
+  },
+  {
+   "fold": "Aspergillus fumigatus rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 5534,
+   "n_between": 1101884
+  },
+  {
+   "fold": "Trypanosoma brucei rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 4358,
+   "n_between": 230462
+  },
+  {
+   "fold": "Trypanosoma brucei rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 4468,
+   "n_between": 191633
+  },
+  {
+   "fold": "Enterococcus faecium rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 6355,
+   "n_between": 1138581
+  },
+  {
+   "fold": "Enterococcus faecium rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 11303,
+   "n_between": 1374426
+  },
+  {
+   "fold": "Leishmania donovani rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 13008,
+   "n_between": 841272
+  },
+  {
+   "fold": "Leishmania donovani rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 80648,
+   "n_between": 1155256
+  },
+  {
+   "fold": "Cryptococcus neoformans rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 12701,
+   "n_between": 2049667
+  },
+  {
+   "fold": "Cryptococcus neoformans rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 12958,
+   "n_between": 2144402
+  },
+  {
+   "fold": "Mycobacterium tuberculosis rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 19339,
+   "n_between": 2658050
+  },
+  {
+   "fold": "Mycobacterium tuberculosis rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 16783,
+   "n_between": 2831737
+  },
+  {
+   "fold": "Acinetobacter baumannii rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 9209,
+   "n_between": 981799
+  },
+  {
+   "fold": "Acinetobacter baumannii rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 6637,
+   "n_between": 1120599
+  },
+  {
+   "fold": "Candida albicans rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 24229,
+   "n_between": 13499595
+  },
+  {
+   "fold": "Candida albicans rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 14447,
+   "n_between": 10682185
+  },
+  {
+   "fold": "Bacillus subtilis rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 5243,
+   "n_between": 1918477
+  },
+  {
+   "fold": "Bacillus subtilis rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 7608,
+   "n_between": 3048360
+  },
+  {
+   "fold": "Trypanosoma cruzi rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 49126,
+   "n_between": 2218049
+  },
+  {
+   "fold": "Trypanosoma cruzi rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 68829,
+   "n_between": 2418618
+  },
+  {
+   "fold": "Mycobacterium avium rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 1901,
+   "n_between": 139375
+  },
+  {
+   "fold": "Mycobacterium avium rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 1631,
+   "n_between": 68119
+  },
+  {
+   "fold": "Haemophilus influenzae rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 4693,
+   "n_between": 657768
+  },
+  {
+   "fold": "Haemophilus influenzae rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 5229,
+   "n_between": 562503
+  },
+  {
+   "fold": "Enterococcus faecalis rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 14595,
+   "n_between": 4698883
+  },
+  {
+   "fold": "Enterococcus faecalis rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 11410,
+   "n_between": 5010206
+  },
+  {
+   "fold": "Klebsiella pneumoniae rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 6406,
+   "n_between": 3127850
+  },
+  {
+   "fold": "Klebsiella pneumoniae rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 6449,
+   "n_between": 2966191
+  },
+  {
+   "fold": "Streptococcus pyogenes rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 4965,
+   "n_between": 1622199
+  },
+  {
+   "fold": "Streptococcus pyogenes rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 5691,
+   "n_between": 1532357
+  },
+  {
+   "fold": "Candida tropicalis rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 2714,
+   "n_between": 565086
+  },
+  {
+   "fold": "Candida tropicalis rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 3559,
+   "n_between": 518683
+  },
+  {
+   "fold": "Staphylococcus aureus rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 9972,
+   "n_between": 2541018
+  },
+  {
+   "fold": "Staphylococcus aureus rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 9295,
+   "n_between": 2277833
+  },
+  {
+   "fold": "Toxoplasma gondii rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 3380,
+   "n_between": 87634
+  },
+  {
+   "fold": "Toxoplasma gondii rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 3849,
+   "n_between": 117480
+  },
+  {
+   "fold": "Streptococcus pneumoniae rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 3256,
+   "n_between": 509488
+  },
+  {
+   "fold": "Streptococcus pneumoniae rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 5551,
+   "n_between": 626751
+  },
+  {
+   "fold": "Pseudomonas aeruginosa rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 4829,
+   "n_between": 1182973
+  },
+  {
+   "fold": "Pseudomonas aeruginosa rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 4152,
+   "n_between": 1048199
+  },
+  {
+   "fold": "Plasmodium falciparum rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 6137,
+   "n_between": 1103747
+  },
+  {
+   "fold": "Plasmodium falciparum rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 5960,
+   "n_between": 1007885
+  },
+  {
+   "fold": "Escherichia coli rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 6695,
+   "n_between": 2519303
+  },
+  {
+   "fold": "Escherichia coli rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 7179,
+   "n_between": 2565806
+  },
+  {
+   "fold": "Enterobacter cloacae rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 3976,
+   "n_between": 472088
+  },
+  {
+   "fold": "Enterobacter cloacae rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 1830,
+   "n_between": 274080
+  },
+  {
+   "fold": "Candida parapsilosis rep 0",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 6049,
+   "n_between": 955131
+  },
+  {
+   "fold": "Candida parapsilosis rep 1",
+   "ok": true,
+   "max_abs_diff": 0.0,
+   "n_within": 10644,
+   "n_between": 919116
+  }
+ ],
+ "max_abs_diff": 0.0,
+ "n_folds_checked": 61,
+ "all_ok": true,
+ "note": "AUC_B recomputed by direct enumeration of cross-group pairs from a boolean membership matrix, not by subtracting the within-group sum from the total. max_abs_diff is over all folds checked."
+}

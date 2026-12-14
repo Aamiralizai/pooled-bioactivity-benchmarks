@@ -1,0 +1,44 @@
+{
+  "means": {
+    "target_only": 0.6939985742978876,
+    "maxpool": 0.768538346413752,
+    "pairs_blind": 0.5976669868313051,
+    "pairs_onehot": 0.6695520479400237,
+    "pairs_onehot_w": 0.81318736584267
+  },
+  "pairs_onehot_minus_pairs_blind": {
+    "delta": 0.07188506110871848,
+    "p": 0.00390625,
+    "wins": 9,
+    "n": 10,
+    "question": "value of knowing the organism"
+  },
+  "pairs_onehot_minus_maxpool": {
+    "delta": -0.09898629847372835,
+    "p": 0.005859375,
+    "wins": 1,
+    "n": 10,
+    "question": "conditioning vs collapsing"
+  },
+  "pairs_onehot_w_minus_maxpool": {
+    "delta": 0.04464901942891808,
+    "p": 0.00390625,
+    "wins": 9,
+    "n": 10,
+    "question": "conditioning+weighting vs collapsing"
+  },
+  "pairs_onehot_minus_target_only": {
+    "delta": -0.02444652635786394,
+    "p": 0.76953125,
+    "wins": 6,
+    "n": 10,
+    "question": "conditioned transfer vs no donor data"
+  },
+  "maxpool_minus_target_only": {
+    "delta": 0.0745397721158644,
+    "p": 0.048828125,
+    "wins": 7,
+    "n": 10,
+    "question": "chemical prior vs no donor data"
+  }
+}

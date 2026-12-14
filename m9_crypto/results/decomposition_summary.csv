@@ -1,0 +1,26 @@
+organism,pooled,between,within,median_paper,hit_rate_sd
+Mycobacterium avium,0.7708,0.7954,0.5369,0.5835,0.438
+Aspergillus fumigatus,0.6873,0.6978,0.5382,0.5249,0.3699
+Candida albicans,0.8007,0.8131,0.5518,0.5678,0.3471
+Candida tropicalis,0.8528,0.8655,0.5601,0.5573,0.4463
+Bacillus subtilis,0.7959,0.801,0.5608,0.6019,0.4112
+Acinetobacter baumannii,0.8089,0.8044,0.561,0.6082,0.3501
+Mycobacterium tuberculosis,0.7258,0.7274,0.564,0.6013,0.4047
+Leishmania infantum,0.6107,0.5833,0.5666,0.5872,0.4283
+Toxoplasma gondii,0.843,0.8592,0.5798,0.4506,0.3872
+Klebsiella pneumoniae,0.855,0.858,0.5859,0.6089,0.4163
+Trypanosoma cruzi,0.7497,0.7376,0.5878,0.6214,0.4322
+Cryptococcus neoformans,0.7737,0.7657,0.5878,0.6583,0.4236
+Enterococcus faecium,0.7502,0.7353,0.589,0.6546,0.4486
+Enterococcus faecalis,0.8235,0.8164,0.591,0.6709,0.4366
+Streptococcus pneumoniae,0.8557,0.8556,0.5915,0.6505,0.4025
+Leishmania donovani,0.6818,0.6569,0.593,0.6485,0.4357
+Trypanosoma brucei,0.7124,0.6968,0.5976,0.6714,0.399
+Candida parapsilosis,0.8611,0.864,0.5986,0.617,0.4475
+Plasmodium falciparum,0.8484,0.8413,0.602,0.6996,0.3821
+Staphylococcus aureus,0.8334,0.8256,0.6071,0.6441,0.4281
+Haemophilus influenzae,0.8165,0.8133,0.6086,0.6425,0.4435
+Pseudomonas aeruginosa,0.8536,0.8518,0.6114,0.6802,0.3925
+Escherichia coli,0.8799,0.8774,0.613,0.6888,0.4436
+Enterobacter cloacae,0.888,0.8897,0.6135,0.666,0.4699
+Streptococcus pyogenes,0.8767,0.8734,0.6144,0.574,0.4473

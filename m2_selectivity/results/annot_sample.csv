@@ -1,0 +1,201 @@
+assay_chembl_id,stratum,standard_type,assay_type,target_pref_name,cell,assay_description
+CHEMBL862505,EXCLUDED,IC50,F,"3',5'-cyclic-AMP phosphodiesterase 4D",non_cell,Inhibition of Eotaxin mediated by human eosinophil chemotaxis
+CHEMBL4673939,EXCLUDED,IC50,B,Protein deacetylase HDAC6,non_cell,Inhibition of HDAC6 (unknown origin) using FTS as substrate preincubated for 10 mins followed by substrate addition and shaken for 60 secs
+CHEMBL837501,EXCLUDED,EC50,F,SNB-78,cancer_panel,Effective Concentration of compound to inhibit the growth of human SNB-78 cells
+CHEMBL3061746,EXCLUDED,IC50,F,HL-60,cancer_panel,Antioxidant activity in PMA-stimulated Homo sapiens (human) HL60 cells assessed as inhibition of intracellular ROS generation incubated for 30 min prior to PMA stimulation measured after 30 min by DCFH-DA assay
+CHEMBL2173263,EXCLUDED,IC50,B,Lysine-specific demethylase 4A,non_cell,Inhibition of JMJD2A catalytic domain by mass spectrophotometric analysis
+CHEMBL655576,EXCLUDED,EC50,F,CCRF-CEM,cancer_panel,Concentration required to reduce 50% of the number of CEM/O cells in the HIV-2 infected cell cultures.
+CHEMBL5367407,EXCLUDED,IC50,B,Histone deacetylase 1,non_cell,Inhibition of HDAC1 (unknown origin)
+CHEMBL1014420,EXCLUDED,IC50,B,Prostaglandin E synthase,non_cell,Inhibition of PGES1 in human A549 cell microsome assessed as PGE2 formation by cell-free assay
+CHEMBL3630867,EXCLUDED,IC50,B,"3',5'-cyclic-AMP phosphodiesterase 4D",non_cell,"Inhibition of human full-length PDE4D7 using AM-Cyclic-3',5'-AMP after 60 mins by fluorescence polarization assay"
+CHEMBL2439754,EXCLUDED,IC50,B,Serine/threonine-protein kinase Sgk1,non_cell,Inhibition of wild type human SGK1 by high throughput ATP-[33P] radiolabeled assay
+CHEMBL4186319,EXCLUDED,IC50,A,Cytochrome P450 3A4,non_cell,Inhibition of human CYP3A4 expressed in HEK293 cells by fluorescence assay
+CHEMBL5138330,EXCLUDED,IC50,B,Histone deacetylase 1,non_cell,Inhibition of human recombinant HDAC1 using fluorogenic substrate
+CHEMBL3266154,EXCLUDED,IC50,B,Serine/threonine-protein kinase B-raf,non_cell,Inhibition of B-Raf (unknown origin) after 1 hr by ADP-Glo assay
+CHEMBL863043,EXCLUDED,IC50,B,Histone deacetylase,non_cell,Inhibition of HeLa cell HDAC
+CHEMBL4720736,EXCLUDED,IC50,B,Serine/threonine-protein kinase/endoribonuclease IRE1,non_cell,Inhibition of human ERN1 using MBP as substrate by [gamma-33P]-ATP assay
+CHEMBL4428225,EXCLUDED,IC50,B,Thioredoxin reductase,non_cell,Inhibition of thioredoxin reductase in human A549 cells by DTNB dye based microplate spectrophotometry
+CHEMBL2424302,EXCLUDED,IC50,B,Histone deacetylase 8,non_cell,Inhibition of HDAC8 (unknown origin) using tripeptide MAZ-1675 as substrate after 30 mins
+CHEMBL4034611,EXCLUDED,IC50,B,Histone deacetylase 1,non_cell,Inhibition of HDAC1 (unknown origin) preincubated for 15 mins followed by substrate addition measured after 60 mins by fluorescence assay
+CHEMBL5325691,EXCLUDED,IC50,B,Bromodomain-containing protein 4,non_cell,Inhibition of BRD4 bromodomain 1 (unknown origin) by Alphascreen based method
+CHEMBL4811587,EXCLUDED,IC50,A,Histone deacetylase 1,non_cell,Inhibition of C-terminal FLAG/His-tagged human recombinant HDAC1 (1 to 482 residues) expressed in baculovirus infected Sf9 cells using ZMAL (Z-Lys(Ac)-AMC) as fluorogenic substrate incubated for 90 mins by fluorescence based assay
+CHEMBL4377081,EXCLUDED,IC50,B,Short transient receptor potential channel 3,non_cell,Inhibition of YFP-tagged human TRPC3 expressed in thapsigargin treated HEK293 cells assessed as reduction in amix-induced calcium level by fluo-4 dye based fluorescence assay
+CHEMBL1041790,EXCLUDED,EC50,F,Bile acid receptor,non_cell,Agonist activity at human FXR expressed in COS1 cells by luciferase reporter gene assay
+CHEMBL5326955,EXCLUDED,IC50,B,Histone deacetylase 5,non_cell,Inhibition of C-terminal His-tagged human HDAC5 catalytic domain (656 to 1122 residues) expressed in Sf9 insect cells using Ac-peptide as substrate preincubated for 15 mins followed by substrate addition by fluorescence based analysis
+CHEMBL4181270,EXCLUDED,IC50,B,Rap guanine nucleotide exchange factor 4,non_cell,Antagonist activity at recombinant full length EPAC2 (unknown origin) assessed as inhibition of cAMP-mediated Rap1b-BODIPY GDP nucleotide exchange activity
+CHEMBL954007,EXCLUDED,IC50,B,Sodium channel protein type 10 subunit alpha,non_cell,Inhibition of human recombinant Nav1.8 channel expressed in HEK293 cells by whole cell voltage clamp technique
+CHEMBL5152978,EXCLUDED,EC50,F,HT-29,cancer_panel,Cytotoxicity against human HT-29 cells assessed as reduction in cell viability incubated for 48 hrs by AlamarBlue-based assay
+CHEMBL6084580,EXCLUDED,IC50,B,Histone deacetylase 1,non_cell,Inhibition of human HDAC1 using RHKKAc as substrate
+CHEMBL1056259,EXCLUDED,IC50,F,HT-29,cancer_panel,Antitumor activity against human HT-29 cells by SRB method
+CHEMBL4268527,EXCLUDED,IC50,A,NFF,cancer_panel,Cytotoxicity against human NFF cells
+CHEMBL687374,EXCLUDED,IC50,B,DNA topoisomerase II,non_cell,Inhibitory activity against wild type gyrase in Escherichia coli
+CHEMBL4407267,EXCLUDED,IC50,A,Cytochrome P450 2C8,non_cell,Inhibition of CYP2C8 (unknown origin) using paclitaxel as substrate
+CHEMBL4045012,EXCLUDED,IC50,B,Histone deacetylase 1,non_cell,Inhibition of recombinant human HDAC1 after 30 mins by fluorescence assay
+CHEMBL4372422,EXCLUDED,IC50,B,Tyrosine-protein phosphatase non-receptor type 1,non_cell,Inhibition of human N-terminal His6-tagged PTP1B catalytic domain (1 to 393 residues) expressed in Escherichia coli strain Rosetta2 (DE3) using DiFMUP as substrate preincubated for 10 mins followed by substrate addition and measured after 10 mins by fluorescence assay
+CHEMBL3636775,EXCLUDED,IC50,B,Histone deacetylase,non_cell,Inhibition of human HDAC in HeLa cell nuclear extract by fluorometric assay using Fluor de Lys substrate
+CHEMBL871328,EXCLUDED,IC50,B,Serine/threonine-protein kinase mTOR,non_cell,Inhibitory activity against FKBP12
+CHEMBL958139,EXCLUDED,IC50,B,C-X-C chemokine receptor type 4,non_cell,Displacement of [125I]CXCL12 from CXCR4 in human CEM cells
+CHEMBL3744074,EXCLUDED,IC50,B,Alpha-1B adrenergic receptor,non_cell,Antagonist activity at adrenergic alpha1B receptor (unknown origin) by firefly and renilla dual glo luciferase assay
+CHEMBL6155898,EXCLUDED,IC50,B,Mast/stem cell growth factor receptor Kit,non_cell,Inhibition of N-terminal His6-tagged human KIT T670I mutant (551 to 934 residues) extracted from Escherichia coli BL21 (DE3) by HTRF analysis
+CHEMBL4720716,EXCLUDED,IC50,B,G protein-coupled receptor kinase 3,non_cell,Inhibition of human GRK3 using casein as substrate by [gamma-33P]-ATP assay
+CHEMBL5587538,EXCLUDED,IC50,B,Cyclin-dependent kinase 2,non_cell,Inhibition of CDK2 (unknown origin) by luminescence kinase assay
+CHEMBL3819961,EXCLUDED,IC50,B,Potassium channel subfamily K member 10,non_cell,Inhibition of of TREK2 (unknown origin) expressed in oocytes assessed as reduction in channel currents
+CHEMBL1909169,EXCLUDED,IC50,B,Amine oxidase [flavin-containing] A,non_cell,DRUGMATRIX: Monoamine Oxidase MAO-A enzyme inhibition (substrate: Kynuramine)
+CHEMBL3773609,EXCLUDED,IC50,B,NAD-dependent protein deacetylase sirtuin-1,non_cell,Inhibition of human SIRT1 using MPSDKTIGG as substrate by liquid scintillation counting analysis in presence of [3H]-acetic acid
+CHEMBL4708891,EXCLUDED,IC50,B,"Fructose-1,6-bisphosphatase 1",non_cell,Inhibition of wild-type full-length human liver FBPase expressed in Escherichia coli BL21 (DE3) using FBP as substrate by malachite green dye based assay
+CHEMBL2015356,EXCLUDED,IC50,B,"Cytochrome P450 11B2, mitochondrial",non_cell,Inhibition of human CYP11B2 expressed in hamster V79 MZ cells using [3H] 11 deoxycorticosterone as substrate by HPLC radioflow detector
+CHEMBL4376401,EXCLUDED,IC50,B,Histone deacetylase 1,non_cell,Inhibition of HDAC1 (unknown origin)
+CHEMBL4813024,EXCLUDED,IC50,A,HK-2,cancer_panel,Cytotoxicity against human HK-2 cells assessed as reduction in cell viability incubated for 24 hrs by cell-titer 96 aqueous one solution cell proliferation assay
+CHEMBL1106536,EXCLUDED,IC50,B,Bcl-2-like protein 1,non_cell,Displacement of FITC-labeled Bak BH3 peptide from Bcl-XL after 30 mins by fluorescence polarization assay
+CHEMBL4000419,EXCLUDED,IC50,A,HUVEC,non_cancer,Cytotoxicity against HUVEC after 5 days by MTT assay
+CHEMBL4256173,EXCLUDED,IC50,B,Neuronal acetylcholine receptor; alpha4/beta2,non_cell,Antagonist activity at human alpha4beta2 nAChR expressed in HEK293 cells assessed as inhibition of (+/-)-epibatidine-induced calcium influx preincubated for 5 mins followed by (+/-)-epibatidine addition measured for 78 secs by Fluo-4-AM dye based FLIPR assay
+CHEMBL686756,KEPT_direct,CC50,B,DNA topoisomerase 2-beta,non_cell,Compound was tested for bacterial DNA gyrase activity
+CHEMBL1679143,KEPT_direct,CC50,A,MT4,cancer_panel,Cytotoxicity against LTR-Luc transfected human MT4 cells infected with Hepatitis C virus 1b after 3 days by ATPLite assay
+CHEMBL4817249,KEPT_direct,CC50,F,HSC-2,cancer_panel,Cytotoxicity against human HSC-2 cells incubated for 48 hrs by MTT assay
+CHEMBL4829045,KEPT_direct,CC50,F,H9,cancer_panel,Cytotoxicity against human H9 cells assessed as cell viability incubated for 7 days by MTT colorimetric assay
+CHEMBL5550645,KEPT_direct,LC50,F,HCT-116,cancer_panel,Cytotoxicity against human HCT-116 cells assessed as cell growth inhibition by measuring lethal concentration by SRB assay
+CHEMBL1016571,KEPT_direct,LC50,F,SW-620,cancer_panel,Growth inhibition of human SW620 cells
+CHEMBL1017399,KEPT_direct,LC50,F,U-251,cancer_panel,Growth inhibition of human U251 cells
+CHEMBL1925386,KEPT_direct,LC50,F,EKVX,cancer_panel,Cytotoxicity against human EKVX cells by sulforhodamine B assay
+CHEMBL4040206,KEPT_direct,CC50,A,HEL,cancer_panel,Cytotoxic activity against HEL cells assessed as reduction in cell proliferation after 3 days by coulter counting method
+CHEMBL5163696,KEPT_direct,CC50,T,HFF,non_cancer,Cytotoxicity against HFF cells assessed as cell viability incubated for 168 hrs by MTS-based Cell Titer assay
+CHEMBL1017400,KEPT_direct,LC50,F,LOX IMVI,cancer_panel,Growth inhibition of human LOXIMVI cells
+CHEMBL6110121,KEPT_direct,CC50,T,MRC5,non_cancer,Cytotoxicity against human MRC5 cells
+CHEMBL1017402,KEPT_direct,LC50,F,M14,cancer_panel,Growth inhibition of human M14 cells
+CHEMBL987920,KEPT_direct,CC50,A,HEL,cancer_panel,Cytotoxicity against human HEL cells assessed as reduction of cell growth
+CHEMBL3372311,KEPT_direct,CC50,A,HepG2,hepatic,Cytotoxicity against human HepG2 cells incubated for 72 hrs by MTT assay
+CHEMBL908410,KEPT_direct,CC50,A,MT2,cancer_panel,Cytotoxicity against MT2 cells
+CHEMBL712161,KEPT_direct,CC50,F,MT4,cancer_panel,"Dose required to reduce the viability of mock-infected cells by 50%, determined by MTT method."
+CHEMBL1017431,KEPT_direct,LC50,F,T47D,cancer_panel,Growth inhibition of human T47D cells
+CHEMBL2417168,KEPT_direct,LC50,F,UACC-62,cancer_panel,Cytotoxicity against human UACC62 cells
+CHEMBL941967,KEPT_direct,CC50,A,HCT-116,cancer_panel,Cytotoxicity against human HCT116 cells
+CHEMBL1024354,KEPT_direct,CC50,A,HFF,non_cancer,Cytotoxicity against HFF by visual cytotoxicity assay
+CHEMBL3074488,KEPT_direct,LC50,F,Hs-578T,cancer_panel,Anticancer activity against Homo sapiens (human) Hs 578T cells after 48 hr by SRB assay
+CHEMBL4397096,KEPT_direct,CC50,A,HEK293,non_cancer,Cytotoxicity against HEK293 cells assessed as reduction in cell growth incubated for 48 hrs by MTS assay
+CHEMBL2342849,KEPT_direct,CC50,A,A549,cancer_panel,Cytotoxicity against human A549 cells assessed as cell viability after 72 hrs by MTT assay
+CHEMBL994720,KEPT_direct,LC50,F,NCI-H322M,cancer_panel,Antiproliferative activity against human NCI-H322M cells after 72 hrs by ViaLight assay
+CHEMBL3762458,KEPT_direct,LC50,A,HEK293,non_cancer,Cytotoxicity against human HEK293 cells assessed as cell viability after 48 hrs by MTT assay
+CHEMBL4688810,KEPT_direct,CC50,A,MT4,cancer_panel,Cytotoxicity against human MT4 cells assessed as reduction in cell viability incubated for 5 days by MTT assay
+CHEMBL2417162,KEPT_direct,LC50,F,786-0,cancer_panel,Cytotoxicity against human 786-0 cells
+CHEMBL837289,KEPT_direct,CC50,F,HEL,cancer_panel,Cytotoxic concentration to reduce the 50% cell growth of human embryonic lung cells
+CHEMBL877288,KEPT_direct,CC50,F,CCRF-CEM,cancer_panel,The cytotoxicity was measured on wild type CEM/O cells
+CHEMBL4326529,KEPT_direct,CC50,A,HEK293,non_cancer,Cytotoxicity against HEK293 cells after 24 hrs by resazurin dye-based fluorescence analysis
+CHEMBL1011650,KEPT_direct,CC50,A,CCRF-CEM,cancer_panel,Cytotoxicity against HIV-infected human CEM cells
+CHEMBL4135964,KEPT_direct,CC50,F,MDA-MB-231,cancer_panel,Cytotoxic activity in human MDA-MB-231 cells by sulforhodamine B assay
+CHEMBL4393056,KEPT_direct,CC50,F,LNCaP,cancer_panel,Cytotoxicity against PSMA-positive human LNCAP cells by MTT assay
+CHEMBL3602359,KEPT_direct,CC50,A,MT4,cancer_panel,Cytotoxicity against human MT4 cells by MTT assay in presence of 2.5 uM of chloroquine
+CHEMBL1941358,KEPT_direct,CC50,F,HepG2,hepatic,Cytotoxicity against human HepG2 cells after 96 hrs by MTT assay
+CHEMBL715692,KEPT_direct,CC50,F,MT4,cancer_panel,Concentration required to cause 50% death of uninfected MT-4 cells (expressed in AZT equivalent)
+CHEMBL3595834,KEPT_direct,CC50,A,C8166,cancer_panel,Cytotoxicity against human C8166 cells by MTT assay
+CHEMBL1798123,KEPT_direct,LC50,A,NCI-H460,cancer_panel,Cytotoxicity against human NCI-H460 cells after 48 hrs by sulforhodamine B assay
+CHEMBL702388,KEPT_direct,TD50,F,KB,cancer_panel,In vitro cytotoxicity assay was measured against human tumor KB cell line using camptothecin as a standard
+CHEMBL4340475,KEPT_direct,CC50,T,C8166,cancer_panel,Toxicity in human C8166 cells assessed as reduction in cell viability incubated for 72 hrs by MTT assay
+CHEMBL1013947,KEPT_direct,LC50,F,HOP-62,cancer_panel,Growth inhibition of human HOP62 cells
+CHEMBL4385408,KEPT_direct,CC50,A,HepG2,hepatic,Cytotoxicity against human HepG2 cells after 72 hrs by MTT assay
+CHEMBL983810,KEPT_direct,CC50,A,HEL,cancer_panel,Cytotoxicity against HEL cells assessed as inhibition of cell proliferation
+CHEMBL5248900,KEPT_direct,CC50,T,HepG2 2.2.15,cancer_panel,Cytotoxicity against human HepG2 2.2.15 cells assessed as reduction in cell viability incubated for 72 hrs by CCK8 assay
+CHEMBL711744,KEPT_direct,CC50,F,MRC5,non_cancer,Tested for cytotoxicity towards human MRC-5 cells
+CHEMBL3375071,KEPT_direct,CC50,A,MT4,cancer_panel,Cytotoxicity against mock-infected human MT4 cells after 5 days by MTT assay
+CHEMBL3096112,KEPT_direct,CC50,A,HEK293,non_cancer,Cytotoxicity against HEK293 cells after 72 hrs by MTT assay
+CHEMBL3380513,KEPT_direct,LC50,F,NCI-H226,cancer_panel,Growth inhibition of human NCI-H226 cells after 48 hrs
+CHEMBL5111243,KEPT_direct,CC50,T,L132,cancer_panel,Cytotoxicity against human L132 cells assessed as inhibition of cell growth incubated for 24 hrs by MTT assay
+CHEMBL4020528,KEPT_gi50,GI50,F,Mast/stem cell growth factor receptor Kit,non_cell,Cytotoxicity against human GIST430 cells harboring KIT V654A mutant assessed as cell growth inhibition after 72 hrs by CellTiterGlo assay
+CHEMBL832913,KEPT_gi50,GI50,F,Leukemia cell,cancer_panel,Growth inhibitory concentration dissolved in DMSO against human leukemia cell line at 10E-3 M concentration
+CHEMBL3630547,KEPT_gi50,GI50,F,MCF7,cancer_panel,Cytotoxicity against human MCF7 cells assessed as growth inhibition incubated for 72 hrs by MTT assay
+CHEMBL3995841,KEPT_gi50,GI50,F,TK-10,cancer_panel,Growth inhibition of human TK10 cells incubated for 48 hrs by sulforhodamine B assay
+CHEMBL1021947,KEPT_gi50,GI50,F,SNB-78,cancer_panel,Growth inhibition of human SNB78 cells after 48 hrs by sulforhodamine B assay
+CHEMBL1033332,KEPT_gi50,GI50,F,MKN-74,cancer_panel,Cytotoxicity against human MKN74 cells
+CHEMBL996500,KEPT_gi50,GI50,F,MCF7,cancer_panel,Growth inhibition of human MCF7 cells after 48 hrs by SRB assay
+CHEMBL2188668,KEPT_gi50,GI50,F,PC-3,cancer_panel,Cytotoxicity against human PC3 cells assessed as growth inhibition by SRB assay
+CHEMBL6094577,KEPT_gi50,GI50,F,EOL1,cancer_panel,Antiproliferative activity against human EOL1 cells harboring FIP1L1-PDGFRA fusion gene assessed as inhibition of cell growth incubated for 72 hrs by resazurin dye based fluorescence analysis
+CHEMBL971083,KEPT_gi50,GI50,F,WiDr,cancer_panel,Cytotoxicity against human WiDr cells after 48 hrs by SRB assay
+CHEMBL5115170,KEPT_gi50,GI50,F,SF-539,cancer_panel,Anticancer activity against human SF-539 cells assessed as cell growth inhibition incubated for 48 hrs by SRB assay
+CHEMBL4133677,KEPT_gi50,GI50,F,PC-3,cancer_panel,Growth inhibition of human PC3 cells after 48 hrs by SRB assay
+CHEMBL6084322,KEPT_gi50,GI50,F,SN12C,cancer_panel,Antiproliferative activity against human SN12C cells assessed as growth inhibition incubated for 48 hrs by SRB method
+CHEMBL864197,KEPT_gi50,GI50,F,NCI-H23,cancer_panel,Antiproliferative activity against human NCI-H23 cells by SRB assay
+CHEMBL4677747,KEPT_gi50,GI50,F,OVCAR-3,cancer_panel,Anticancer activity against human OVCAR-3 cells assessed as cell growth inhibition measured after 48 hrs by sulforhodamine B assay
+CHEMBL4361156,KEPT_gi50,GI50,B,Mast/stem cell growth factor receptor Kit,non_cell,Inhibition of c-KIT D816V mutant in mouse BAF3(transformed) cells assessed as growth inhibition after 72 hrs by CCK8 assay
+CHEMBL4231028,KEPT_gi50,GI50,B,Platelet-derived growth factor receptor beta,non_cell,Inhibition of TEL-fused PDGFRbeta (unknown origin) expressed in mouse BA/F3 cells assessed as growth inhibition after 72 hrs by CellTiter-Glo or CCK-8 assay
+CHEMBL4374068,KEPT_gi50,GI50,F,DU-145,cancer_panel,Cytotoxicity against human DU145 cells assessed as reduction in cell viability incubated for 48 hrs by SRB assay
+CHEMBL1072053,KEPT_gi50,GI50,F,KM12,cancer_panel,Anticancer activity against human KM12 cells after 48 hrs by sulforhodamine B assay
+CHEMBL5585238,KEPT_gi50,GI50,F,OVCAR-3,cancer_panel,Antiproliferative activity against human OVCAR-3 cells assessed as cell growth inhibition
+CHEMBL1924075,KEPT_gi50,GI50,F,SK-MEL-2,cancer_panel,Cytotoxicity against human SK-MEL-2 cells by sulforhodamine B assay
+CHEMBL2383086,KEPT_gi50,GI50,F,A-431,cancer_panel,Growth inhibition of human A431 cells by MTT assay
+CHEMBL4710869,KEPT_gi50,GI50,F,HL-60(TB),non_cell,Growth inhibition of human HL-60(TB) cells measured after 48 hrs by SRB assay
+CHEMBL942345,KEPT_gi50,GI50,F,SK-MEL-28,cancer_panel,Growth inhibition of human SK-MEL-28 cells after 48 hrs by sulforhodamine B assay
+CHEMBL4710922,KEPT_gi50,GI50,F,MCF7,cancer_panel,Growth inhibition of human MCF7 cells measured after 48 hrs by SRB assay
+CHEMBL6084500,KEPT_gi50,GI50,F,U-251,cancer_panel,Growth inhibition of human U-251 cells
+CHEMBL3627488,KEPT_gi50,GI50,F,SK-OV-3,cancer_panel,Growth inhibition of human SKOV3 cells incubated for 48 hrs by sulforhodamine B assay
+CHEMBL4677742,KEPT_gi50,GI50,F,U-251,cancer_panel,Anticancer activity against human U-251 cells assessed as cell growth inhibition measured after 48 hrs by sulforhodamine B assay
+CHEMBL3075635,KEPT_gi50,GI50,F,OVCAR-3,cancer_panel,Cytotoxicity against Homo sapiens (human) OVCAR3 cells after 48 hr by SRB assay
+CHEMBL1292878,KEPT_gi50,GI50,F,NCI-H522,cancer_panel,Growth inhibition of human NCI-H522 cells after 48 hrs by sulforhodamine B assay
+CHEMBL4688721,KEPT_gi50,GI50,F,U-251,cancer_panel,Growth inhibition of human U-251 cells measured after 48 hrs by sulforhodamine B assay
+CHEMBL4273896,KEPT_gi50,GI50,A,BEAS-2B,non_cancer,Antiproliferative activity against human BEAS2B cells after 72 hrs by MTT assay
+CHEMBL2342403,KEPT_gi50,GI50,F,MV4-11,cancer_panel,Cytotoxicity against human MV4-11 cells harboring FLT3 mutation after 72 hrs by tetrazolium based Ez CyTox cell viability assay
+CHEMBL5048421,KEPT_gi50,GI50,F,LC-2-ad,cancer_panel,Antiproliferative activity against human LC-2-ad cells expressing CCDC6-RET fusion protein assessed as growth inhibition after 72 hrs by resazurin assay
+CHEMBL4158479,KEPT_gi50,GI50,F,A549,cancer_panel,Growth inhibition of human A549 cells after 72 hrs by MTT assay
+CHEMBL5155981,KEPT_gi50,GI50,F,A549,cancer_panel,Antiproliferative activity against human A549 cells assessed as reduction in cell growth
+CHEMBL3050972,KEPT_gi50,GI50,F,HCC 2998,cancer_panel,Cytotoxicity against Homo sapiens (human) HCC2998 cells after 48 hr by SRB assay
+CHEMBL5114868,KEPT_gi50,GI50,F,KB 3-1,cancer_panel,Anticancer activity against human KB 3-1 cells assessed as cell growth inhibition incubated for 72 hrs by MTT assay
+CHEMBL1776693,KEPT_gi50,GI50,F,UACC-62,cancer_panel,Growth inhibition of human UACC62 cells after 48 hrs by sulforhodamine B assay
+CHEMBL992170,KEPT_gi50,GI50,F,MDA-MB-435,cancer_panel,Growth inhibition of human MDA-MB-435 cells
+CHEMBL3595192,KEPT_gi50,GI50,B,Receptor-type tyrosine-protein kinase FLT3,non_cell,Inhibition of FLT3 ITD heterozygous mutant in human MOLM-13 cells assessed as cell growth inhibition after 72 hrs by MTS assay
+CHEMBL836372,KEPT_gi50,GI50,F,HCT-116,cancer_panel,Growth inhibitory activity against human colon HCT116 cell line
+CHEMBL947410,KEPT_gi50,GI50,F,HOP-92,cancer_panel,Growth inhibition of human HOP92 cells after 48 hrs by sulforhodamine B assay
+CHEMBL1816918,KEPT_gi50,GI50,F,NCI-H23,cancer_panel,Cytostatic activity against human NCI-H23 cells after 5 days by SRB assay
+CHEMBL2423937,KEPT_gi50,GI50,F,SF-268,cancer_panel,Growth inhibition of human SF268 cells after 48 hrs by sulforhodamine B assay
+CHEMBL4004254,KEPT_gi50,GI50,A,A549,cancer_panel,Cytotoxicity against human A549 cells assessed as growth inhibition after 48 hrs by MTT assay
+CHEMBL4405168,KEPT_gi50,GI50,F,RXF 393,cancer_panel,Antiproliferative activity against human RXF393 cells assessed as cell growth inhibition measured after 48 hrs by SRB assay
+CHEMBL864133,KEPT_gi50,GI50,F,MDA-MB-468,cancer_panel,Antiproliferative activity against human MDA-MB-468 cell line
+CHEMBL4141496,KEPT_gi50,GI50,F,BT-549,cancer_panel,Growth inhibition of human BT549 cells incubated for 48 hrs by sulforhodamine B assay
+CHEMBL1004799,KEPT_gi50,GI50,F,SK-BR-3,cancer_panel,Cytotoxicity against human SKBR3 cells after 48 hrs by SRB assay
+CHEMBL5233848,KEPT_ic50_text,IC50,F,U-266,cancer_panel,Antiproliferative activity against human U-266 cells assessed as cell growth inhibition
+CHEMBL1786136,KEPT_ic50_text,IC50,F,CCRF-CEM,cancer_panel,Cytotoxicity against human CEM cells after 48 hrs by trypan blue assay
+CHEMBL4705101,KEPT_ic50_text,IC50,F,MCF7,cancer_panel,Cytotoxicity against ERalpha-dependent human MCF7 cells assessed as reduction in cell viability incubated for 48 hrs by MTT assay
+CHEMBL1291262,KEPT_ic50_text,IC50,F,SMMC-7721,cancer_panel,Cytotoxicity against human SMMC7721 after 48 hrs by SRB assay
+CHEMBL887154,KEPT_ic50_text,IC50,F,HCT-116,cancer_panel,Cytotoxicity against human HCT116 cells by XTT assay
+CHEMBL2353159,KEPT_ic50_text,IC50,F,LoVo,cancer_panel,Cytotoxicity against human LoVo cells after 72 hrs by MTT assay
+CHEMBL4135698,KEPT_ic50_text,IC50,F,MCF7,cancer_panel,Cytotoxicity against human MCF7 cells assessed as reduction in cell viability by cell titer 96 aqueous one solution based assay
+CHEMBL807949,KEPT_ic50_text,IC50,F,T-24,cancer_panel,In vitro cytotoxicity against human bladder cell line T24.
+CHEMBL4123815,KEPT_ic50_text,IC50,F,SH-SY5Y,non_cancer,Cytotoxicity against human SH-SY5Y cells assessed as reduction in cell viability after 72 hrs by MTT assay
+CHEMBL3737097,KEPT_ic50_text,IC50,F,MDA-MB-231,cancer_panel,Antiproliferative activity against human MDA-MB-231 cells after 48 hrs by MTT assay
+CHEMBL1803588,KEPT_ic50_text,IC50,F,NCI-H460,cancer_panel,Antiproliferative activity against human NCI-H460 cells after 48 hrs by alamar blue assay
+CHEMBL688824,KEPT_ic50_text,IC50,F,HFF,non_cancer,Visual cytotoxicity of compound on HFF cells at time of HCMV plaque enumeration
+CHEMBL4604946,KEPT_ic50_text,IC50,F,K562,cancer_panel,Antiproliferative activity against human K562 cells assessed as reduction in cell viability by sulforhodamine B assay
+CHEMBL4275960,KEPT_ic50_text,IC50,F,MCF7,cancer_panel,Antiproliferative activity against human MCF7 cells
+CHEMBL4723392,KEPT_ic50_text,IC50,F,HT-29,cancer_panel,Antiproliferative activity against human HT-29 cells assessed as cell growth inhibition measured after 48 hrs by SRB assay
+CHEMBL2363595,KEPT_ic50_text,IC50,F,RCM-1,cancer_panel,SANGER: Inhibition of human RCM-1 cell growth in a cell viability assay.
+CHEMBL3077326,KEPT_ic50_text,IC50,F,HepG2,hepatic,Anticancer activity against Homo sapiens (human) HepG2 cells assessed as growth inhibition after 48 hr by SRB assay
+CHEMBL4620002,KEPT_ic50_text,IC50,F,SW-620,cancer_panel,Antiproliferative activity against human SW620 cells assessed as reduction in cell viability after 72 hrs by MTT assay
+CHEMBL2014086,KEPT_ic50_text,IC50,F,HepG2,hepatic,Cytotoxicity against human HepG2 cells
+CHEMBL3812946,KEPT_ic50_text,IC50,F,MCF7,cancer_panel,Cytotoxicity against human MCF7 cells assessed as growth inhibition after 48 hrs by MTT assay
+CHEMBL3603297,KEPT_ic50_text,IC50,F,PC-3,cancer_panel,Cytotoxicity against human PC3 cells after 72 hrs by MTT assay
+CHEMBL2363768,KEPT_ic50_text,IC50,F,BXPC-3,cancer_panel,SANGER: Inhibition of human BxPC-3 cell growth in a cell viability assay.
+CHEMBL3606493,KEPT_ic50_text,IC50,F,SF-268,cancer_panel,Cytotoxicity against human SF268 cells assessed as inhibition of cell proliferation/survival after 72 hrs by resazurin dye reduction assay
+CHEMBL3776565,KEPT_ic50_text,IC50,F,K562,cancer_panel,Cytotoxicity against human K562 cells assessed as cell viability after 72 hrs by MTT assay
+CHEMBL4344202,KEPT_ic50_text,IC50,F,HL-60,cancer_panel,Cytotoxicity against human HL60 cells after 72 hrs by MTT assay
+CHEMBL5608930,KEPT_ic50_text,IC50,F,SK-OV-3,cancer_panel,Cytotoxicity against human SK-OV-3 cells assessed as cell viability measured after 48 hrs by MTT assay
+CHEMBL1633382,KEPT_ic50_text,IC50,F,U-937,cancer_panel,Cytotoxicity against human U937 cells after 24 to 48 hrs by MTT assay
+CHEMBL5712197,KEPT_ic50_text,IC50,F,D341 cell line,cancer_panel,Anti-proliferative activity against human D341 cells assessed as reduction in cell viability incubated for 72 hrs by MTT assay
+CHEMBL3300484,KEPT_ic50_text,IC50,F,A549,cancer_panel,Cytotoxicity against human A549 cells after 72 hrs by MTT assay
+CHEMBL4119317,KEPT_ic50_text,IC50,F,NCI-H292,cancer_panel,Cytotoxicity against human NCI-H292 cells after 72 hrs by MTT assay
+CHEMBL899809,KEPT_ic50_text,IC50,F,ZR-75-1,cancer_panel,Cytotoxicity against human ZR-75-1 cells by sulforhodamine B assay
+CHEMBL700793,KEPT_ic50_text,IC50,F,KB 3-1,cancer_panel,In vivo antiproliferative activity against KB-3-1 cell line
+CHEMBL5331004,KEPT_ic50_text,IC50,F,HCT-116,cancer_panel,Cytotoxicity against human HCT-116 cells assessed as cell growth inhibition incubated for 72 hrs by SRB assay
+CHEMBL4307343,KEPT_ic50_text,IC50,F,A549,cancer_panel,Antiproliferative activity against human A549 cells incubated for 48 hrs by MTT assay
+CHEMBL4689395,KEPT_ic50_text,IC50,F,MCF7,cancer_panel,Antiproliferative activity against human MCF7 cells assessed as inhibition of cell viability after 72 hrs by CCK-8 assay
+CHEMBL5348364,KEPT_ic50_text,IC50,F,HCC827,cancer_panel,Antiproliferative activity against human HCC827 cells assessed as inhibition of cell growth incubated for 24 hrs by CCK-8 assay
+CHEMBL3778483,KEPT_ic50_text,IC50,F,HeLa,cancer_panel,Antiproliferative activity against human HeLa cells after 72 hrs by MTT assay
+CHEMBL3602814,KEPT_ic50_text,IC50,F,HL-60,cancer_panel,Cytotoxic activity against human HL60 cells assessed as inhibition of cell growth incubated for 48 hrs by SRB method
+CHEMBL2363845,KEPT_ic50_text,IC50,F,COLO 205,cancer_panel,SANGER: Inhibition of human COLO-205 cell growth in a cell viability assay.
+CHEMBL2363464,KEPT_ic50_text,IC50,F,NCI-H1092,cancer_panel,SANGER: Inhibition of human NCI-H1092 cell growth in a cell viability assay.
+CHEMBL4191683,KEPT_ic50_text,IC50,F,MCF7,cancer_panel,Cytotoxicity against human MCF7 cells assessed as cell growth inhibition after 48 hrs by SRB assay
+CHEMBL4274812,KEPT_ic50_text,IC50,F,A549,cancer_panel,Antiproliferative activity against human A549 cells after 72 hrs by MTS assay
+CHEMBL4316855,KEPT_ic50_text,IC50,F,HGC-27,cancer_panel,Antiproliferative activity against human HGC27 cells by MTT assay
+CHEMBL867398,KEPT_ic50_text,IC50,F,KB,cancer_panel,Antiproliferative activity against human KB cell line by MTT assay
+CHEMBL5138607,KEPT_ic50_text,IC50,F,A549,cancer_panel,Antiproliferative activity against human A549 cells assessed as inhibition of cell growth incubated for 24 hrs in presence of foetal bovine serum by MTT assay
+CHEMBL5249419,KEPT_ic50_text,IC50,F,SK-OV-3,cancer_panel,Antiproliferative activity against human SK-OV-3 cells assessed as reduction in cell viability incubated for 72 hrs by MTT assay
+CHEMBL2447312,KEPT_ic50_text,IC50,F,MKN-45,cancer_panel,Cytotoxicity against human MKN45 cells assessed as growth inhibition after 72 hrs by methylene blue staining-based assay
+CHEMBL5253829,KEPT_ic50_text,IC50,F,BT-474,cancer_panel,Antiproliferative activity against human BT-474 cells incubated for 72 hrs by MTT assay
+CHEMBL5514441,KEPT_ic50_text,IC50,F,MCF7,cancer_panel,Cytotoxicity against human MCF7 cells incubated for 7 days by MTT assay
+CHEMBL5331013,KEPT_ic50_text,IC50,F,SNU-387,cancer_panel,Cytotoxicity against human SNU-387 cells assessed as cell growth inhibition incubated for 72 hrs by SRB assay

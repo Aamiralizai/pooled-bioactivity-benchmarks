@@ -1,0 +1,15 @@
+model,family,pooled,within_publication,within_series,between_publication,n,rank_pooled,rank_within,rank_shift
+ExtraTrees[min_samples_leaf=1],ExtraTrees,0.78918,0.64199,0.58483,0.79031,6,1,7,-6
+RandomForest[min_samples_leaf=2],RandomForest,0.78788,0.65292,0.59886,0.78893,6,2,3,-1
+ExtraTrees[min_samples_leaf=4],ExtraTrees,0.78149,0.63511,0.57032,0.78263,6,3,8,-5
+"XGBoost[max_depth=4,learning_rate=0.05]",XGBoost,0.77489,0.64313,0.61689,0.77588,6,4,6,-2
+"XGBoost[max_depth=6,learning_rate=0.05]",XGBoost,0.7745,0.65262,0.61629,0.77542,6,5,4,1
+"LightGBM[num_leaves=63,learning_rate=0.05]",LightGBM,0.77186,0.65604,0.61649,0.77273,6,6,2,4
+"LightGBM[num_leaves=15,learning_rate=0.02,reg_lambda=10.0]",LightGBM,0.77025,0.65678,0.61552,0.77112,6,7,1,6
+"XGBoost[max_depth=3,learning_rate=0.02,reg_lambda=10.0]",XGBoost,0.76823,0.62567,0.58768,0.76932,6,8,9,-1
+"LightGBM[num_leaves=31,learning_rate=0.05]",LightGBM,0.76764,0.6485,0.622,0.76853,6,9,5,4
+"MLP[hidden_layer_sizes=(256, 64),alpha=0.0001]",MLP,0.74429,0.61614,0.5851,0.74528,6,10,10,0
+Logistic[C=0.01],Logistic,0.71542,0.59385,0.56604,0.71634,6,11,12,-1
+"MLP[hidden_layer_sizes=(512,),alpha=0.001]",MLP,0.71328,0.61043,0.57674,0.71406,6,12,11,1
+Logistic[C=0.05],Logistic,0.68668,0.58452,0.56371,0.68746,6,13,13,0
+Logistic[C=0.5],Logistic,0.65552,0.57254,0.55346,0.65618,6,14,14,0

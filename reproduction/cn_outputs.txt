@@ -1,0 +1,16 @@
+cn_applicability.json
+cn_applicability.parquet
+cn_model.csv
+cn_model.json
+cn_per_paper.csv
+cn_per_paper_ci.csv
+cn_per_paper_ci.json
+cn_predictions.parquet
+doctype_within.csv
+doctype_within.json
+pairwise.json
+pairwise_cn.csv
+pairwise_cn_summary.csv
+pairwise_panel.csv
+pairwise_panel_per_organism.csv
+pairwise_panel_summary.csv

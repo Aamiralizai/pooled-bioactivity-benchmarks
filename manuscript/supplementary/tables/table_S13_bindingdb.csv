@@ -1,0 +1,21 @@
+uniprot_target,target,organism,auc_scaffold,auc_study,auc_drop,pooled,AUC_W,AUC_B,gap,gap_ci_low,gap_ci_high,gap_fold_min,gap_fold_max,f_between,n_folds_study,folds_gap_positive
+P27487,Dipeptidyl peptidase 4,Homo sapiens,0.8167,0.6304,0.1863,0.6304,0.6306,0.631,0.0004,-0.1912,0.2088,-0.0994,0.0816,0.9113,6,2
+P35968,Vascular endothelial growth factor receptor 2,Homo sapiens,0.8048,0.6285,0.1763,0.6285,0.6227,0.6289,0.0062,-0.1643,0.2063,-0.0576,0.0976,0.9423,6,3
+P00734,Prothrombin,Homo sapiens,0.8254,0.6507,0.1747,0.6507,0.5205,0.673,0.1525,-0.2402,0.7207,0.0378,0.3539,0.8667,6,6
+O42275,Acetylcholinesterase,Electrophorus electricus,0.8208,0.6662,0.1546,0.6662,0.7609,0.6581,-0.1029,-0.3903,0.1786,-0.3203,0.175,0.8918,6,2
+P06493,Cyclin-dependent kinase/G2/mitotic-specific cyclin- 1,Homo sapiens,0.7427,0.5902,0.1525,0.5902,0.6537,0.5755,-0.0783,-0.3745,0.5284,-0.2785,0.3429,0.8849,6,1
+P00915,Carbonic anhydrase 1,Homo sapiens,0.8373,0.7086,0.1288,0.7086,0.6467,0.7174,0.0708,-0.0794,0.2294,-0.0121,0.1646,0.8894,6,4
+P06276,Cholinesterase,Homo sapiens,0.9654,0.8499,0.1156,0.8499,0.7383,0.8578,0.1196,-0.1465,0.5643,-0.0097,0.3177,0.9204,6,5
+P00742,Coagulation factor X,Homo sapiens,0.9011,0.7892,0.1119,0.7892,0.6949,0.7933,0.0985,-0.0716,0.3474,0.0068,0.2051,0.9484,6,6
+P24941,Cyclin-A2 [171-432]/Cyclin-dependent kinase 2,Homo sapiens,0.8342,0.7294,0.1048,0.7294,0.6004,0.736,0.1356,-0.0629,0.2896,0.0647,0.1981,0.9495,6,6
+P12497,Dimer of Gag-Pol polyprotein [489-587],Human immunodeficiency virus 1,0.8955,0.8121,0.0834,0.8121,0.6423,0.8179,0.1756,-0.0347,0.3523,0.0557,0.2464,0.9696,6,6
+P03367,Dimer of Gag-Pol polyprotein [501-599],Human immunodeficiency virus 1,0.8725,0.7979,0.0745,0.7979,0.4678,0.8409,0.3731,-0.1624,0.6239,0.1368,0.5791,0.8897,6,6
+P00918,Carbonic anhydrase 2,Homo sapiens,0.8817,0.8147,0.067,0.8147,0.6583,0.8236,0.1653,-0.0448,0.2644,0.0889,0.2352,0.9461,6,6
+P11802,Cyclin-dependent kinase 4/G1/S-specific cyclin-D1,Homo sapiens,0.8333,0.7871,0.0461,0.7871,0.6987,0.7957,0.0969,-0.1088,0.3636,-0.0089,0.2121,0.911,6,5
+P04585,Dimer of Gag-Pol polyprotein [489-587],Human immunodeficiency virus 1,0.8882,0.8493,0.039,0.8493,0.7373,0.8541,0.1168,-0.0715,0.3846,0.0384,0.253,0.9525,6,6
+P00533,Epidermal growth factor receptor,Homo sapiens,0.9335,0.8946,0.0389,0.8946,0.7078,0.9029,0.1951,0.0278,0.3789,0.1516,0.2626,0.9535,6,6
+P18031,Tyrosine-protein phosphatase non-receptor type 1 [1-298],Homo sapiens,0.9685,0.9358,0.0327,0.9358,0.8708,0.9495,0.0787,-0.2767,0.4907,-0.1081,0.2209,0.8624,6,4
+P56817,Beta-secretase 1,Homo sapiens,0.8769,0.8581,0.0187,0.8581,0.6931,0.8696,0.1765,-0.06,0.4493,0.044,0.3255,0.9279,6,6
+P11511,Aromatase,Homo sapiens,0.7798,0.787,-0.0071,0.787,0.5469,0.801,0.2542,-0.1383,0.8174,0.1603,0.3582,0.9401,6,6
+P22303,Acetylcholinesterase,Homo sapiens,0.8574,0.8649,-0.0075,0.8649,0.6513,0.8766,0.2253,-0.1947,0.5866,0.0136,0.4618,0.9505,6,6
+P12931,Proto-oncogene tyrosine-protein kinase Src,Homo sapiens,0.8834,0.9015,-0.0182,0.9015,0.7419,0.909,0.1672,-0.0037,0.4165,0.0565,0.2866,0.9527,6,6

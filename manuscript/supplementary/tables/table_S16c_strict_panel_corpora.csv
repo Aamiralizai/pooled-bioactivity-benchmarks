@@ -1,0 +1,26 @@
+organism,n_full,n_strict,frac_kept,ndoc_full,ndoc_strict,pos_full,pos_strict,strict_eligible
+Candida albicans,28166,26741,0.9494,6097,2179,0.2109,0.2088,True
+Enterococcus faecalis,13771,12859,0.9338,4594,1091,0.3797,0.3707,True
+Bacillus subtilis,12143,11614,0.9564,4854,1034,0.2139,0.2069,True
+Klebsiella pneumoniae,11730,10952,0.9337,4152,949,0.2718,0.2568,True
+Mycobacterium tuberculosis,11511,10687,0.9284,4317,704,0.3392,0.3309,True
+Escherichia coli,10616,9806,0.9237,4384,907,0.3764,0.3645,True
+Cryptococcus neoformans,9451,8728,0.9235,4511,576,0.3828,0.3832,True
+Aspergillus fumigatus,9069,8681,0.9572,3365,609,0.1644,0.1613,True
+Staphylococcus aureus,8869,8200,0.9246,3136,631,0.583,0.5728,True
+Trypanosoma cruzi,8495,7132,0.8396,3709,428,0.5092,0.5126,True
+Acinetobacter baumannii,8329,7783,0.9344,5225,563,0.2144,0.2169,True
+Streptococcus pyogenes,7204,6563,0.911,3963,583,0.5371,0.5194,True
+Plasmodium falciparum,7197,6358,0.8834,3245,567,0.7503,0.7498,True
+Pseudomonas aeruginosa,6917,6314,0.9128,3483,608,0.2527,0.2357,True
+Enterococcus faecium,6869,6453,0.9394,3068,632,0.4385,0.431,True
+Leishmania donovani,6856,6155,0.8978,3281,430,0.4339,0.4296,True
+Candida tropicalis,5593,5256,0.9397,2829,365,0.3774,0.3801,True
+Candida parapsilosis,5353,5051,0.9436,2883,352,0.3919,0.3896,True
+Streptococcus pneumoniae,4819,4397,0.9124,2513,366,0.7223,0.713,True
+Haemophilus influenzae,4288,4072,0.9496,2710,323,0.4774,0.4676,True
+Trypanosoma brucei,4105,3681,0.8967,1647,176,0.6373,0.6381,True
+Leishmania infantum,3940,3204,0.8132,1764,146,0.3503,0.3608,True
+Enterobacter cloacae,3355,2935,0.8748,2925,305,0.5139,0.4988,True
+Toxoplasma gondii,2533,1426,0.563,2469,130,0.6455,0.6907,True
+Mycobacterium avium,1923,1674,0.8705,2025,128,0.2324,0.2145,True

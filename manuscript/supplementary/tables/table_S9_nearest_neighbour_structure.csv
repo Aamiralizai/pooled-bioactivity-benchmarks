@@ -1,0 +1,5 @@
+corpus,compounds,active_frac,nn_tanimoto,nn_in_same_study,n_same_pub,agree_same_pub,kappa_same_pub,n_diff_pub,agree_diff_pub,kappa_diff_pub,n_forced_cross,forced_cross_tanimoto,agree_forced_cross,kappa_forced_cross
+C. auris (whole corpus),210.0,0.462,0.761,0.943,198.0,0.874,0.746,12.0,0.5,-0.006,210.0,0.369,0.452,-0.102
+"Candida albicans (33-publication subsample, mean of 10)",164.6,0.246,0.73,0.907,151.4,0.923,0.77,13.2,0.703,0.144,164.6,0.308,0.692,0.144
+"Escherichia coli (33-publication subsample, mean of 8)",132.25,0.41,0.754,0.916,122.125,0.884,0.742,10.125,0.722,0.431,132.25,0.357,0.602,0.119
+"Mycobacterium tuberculosis (33-publication subsample, mean of 9)",115.556,0.328,0.72,0.921,106.778,0.813,0.549,8.778,0.704,0.282,115.556,0.311,0.599,0.059

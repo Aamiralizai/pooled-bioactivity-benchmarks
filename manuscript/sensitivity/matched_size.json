@@ -1,0 +1,16 @@
+{
+ "full training set": {
+  "scaffold": 0.8735,
+  "study": 0.7717,
+  "drop": 0.1018,
+  "n_train_scaffold": 6071.1,
+  "n_train_study": 6104.2
+ },
+ "matched training size": {
+  "scaffold": 0.873,
+  "study": 0.7701,
+  "drop": 0.1029,
+  "n_train_scaffold": 5989.6,
+  "n_train_study": 5989.6
+ }
+}

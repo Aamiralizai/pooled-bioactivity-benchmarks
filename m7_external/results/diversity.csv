@@ -1,0 +1,5 @@
+set,n,n_docs,pos_rate,scaf_per_cpd,mean_nn_tanimoto,frac_nn_same_doc,frac_nn_same_label,frac_nn_same_label_if_same_doc,frac_nn_same_label_if_diff_doc
+C. auris (all),210.0,1596.0,0.462,0.49,0.761,0.943,0.852,0.874,0.5
+"Candida albicans (33-doc subsample, x10)",164.6,3276.5,0.246,0.499,0.73,0.907,0.903,0.923,0.703
+"Escherichia coli (33-doc subsample, x8)",132.25,3094.75,0.41,0.543,0.754,0.916,0.871,0.884,0.722
+"Mycobacterium tuberculosis (33-doc subsample, x9)",115.556,3353.444,0.328,0.487,0.72,0.921,0.806,0.813,0.704

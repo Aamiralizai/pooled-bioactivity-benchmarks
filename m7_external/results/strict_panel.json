@@ -1,0 +1,41 @@
+{
+ "full corpus": {
+  "n_organisms": 25,
+  "scaffold": 0.8836209065804023,
+  "document": 0.7984174649539851,
+  "drop": 0.08520344162641706,
+  "drop_wins": 25,
+  "drop_min": 0.038181158978332186,
+  "drop_max": 0.1627478500968622,
+  "drop_p": 5.960464477539063e-08,
+  "auc_within": 0.6534489541565566,
+  "auc_between": 0.7997583581886007,
+  "gap": 0.1463094040320442,
+  "gap_wins": 25,
+  "gap_p": 5.960464477539063e-08,
+  "f_between": 0.9846529815781679,
+  "frac_bridged_mean": 0.11606378548418272,
+  "frac_bridged_max": 0.508724832214765
+ },
+ "single-publication compounds only": {
+  "n_organisms": 25,
+  "scaffold": 0.8798093119404057,
+  "document": 0.7897821240468275,
+  "drop": 0.09002718789357811,
+  "drop_wins": 25,
+  "drop_min": 0.017489609400741624,
+  "drop_max": 0.18892371690041943,
+  "drop_p": 5.960464477539063e-08,
+  "auc_within": 0.6055087311017875,
+  "auc_between": 0.7921446049846608,
+  "gap": 0.18663587388287337,
+  "gap_wins": 25,
+  "gap_p": 5.960464477539063e-08,
+  "f_between": 0.9829963681483579,
+  "frac_bridged_mean": 0.0,
+  "frac_bridged_max": 0.0
+ },
+ "n_dropped_for_eligibility": 0,
+ "dropped_organisms": [],
+ "frac_compounds_kept": 0.91935086803675
+}

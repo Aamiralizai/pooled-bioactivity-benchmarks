@@ -1,0 +1,22 @@
+species,compounds,documents,cpd_per_doc,pos_rate,nn_tanimoto,nn_same_doc,agree_same_doc,agree_diff_doc,n_diff_doc
+Talaromyces marneffei,492,36,13.67,0.03,0.8,0.984,0.971,0.875,8
+Aspergillus niger,5925,488,12.14,0.086,0.79,0.952,0.952,0.856,285
+Fusarium solani,399,49,8.14,0.083,0.754,0.91,0.983,0.833,36
+Aspergillus flavus,3958,302,13.11,0.093,0.797,0.962,0.936,0.826,149
+Candida albicans,24003,1921,12.5,0.227,0.794,0.904,0.904,0.809,2301
+Sporothrix schenckii,783,53,14.77,0.149,0.759,0.941,0.872,0.804,46
+Trichophyton rubrum,2335,169,13.82,0.392,0.804,0.944,0.888,0.802,131
+Cryptococcus neoformans,8683,557,15.59,0.383,0.783,0.893,0.857,0.776,931
+Fusarium oxysporum,840,98,8.57,0.123,0.767,0.948,0.97,0.773,44
+Saccharomyces cerevisiae,2772,275,10.08,0.124,0.769,0.927,0.909,0.767,202
+Aspergillus fumigatus,8316,603,13.79,0.174,0.806,0.949,0.89,0.714,423
+Pichia kudriavzevii,3897,346,11.26,0.357,0.802,0.943,0.857,0.712,222
+Candida parapsilosis,5182,380,13.64,0.397,0.815,0.946,0.864,0.712,278
+Candidozyma auris,202,29,6.97,0.475,0.736,0.955,0.881,0.667,9
+Candida dubliniensis,80,19,4.21,0.475,0.662,0.925,0.851,0.667,6
+Trichophyton mentagrophytes,2118,192,11.03,0.117,0.768,0.943,0.91,0.658,120
+Candida tropicalis,5239,374,14.01,0.393,0.809,0.937,0.874,0.653,329
+Nakaseomyces glabratus,4111,396,10.38,0.413,0.802,0.931,0.867,0.643,283
+Microsporum canis,516,42,12.29,0.329,0.773,0.959,0.846,0.619,21
+Aspergillus terreus,260,39,6.67,0.285,0.75,0.935,0.807,0.529,17
+Epidermophyton floccosum,321,32,10.03,0.255,0.716,0.938,0.824,0.45,20

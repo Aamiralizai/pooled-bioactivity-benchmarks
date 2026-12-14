@@ -1,0 +1,20 @@
+{
+ "retained_sources": {
+  "Curated from the literature by BindingDB": 82762,
+  "PDSP Ki": 26044
+ },
+ "analysed_sources": {
+  "Curated from the literature by BindingDB": 20022,
+  "PDSP Ki": 43
+ },
+ "n_gap_positive": 18,
+ "n_targets": 20,
+ "n_pairs_overlap_10pct": 11,
+ "n_target_pairs": 190,
+ "n_distinct_pmids": 788,
+ "max_pair_overlap": 0.9763560500695411,
+ "max_pair": [
+  "P00915",
+  "P00918"
+ ]
+}

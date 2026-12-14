@@ -1,0 +1,162 @@
+[
+ {
+  "sheet": "S1",
+  "title": "Composition of the 26-organism panel",
+  "csv": "table_S1_panel_composition.csv"
+ },
+ {
+  "sheet": "S2",
+  "title": "Scaffold- and study-disjoint performance per organism",
+  "csv": "table_S2_protocol_per_organism.csv"
+ },
+ {
+  "sheet": "S3",
+  "title": "Decomposition of the study-disjoint metric per organism (transformed-score estimator)",
+  "csv": "table_S3_decomposition_per_organism.csv"
+ },
+ {
+  "sheet": "S3b",
+  "title": "Exact pairwise decomposition under four groupings",
+  "csv": "table_S3b_exact_vs_transformed.csv"
+ },
+ {
+  "sheet": "S3c",
+  "title": "Exact pairwise decomposition per organism",
+  "csv": "table_S3c_exact_per_organism.csv"
+ },
+ {
+  "sheet": "S4a",
+  "title": "Model and hyperparameter grid, CN-MIC",
+  "csv": "table_S4a_model_grid.csv"
+ },
+ {
+  "sheet": "S4b",
+  "title": "Per-fold model selection, CN-MIC",
+  "csv": "table_S4b_cn_fold_selection.csv"
+ },
+ {
+  "sheet": "S5",
+  "title": "Endpoint and activity-threshold sensitivity, *C. auris*",
+  "csv": "table_S5_endpoint_threshold_sensitivity.csv"
+ },
+ {
+  "sheet": "S5b",
+  "title": "Activity threshold against splitting protocol, CN-MIC",
+  "csv": "table_S5b_threshold_protocol.csv"
+ },
+ {
+  "sheet": "S6a",
+  "title": "CN-MIC composition",
+  "csv": "table_S6a_cnmic_composition.csv"
+ },
+ {
+  "sheet": "S6b",
+  "title": "Applicability domain by similarity band",
+  "csv": "table_S6b_applicability_domain.csv"
+ },
+ {
+  "sheet": "S6c",
+  "title": "Performance by reporting convention",
+  "csv": "table_S6c_censoring_strata.csv"
+ },
+ {
+  "sheet": "S6d",
+  "title": "CN-MIC headline performance and calibration",
+  "csv": "table_S6d_cnmic_headline.csv"
+ },
+ {
+  "sheet": "S7a",
+  "title": "*C. auris* model arms",
+  "csv": "table_S7a_auris_arms.csv"
+ },
+ {
+  "sheet": "S7b",
+  "title": "*C. auris* paired contrasts",
+  "csv": "table_S7b_auris_contrasts.csv"
+ },
+ {
+  "sheet": "S7c",
+  "title": "*C. auris* temporal splits",
+  "csv": "table_S7c_auris_temporal.csv"
+ },
+ {
+  "sheet": "S8",
+  "title": "Corpus-size ladder",
+  "csv": "table_S8_corpus_size_ladder.csv"
+ },
+ {
+  "sheet": "S9",
+  "title": "Nearest-neighbour structure",
+  "csv": "table_S9_nearest_neighbour_structure.csv"
+ },
+ {
+  "sheet": "S10a",
+  "title": "Split unit: scaffold, assay, study",
+  "csv": "table_S10a_split_unit.csv"
+ },
+ {
+  "sheet": "S10b",
+  "title": "MIC-like-only replication of the panel",
+  "csv": "table_S10b_miclike_panel.csv"
+ },
+ {
+  "sheet": "S11",
+  "title": "Model ranking under pooled and within-study AUC",
+  "csv": "table_S11_model_ranking.csv"
+ },
+ {
+  "sheet": "S12",
+  "title": "Per-study AUCs with bootstrap intervals",
+  "csv": "table_S12_per_study_ci.csv"
+ },
+ {
+  "sheet": "S13",
+  "title": "Replication on BindingDB protein targets",
+  "csv": "table_S13_bindingdb.csv"
+ },
+ {
+  "sheet": "S14",
+  "title": "Pairwise compound and study overlap between BindingDB targets",
+  "csv": "table_S14_bindingdb_overlap.csv"
+ },
+ {
+  "sheet": "S15",
+  "title": "BindingDB replication rebuilt from one endpoint at a time",
+  "csv": "table_S15_bindingdb_endpoint.csv"
+ },
+ {
+  "sheet": "S16a",
+  "title": "Strictly study-disjoint protocol, 26-organism panel",
+  "csv": "table_S16a_strict_panel.csv"
+ },
+ {
+  "sheet": "S16b",
+  "title": "Strict protocol per organism",
+  "csv": "table_S16b_strict_panel_per_organism.csv"
+ },
+ {
+  "sheet": "S16c",
+  "title": "What the strict restriction removes, per organism",
+  "csv": "table_S16c_strict_panel_corpora.csv"
+ },
+ {
+  "sheet": "S16d",
+  "title": "Strictly study-disjoint protocol on CN-MIC",
+  "csv": "table_S16d_strict_cnmic.csv"
+ },
+ {
+  "sheet": "S17",
+  "title": "Test-set fraction under the two protocols",
+  "csv": "table_S17_test_fraction.csv"
+ },
+ {
+  "sheet": "S18",
+  "title": "Within-study AUC by source study type",
+  "csv": "table_S18_doctype_within.csv"
+ },
+ {
+  "sheet": "S19",
+  "title": "Who deposits the bioactivity in PubChem",
+  "csv": "table_S19_pubchem_sources.csv"
+ }
+]

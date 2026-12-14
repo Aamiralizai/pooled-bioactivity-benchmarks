@@ -1,0 +1,60 @@
+{
+ "ECFP4 (2,048 bits) + 11 descriptors": {
+  "n_features": 2059,
+  "pooled": 0.7717,
+  "AUC_W": 0.6657,
+  "AUC_B": 0.7725,
+  "share_pooled_above_chance": 1.0,
+  "share_AUC_W_above_chance": 1.0,
+  "share_AUC_B_above_chance": 1.0,
+  "mean_paired_loss_vs_full": 0.0,
+  "paired_loss_sd": 0.0
+ },
+ "11 physicochemical descriptors": {
+  "n_features": 11,
+  "pooled": 0.7241,
+  "AUC_W": 0.6226,
+  "AUC_B": 0.7249,
+  "share_pooled_above_chance": 0.825,
+  "share_AUC_W_above_chance": 0.739,
+  "share_AUC_B_above_chance": 0.825,
+  "mean_paired_loss_vs_full": 0.0475,
+  "paired_loss_sd": 0.0275
+ },
+ "molecular weight": {
+  "n_features": 1,
+  "pooled": 0.6488,
+  "AUC_W": 0.5694,
+  "AUC_B": 0.6494,
+  "share_pooled_above_chance": 0.548,
+  "share_AUC_W_above_chance": 0.419,
+  "share_AUC_B_above_chance": 0.548,
+  "mean_paired_loss_vs_full": 0.1229,
+  "paired_loss_sd": 0.0317
+ },
+ "nested selection, full features (not an arm)": {
+  "n_features": 2059,
+  "pooled": 0.7821,
+  "AUC_W": 0.6451,
+  "AUC_B": 0.7832,
+  "share_pooled_above_chance": null,
+  "share_AUC_W_above_chance": null,
+  "share_AUC_B_above_chance": null,
+  "mean_paired_loss_vs_full": null,
+  "paired_loss_sd": null
+ },
+ "feature_hash": "9708e2f72044e3e1",
+ "descriptors": [
+  "MolWt",
+  "MolLogP",
+  "TPSA",
+  "NumHDonors",
+  "NumHAcceptors",
+  "NumRotatableBonds",
+  "RingCount",
+  "NumAromaticRings",
+  "FractionCSP3",
+  "HeavyAtomCount",
+  "qed"
+ ]
+}

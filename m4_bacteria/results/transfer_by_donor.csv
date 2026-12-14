@@ -1,0 +1,19 @@
+target,pool,pool_clade,same_clade,mean,std,size
+Acinetobacter baumannii,Enterococcus faecalis,Firmicutes,False,0.03254074692836719,0.05173446854460676,10
+Acinetobacter baumannii,Enterococcus faecium,Firmicutes,False,0.038074841593991424,0.07156735457205565,10
+Acinetobacter baumannii,Escherichia coli,Gammaproteobacteria,True,0.019319572350816227,0.04931833287504886,10
+Acinetobacter baumannii,Klebsiella pneumoniae,Gammaproteobacteria,True,0.027953660086293484,0.056045699304855805,10
+Acinetobacter baumannii,Mycobacterium tuberculosis,Actinobacteria,False,-0.059666236934716475,0.05715264905106323,10
+Acinetobacter baumannii,Staphylococcus aureus,Firmicutes,False,-0.003242283774458965,0.05321470980625862,10
+Enterococcus faecium,Acinetobacter baumannii,Gammaproteobacteria,False,0.029441504545230056,0.05194878742974579,10
+Enterococcus faecium,Enterococcus faecalis,Firmicutes,True,0.07913323360680644,0.05757321995876387,10
+Enterococcus faecium,Escherichia coli,Gammaproteobacteria,False,0.02158793866413381,0.042664230750366496,10
+Enterococcus faecium,Klebsiella pneumoniae,Gammaproteobacteria,False,0.03842429889720772,0.04787241937194669,10
+Enterococcus faecium,Mycobacterium tuberculosis,Actinobacteria,False,0.028374240176622767,0.030147134881054537,10
+Enterococcus faecium,Staphylococcus aureus,Firmicutes,True,0.0548888434877141,0.06406274353067534,10
+Mycobacterium tuberculosis,Acinetobacter baumannii,Gammaproteobacteria,False,0.07907387006078091,0.04332746567574538,10
+Mycobacterium tuberculosis,Enterococcus faecalis,Firmicutes,False,0.08223855527996063,0.06308735512290616,10
+Mycobacterium tuberculosis,Enterococcus faecium,Firmicutes,False,0.08308859241605032,0.06335354339460936,10
+Mycobacterium tuberculosis,Escherichia coli,Gammaproteobacteria,False,0.07429889700958041,0.05702525187883499,10
+Mycobacterium tuberculosis,Klebsiella pneumoniae,Gammaproteobacteria,False,0.059902077786116316,0.07563533609504493,10
+Mycobacterium tuberculosis,Staphylococcus aureus,Firmicutes,False,0.08107759622094614,0.040577845982165475,10

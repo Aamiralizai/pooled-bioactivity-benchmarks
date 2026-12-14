@@ -1,0 +1,11 @@
+{
+ "scaffold": 0.872,
+ "assay": 0.7826,
+ "publication": 0.7852,
+ "scaffold_minus_assay": 0.08940000000000003,
+ "scaffold_minus_publication": 0.08679999999999999,
+ "assay_minus_publication": -0.0026000000000000467,
+ "n_assays": 884,
+ "n_publications": 557,
+ "max_residual": 1.1102230246251565e-16
+}

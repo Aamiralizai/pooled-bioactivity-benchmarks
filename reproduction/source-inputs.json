@@ -1,0 +1,542 @@
+{
+  "asset": "pooled-bioactivity-source-inputs.zip",
+  "asset_sha256": "1603535422556895c9c86e6b187265e3d492546439320deefa99b1b1dc20daee",
+  "files": {
+    "data/raw/Aspergillus_fumigatus.jsonl": {
+      "bytes": 12486737,
+      "sha256": "69eb71db1d50e06d4327d43a63a39be5cb6b70e3f8214506964f9815b28ab10c"
+    },
+    "data/raw/Candida_albicans.jsonl": {
+      "bytes": 61910518,
+      "sha256": "eb8cd309d9aaa993ef7046cd6e5f2d92976255074cfc1e3cfc9c4cea20ab0fb1"
+    },
+    "data/raw/Candida_parapsilosis.jsonl": {
+      "bytes": 6659699,
+      "sha256": "7312f08cf1089038b71ec13a410b8d9b7de5d4149a96032572269b334dc2f71a"
+    },
+    "data/raw/Candida_tropicalis.jsonl": {
+      "bytes": 6658183,
+      "sha256": "8090ff1ddcf6384f8cd6e49d2891bda720c5fbfc372db58f154f3b7b681bc550"
+    },
+    "data/raw/Candidozyma_auris.jsonl": {
+      "bytes": 760429,
+      "sha256": "bd385f9b577bc6656bd8a7cb6d4b2445ea1b81b4875917299f5313f4337ab13f"
+    },
+    "data/raw/Cryptococcus_neoformans.jsonl": {
+      "bytes": 16897644,
+      "sha256": "05f107cc1b53e132bccf33cf171c33d332e1a7d52de9b8f71f04816e124a5e19"
+    },
+    "m2_selectivity/data/human_tox.jsonl": {
+      "bytes": 102514783,
+      "sha256": "2b58d9441c810df71e7170180ee5cff10d9c9cca226fea37a16c1af79d129ce1"
+    },
+    "m3_transcriptome/data/geo_series.json": {
+      "bytes": 10820,
+      "sha256": "3021a35781d6ca2b12adc37915524042068af6a3e61035ca3b8101735e7af560"
+    },
+    "m3_transcriptome/data/manifest.json": {
+      "bytes": 13601,
+      "sha256": "5d07f2a9f91f6722a864f3da07779745c9b0a79dd8e7b1aacff276bac3296bb0"
+    },
+    "m3_transcriptome/data/matrices/GSE136768_DESeq_WT_B1.txt.gz": {
+      "bytes": 192256,
+      "sha256": "96dde3e6d24ac31218e225b922f95a1fa9cce8b23f7ca589ba24391a332aaf46"
+    },
+    "m3_transcriptome/data/matrices/GSE148341_LPV.RNAseq.genecounts.txt.gz": {
+      "bytes": 129050,
+      "sha256": "fa264e9267268c8cf68d727119fb36195777256d83f4279a50127fa1ffc68c82"
+    },
+    "m3_transcriptome/data/matrices/GSE148749_APR.RNAseq.genecounts.txt.gz": {
+      "bytes": 129209,
+      "sha256": "64c833149c6b5d83f18714192101238730d8273da3a32daa504362b0ee8b7ebe"
+    },
+    "m3_transcriptome/data/matrices/GSE165762_Raw_counts.txt.gz": {
+      "bytes": 159736,
+      "sha256": "e98e4abdd2edf091ea35abe4ad8935a43a38b1d2a1d1c26c413061a9b4177ecd"
+    },
+    "m3_transcriptome/data/matrices/GSE176354_read_count.csv.gz": {
+      "bytes": 231377,
+      "sha256": "2ef58c6f52d3b62e9d923b58e312e76fdbd6869f4019a9f471d52dafeae9fb61"
+    },
+    "m3_transcriptome/data/matrices/GSE176354_tail_count.csv.gz": {
+      "bytes": 227898,
+      "sha256": "679040f9f52208dcb370e00cc95480d05a1846a2bf4ee0691161839d440bdb43"
+    },
+    "m3_transcriptome/data/matrices/GSE179000_Cauris_counts.csv.gz": {
+      "bytes": 164684,
+      "sha256": "9779c5243aad6a7a8d0a2768fd12c456dba4c062d03eb208796be0e2394e5c5d"
+    },
+    "m3_transcriptome/data/matrices/GSE179000_Cauris_counts_mrn.csv.gz": {
+      "bytes": 613025,
+      "sha256": "577c04add9e079a2ebd5336f0dea1cf1ef97096635128a5dbd99bcd0637fa8c0"
+    },
+    "m3_transcriptome/data/matrices/GSE179000_Hsapiens_counts.csv.gz": {
+      "bytes": 1051747,
+      "sha256": "1fbad1ef3ae1ae8008c974ec6003090470dafc64cb2128965976f84d03850bb5"
+    },
+    "m3_transcriptome/data/matrices/GSE190920_Foldchange_in_gene_expression.xlsx": {
+      "bytes": 661662,
+      "sha256": "5a1ac25b24ebd38e7447635996a2cfdc214eb238bc01d5012b3eb48410843682"
+    },
+    "m3_transcriptome/data/matrices/GSE190920_readcounts.txt.gz": {
+      "bytes": 211950,
+      "sha256": "d2bac9954edafc2ac6cc23a2fdd114bf63d8a20ebc258dcb5c2f27f663682242"
+    },
+    "m3_transcriptome/data/matrices/GSE198410_raw_counts.txt.gz": {
+      "bytes": 180380,
+      "sha256": "7baf46180aca96eea2c614bbf7ed841f185514d74734372ba8ca9486e695022d"
+    },
+    "m3_transcriptome/data/matrices/GSE223318_Raw.counts.C.auris.B8441.S49.69.csv.gz": {
+      "bytes": 167636,
+      "sha256": "cec2d8df8cc8dc0204382ae2013e0a3007cfc0c260da098ea4a066a0ccbe86fe"
+    },
+    "m3_transcriptome/data/matrices/GSE234899_Normalised_Counts.txt.gz": {
+      "bytes": 388486,
+      "sha256": "5684d203c8fb2c019b5a58450805982aa1d3a0f421ed7684fe1f3002a01adb6e"
+    },
+    "m3_transcriptome/data/matrices/GSE239851_Raw_counts.txt.gz": {
+      "bytes": 606796,
+      "sha256": "bca78fa32b16066bdc5123c03b440285ea2355cff412cbac63e444d47b399c0c"
+    },
+    "m3_transcriptome/data/matrices/GSE244094_raw_counts.xlsx": {
+      "bytes": 1571287,
+      "sha256": "0d910315a7deafd052340205a4ffe0420486253519f8e6cfbeb923a45f62dc7e"
+    },
+    "m3_transcriptome/data/matrices/GSE255158_250_ph8_vs_ph7_gene_counts.tsv.gz": {
+      "bytes": 103463,
+      "sha256": "67a4a01ac0e2e25121786a5bee37f8bb91763b0abe65958c5ca821d2eaf80f7a"
+    },
+    "m3_transcriptome/data/matrices/GSE255158_250k_ph8_vs_ph7_gene_counts.tsv.gz": {
+      "bytes": 101328,
+      "sha256": "83a831408dd95f0a90d5599f8accf1b4671c3de6a073317bc349d03c7994df7f"
+    },
+    "m3_transcriptome/data/matrices/GSE255158_32C_sample_count.txt.gz": {
+      "bytes": 1592782,
+      "sha256": "81841f9c12ceaaff979addf6ac9789f413d991591cb454122a7a93428a9b758b"
+    },
+    "m3_transcriptome/data/matrices/GSE256470_raw_counts.txt.gz": {
+      "bytes": 71429,
+      "sha256": "ea4d0c09439f0b3322a0fdda50d5ed1b0c95f11c9a808e02f26105f954e5343f"
+    },
+    "m3_transcriptome/data/matrices/GSE263806_raw_counts.xlsx": {
+      "bytes": 286976,
+      "sha256": "ea43d9d82478d4d587f3bfa2cfaacb5b8ab139a56b05ffc5efcac398737617e9"
+    },
+    "m3_transcriptome/data/matrices/GSE267057_raw_counts_SPB00525_C.albicans.txt.gz": {
+      "bytes": 204323,
+      "sha256": "b21aab061a06be88f466637efa20df31e204213415d5f9a5915981426811ba6f"
+    },
+    "m3_transcriptome/data/matrices/GSE267057_raw_counts_SPB00525_C.auris.txt.gz": {
+      "bytes": 183496,
+      "sha256": "a999ad2c26c78473a0b1a4e2a637debdbcd2337fafc50a5ed2c468264f9dc639"
+    },
+    "m3_transcriptome/data/matrices/GSE277854_15_fish_seq_ncbi_genes.FPKM.tsv.gz": {
+      "bytes": 10830061,
+      "sha256": "74a3eba524be668f721a24c4d651057e9a218a52fd0b494d33943571bc32ff7d"
+    },
+    "m3_transcriptome/data/matrices/GSE277854_C_auris_FPKM.tsv.gz": {
+      "bytes": 1382980,
+      "sha256": "e096a026703b76d7bba26af3b5fee4178ae5c894e2e5ac853ab80510d5b79307"
+    },
+    "m3_transcriptome/data/matrices/GSE302916_all.counts42C.txt.gz": {
+      "bytes": 149860,
+      "sha256": "24c1f0947e1d728a4c248b83c9ff187ed27283433a98bf020c2910156b2cba42"
+    },
+    "m3_transcriptome/data/matrices/GSE302916_Deseq2_42C.xlsx": {
+      "bytes": 567804,
+      "sha256": "3db8df588ce1c4d14de1863109d9cb7e14ccc7126b1e264e7c2f8c3642b159c3"
+    },
+    "m3_transcriptome/data/matrices/GSE308547_gene_count.txt.gz": {
+      "bytes": 687266,
+      "sha256": "3ff3ce8f1dd101e1512cc08d649980a3f236ee90d817116dbd0a306ddef5711c"
+    },
+    "m3_transcriptome/data/matrices/GSE308547_gene_fpkm.txt.gz": {
+      "bytes": 1144581,
+      "sha256": "658b5cd2957898f61f1b5b763a37f2cca080d0f25814069e9aad0c44f1f076ba"
+    },
+    "m3_transcriptome/data/matrices/GSE316902_Ca_featurecounts.txt.gz": {
+      "bytes": 139386,
+      "sha256": "a40c58963500e9160596cf7870516265bcc23eb759d22a47c9e4e9487c55afae"
+    },
+    "m3_transcriptome/data/matrices/GSE316902_Caur_1-4_featurecounts.txt.gz": {
+      "bytes": 112451,
+      "sha256": "610d9df4a27a9cc1abc2efbc62b495e1c616230c684fade8e6fd56da8cb8df2e"
+    },
+    "m3_transcriptome/data/matrices/GSE316902_Caur_5-7_featurecounts.txt.gz": {
+      "bytes": 93344,
+      "sha256": "890adc5f8027065f772e193d0580829a1f6c0afb7dba28ef67baf4b05daf362e"
+    },
+    "m3_transcriptome/data/matrices/GSE351313_control_vs_comparison.transcripts.counts.csv.gz": {
+      "bytes": 137054,
+      "sha256": "58625857b0f46d49cc4b787a7cfdc65bea1e9b282bc1089bcd53a717032851fc"
+    },
+    "m3_transcriptome/data/matrices/GSE352003_Anidulafungin_vs_control.genes.counts.csv.gz": {
+      "bytes": 133191,
+      "sha256": "6f202ab2e185ed16753d91294b2b4ec22390f655967502c158f05d95c283cd96"
+    },
+    "m3_transcriptome/data/matrices/GSE352003_Caspofungin_vs_control.genes.counts.csv.gz": {
+      "bytes": 150818,
+      "sha256": "c483981213997182c9941d28319b1ea021b5aa562a4c5421b2b666c1d79c1ae9"
+    },
+    "m3_transcriptome/data/matrices/GSE352003_Micafungin_vs_control.genes.counts.csv.gz": {
+      "bytes": 132348,
+      "sha256": "5ae9abbe6a08480550ef78ad3b55c6a900f57fe2e38b0aae30a6bea4617fa1d9"
+    },
+    "m3_transcriptome/data/metadata/GSE136768_series_matrix.txt.gz": {
+      "bytes": 1930,
+      "sha256": "c5868558a6d65d730bbb46cd846624030b23941891d0b4eb807cf7bf27d429a1"
+    },
+    "m3_transcriptome/data/metadata/GSE148341_series_matrix.txt.gz": {
+      "bytes": 2403,
+      "sha256": "cf3b5eac507fd173fd3c2a51e3fd0fdee133f53aca0ddfec5894bc72347c2a7f"
+    },
+    "m3_transcriptome/data/metadata/GSE148749_series_matrix.txt.gz": {
+      "bytes": 2275,
+      "sha256": "11e7ccc976a683903113b52fa2380bae4854d961a3b6a7c69c8132fb8b4183a0"
+    },
+    "m3_transcriptome/data/metadata/GSE149284_series_matrix.txt.gz": {
+      "bytes": 1888,
+      "sha256": "be01bfa6bcf97f020c072dd0608946b1b61009c5bfd8ea251bf0296e0d7a07f6"
+    },
+    "m3_transcriptome/data/metadata/GSE161599_series_matrix.txt.gz": {
+      "bytes": 2173,
+      "sha256": "7b696eec8557ae32021181f01bc43f8921fbbc1be2a000e87e8b9e00d602022a"
+    },
+    "m3_transcriptome/data/metadata/GSE165762_series_matrix.txt.gz": {
+      "bytes": 2663,
+      "sha256": "94379f299fbe1408b27d525f359890622348134189cd492a01e23d6b2bba90bd"
+    },
+    "m3_transcriptome/data/metadata/GSE171261_series_matrix.txt.gz": {
+      "bytes": 2326,
+      "sha256": "cf66b31e3c35eef27d766149d2f967d3beb6a0dfedfe75c39e1d5be393414405"
+    },
+    "m3_transcriptome/data/metadata/GSE176354_series_matrix.txt.gz": {
+      "bytes": 3601,
+      "sha256": "f6bf2f3515355b740728fd7edfc81116ea8a271d68e1640e984cae699a86b502"
+    },
+    "m3_transcriptome/data/metadata/GSE179000_series_matrix.txt.gz": {
+      "bytes": 2763,
+      "sha256": "27e620b07ec7f08c81cc692dbc1e9d7d40a5bd2a1753fcff3e8dbb73d6178261"
+    },
+    "m3_transcriptome/data/metadata/GSE180093_series_matrix.txt.gz": {
+      "bytes": 3429,
+      "sha256": "3ff822ea3e9898e940cf5e9f10915e42688ea1a7c7e198234c87a8cf69c93db4"
+    },
+    "m3_transcriptome/data/metadata/GSE190920_series_matrix.txt.gz": {
+      "bytes": 3271,
+      "sha256": "4caab356e60472e6663c117ebcb4c6dad27ee1c62951db38d83ddb7950e6c2f8"
+    },
+    "m3_transcriptome/data/metadata/GSE198410_series_matrix.txt.gz": {
+      "bytes": 2512,
+      "sha256": "e5add324e846d473cbbeb8f7f2a166175cb17f2dca0d795ab7525c4c1212b026"
+    },
+    "m3_transcriptome/data/metadata/GSE218140_series_matrix.txt.gz": {
+      "bytes": 2252,
+      "sha256": "fbfa62943e806db1ed350317409cf846f7cfb3c1de0545a31c28bb2373230e3a"
+    },
+    "m3_transcriptome/data/metadata/GSE223318_series_matrix.txt.gz": {
+      "bytes": 4506,
+      "sha256": "b5c4ccbc71fe6468a0ce40d893231b9544e395da10e03c8307e3d8bd9fb76d17"
+    },
+    "m3_transcriptome/data/metadata/GSE223412-GPL28368_series_matrix.txt.gz": {
+      "bytes": 4238,
+      "sha256": "8c92d98920c1aa6919725bf1287204ff99ed402f3a29363734fe62c582b02882"
+    },
+    "m3_transcriptome/data/metadata/GSE223953_series_matrix.txt.gz": {
+      "bytes": 3079,
+      "sha256": "bd866a69aefa0a0f99f2fa27f42b3cce55fb287db177656a381caa2650da6f26"
+    },
+    "m3_transcriptome/data/metadata/GSE233427_series_matrix.txt.gz": {
+      "bytes": 3293,
+      "sha256": "751c2cefcd7c9cd0d481b5db02d60c3a5ef27a0d4c9b285088dbed48dc6c6f1c"
+    },
+    "m3_transcriptome/data/metadata/GSE234899_series_matrix.txt.gz": {
+      "bytes": 2881,
+      "sha256": "0e1a169b741ea05221727930135ba6f0b27dce4f97eadd0f251b3d9db7425835"
+    },
+    "m3_transcriptome/data/metadata/GSE236004_series_matrix.txt.gz": {
+      "bytes": 3340,
+      "sha256": "341a238cfc0c69563125f861ccb71dcc77c47b6f8f0aea747308e2d2539bb71f"
+    },
+    "m3_transcriptome/data/metadata/GSE239851_series_matrix.txt.gz": {
+      "bytes": 3358,
+      "sha256": "74485548dda2c113f958fd71dee6c83b79fe0ecd723e8e215ef7d22f254c160b"
+    },
+    "m3_transcriptome/data/metadata/GSE244094_series_matrix.txt.gz": {
+      "bytes": 3459,
+      "sha256": "9496ff4a762d03a8bd592ca5f4d7e80bc8abd6175fdf6096041ec723f505a699"
+    },
+    "m3_transcriptome/data/metadata/GSE253332_series_matrix.txt.gz": {
+      "bytes": 3717,
+      "sha256": "102770cf5c8e22dac27d4601f199420c58c166e727b954ab673b5cf6b3024cb5"
+    },
+    "m3_transcriptome/data/metadata/GSE255158-GPL28323_series_matrix.txt.gz": {
+      "bytes": 2738,
+      "sha256": "1e5e5c660c9cc5628a912deaa58f081c423ee66225b20a6893f508c5d6691b9f"
+    },
+    "m3_transcriptome/data/metadata/GSE255158-GPL28368_series_matrix.txt.gz": {
+      "bytes": 7110,
+      "sha256": "3a9ed79b5bb78554a444583b03393314daf47d4650a053e886fce6a85a6488f5"
+    },
+    "m3_transcriptome/data/metadata/GSE256470_series_matrix.txt.gz": {
+      "bytes": 2934,
+      "sha256": "465dcf60b0db25f9a2dcb839a526659770f4e01169838cc08b0bc552f4a3b20e"
+    },
+    "m3_transcriptome/data/metadata/GSE263806_series_matrix.txt.gz": {
+      "bytes": 2764,
+      "sha256": "38e57cfec24441da3c9f05c92844447c51b07215a784adfc21dc29cfabee6180"
+    },
+    "m3_transcriptome/data/metadata/GSE267057-GPL28368_series_matrix.txt.gz": {
+      "bytes": 3914,
+      "sha256": "e5e84649b36e6cab88b6b69b8861076db45a834e136c94897c221ebb9c7b26e8"
+    },
+    "m3_transcriptome/data/metadata/GSE267057-GPL33190_series_matrix.txt.gz": {
+      "bytes": 3923,
+      "sha256": "f03bcdb20885f2f8d69dc31bcf81fcc5b2db1239bc1d7ce67a43f3aeacddd7c5"
+    },
+    "m3_transcriptome/data/metadata/GSE267057-GPL34459_series_matrix.txt.gz": {
+      "bytes": 3893,
+      "sha256": "3ed956266eeff755ebb678c4000ba3d9d45c9bb102b02617a76502ac80f45f9d"
+    },
+    "m3_transcriptome/data/metadata/GSE271513-GPL22403_series_matrix.txt.gz": {
+      "bytes": 3476,
+      "sha256": "9ea5b19ea35ff26b9bdbef0fa634b0c85ff7a53ca0668d30514f64cdd4adc3b3"
+    },
+    "m3_transcriptome/data/metadata/GSE272878_series_matrix.txt.gz": {
+      "bytes": 3248,
+      "sha256": "73c14ab191ea84a5497347f98ef175288a2e2b1dd64bce61443a542bd6dbd4f6"
+    },
+    "m3_transcriptome/data/metadata/GSE275177_series_matrix.txt.gz": {
+      "bytes": 3255,
+      "sha256": "b42b3be65e0999b4d31ea4dcbcc881d2ee8d533aee3c6d3ff3dad0b5724cb261"
+    },
+    "m3_transcriptome/data/metadata/GSE277854-GPL34932_series_matrix.txt.gz": {
+      "bytes": 4658,
+      "sha256": "bf31e3f7eed316a3779afb7bf926b8c9900a3241b6198f073ed7559fec26ba48"
+    },
+    "m3_transcriptome/data/metadata/GSE278876_series_matrix.txt.gz": {
+      "bytes": 3872,
+      "sha256": "5c0d92839cfcc987eeaf9aa652bab64bd012708d38827822f2b7f749be828bcf"
+    },
+    "m3_transcriptome/data/metadata/GSE278877_series_matrix.txt.gz": {
+      "bytes": 2616,
+      "sha256": "3bc57baad618dea59c46eda344a62c758a54281f759aa02628bc6e30a9129a22"
+    },
+    "m3_transcriptome/data/metadata/GSE278878_series_matrix.txt.gz": {
+      "bytes": 2689,
+      "sha256": "2b6bc7ac14f59cb3e3d1914edc96fe35e1f2484e92a59334934736497071263c"
+    },
+    "m3_transcriptome/data/metadata/GSE288372_series_matrix.txt.gz": {
+      "bytes": 3962,
+      "sha256": "bf945b183bec5464eb17a66aa9739084df74fa6595868264d8d1b548d40c6754"
+    },
+    "m3_transcriptome/data/metadata/GSE293594_series_matrix.txt.gz": {
+      "bytes": 4164,
+      "sha256": "19275dce94998c2ac934dc3336d74733c44f775d9376d90d69e4e72aa431940b"
+    },
+    "m3_transcriptome/data/metadata/GSE300783_series_matrix.txt.gz": {
+      "bytes": 2577,
+      "sha256": "200f4b870521a5a1b54694de31a7565244ca78c1d545df11d3338369d4399dec"
+    },
+    "m3_transcriptome/data/metadata/GSE302377_series_matrix.txt.gz": {
+      "bytes": 3696,
+      "sha256": "838c5dbff12527ce9f7f27979f132d84631bc209983f33a29ccbf681f6df1179"
+    },
+    "m3_transcriptome/data/metadata/GSE302916_series_matrix.txt.gz": {
+      "bytes": 3588,
+      "sha256": "d72e2a5a9080d0769874636e31a5490018c1d9587c450b6d64102c010843c550"
+    },
+    "m3_transcriptome/data/metadata/GSE303834_series_matrix.txt.gz": {
+      "bytes": 2549,
+      "sha256": "9f93de1325d1b8ea48cee50b8061a8990775f8075c718752ab7060dc87f13f91"
+    },
+    "m3_transcriptome/data/metadata/GSE304033_series_matrix.txt.gz": {
+      "bytes": 4118,
+      "sha256": "6219c75886416618102e48d3376a883a914d7b8c358597d4ccb726fafc5d9cf9"
+    },
+    "m3_transcriptome/data/metadata/GSE304034_series_matrix.txt.gz": {
+      "bytes": 3210,
+      "sha256": "4abf85b9e09ff407a650f7373f94c60f20929cbc27d71bce273f0266defdc398"
+    },
+    "m3_transcriptome/data/metadata/GSE307436_series_matrix.txt.gz": {
+      "bytes": 3089,
+      "sha256": "6b39f23473e70737ceaf5c8292b7dda2ecdb3380580b732d663a86c90fdf5966"
+    },
+    "m3_transcriptome/data/metadata/GSE308547_series_matrix.txt.gz": {
+      "bytes": 2727,
+      "sha256": "05c93d2553ff9b2cc99d1178b1c243cb99c5f7a68c44a97421b00bfbedd517b9"
+    },
+    "m3_transcriptome/data/metadata/GSE316902-GPL35766_series_matrix.txt.gz": {
+      "bytes": 2835,
+      "sha256": "0d46a018a3299ca610fb9786243db3d57c917e4876dc83812057b2c6397b1762"
+    },
+    "m3_transcriptome/data/metadata/GSE327064_series_matrix.txt.gz": {
+      "bytes": 3645,
+      "sha256": "69958a2ceb0c4a3b23080a65816b56a7d017d7a913fb9a539f7d04922c57d7cf"
+    },
+    "m3_transcriptome/data/metadata/GSE336613_series_matrix.txt.gz": {
+      "bytes": 2663,
+      "sha256": "5cfb475bd892fe2338384d6556cbeb71d834ff41b7c5d86125779fd151f1ca5e"
+    },
+    "m3_transcriptome/data/metadata/GSE336619-GPL37147_series_matrix.txt.gz": {
+      "bytes": 2380,
+      "sha256": "1bdb583aee2a625b1aa34f4a6a130b645c7f89d4a1daaaa189334a9c2d9bf683"
+    },
+    "m3_transcriptome/data/metadata/GSE351313_series_matrix.txt.gz": {
+      "bytes": 3785,
+      "sha256": "73006f72d3ac952b1938a080300cf0df7579d1a728118818ac6490e058d5bdf0"
+    },
+    "m3_transcriptome/data/metadata/GSE352003_series_matrix.txt.gz": {
+      "bytes": 4879,
+      "sha256": "45d246c7d02d0e015805644e7294cef491293de3d9e138f82056121f4df19af2"
+    },
+    "m4_bacteria/data/Acinetobacter_baumannii.jsonl": {
+      "bytes": 9143579,
+      "sha256": "30d8fdd88d30044f463ee33c9ecc12aad6d0bfd09f601688a40f0cde616a85b9"
+    },
+    "m4_bacteria/data/Bacillus_subtilis.jsonl": {
+      "bytes": 7226243,
+      "sha256": "b493470bb7e96ee6456b0626cc21b5cd02789d75a4badb61082956f46965ce24"
+    },
+    "m4_bacteria/data/Enterobacter_cloacae.jsonl": {
+      "bytes": 3474480,
+      "sha256": "a64e8bf07c90e895012149cbc621e7a586a8c1a285c05e05377444dad90114f8"
+    },
+    "m4_bacteria/data/Enterococcus_faecalis.jsonl": {
+      "bytes": 11028911,
+      "sha256": "decb59b8997454bdaa44dc29e06e39952945135003b4e993c3a41745f9b53a82"
+    },
+    "m4_bacteria/data/Enterococcus_faecium.jsonl": {
+      "bytes": 6545114,
+      "sha256": "0364298c825d623a7fd4a01c67a0e96cb0066deb7df81bf838db8fd31740a6b5"
+    },
+    "m4_bacteria/data/Escherichia_coli.jsonl": {
+      "bytes": 10591517,
+      "sha256": "5a03e7b00faef7ce30921e79d03c35c39bab783f3d2dcd9086105bfad9fc1be1"
+    },
+    "m4_bacteria/data/Haemophilus_influenzae.jsonl": {
+      "bytes": 4068868,
+      "sha256": "1c10ac8146cf0e4c528390832846ee8c8cfe931d9bb4f8440809db323d67a9ab"
+    },
+    "m4_bacteria/data/Klebsiella_pneumoniae.jsonl": {
+      "bytes": 10791974,
+      "sha256": "3df7bec4a3ff87930824941e0fa8962189b869d98f682641a3eecdbfde739a64"
+    },
+    "m4_bacteria/data/Leishmania_donovani.jsonl": {
+      "bytes": 6083238,
+      "sha256": "b7d14201063a83de35096ebd29842beea14261f5628fc1912d1ea94ed9bba7ea"
+    },
+    "m4_bacteria/data/Leishmania_infantum.jsonl": {
+      "bytes": 2775101,
+      "sha256": "690a9a8bcda087bcb4a672922ad170840d68078aefdb78db2cc271ddfbbdd911"
+    },
+    "m4_bacteria/data/Mycobacterium_avium.jsonl": {
+      "bytes": 1682013,
+      "sha256": "03d8a2349745f4396b51165a2bfea0179e7c00b1f8cc372e26dc27681c016009"
+    },
+    "m4_bacteria/data/Mycobacterium_tuberculosis.jsonl": {
+      "bytes": 10304028,
+      "sha256": "9db1ff75bbdc9e9c28c6124b2d4ceb4f984f607c14520ffb21f32a121e46c31f"
+    },
+    "m4_bacteria/data/Plasmodium_falciparum.jsonl": {
+      "bytes": 7060732,
+      "sha256": "d93fb138204829f55a8835d3e293fe01858fd77655c62cf15632a9eb78242896"
+    },
+    "m4_bacteria/data/Pseudomonas_aeruginosa.jsonl": {
+      "bytes": 7602178,
+      "sha256": "c9b92140bae687a2cc2cb89ae21b88b4041953066b20608b22426e39d78e2822"
+    },
+    "m4_bacteria/data/Staphylococcus_aureus.jsonl": {
+      "bytes": 10780668,
+      "sha256": "23a49b0da2316bd2fec88d5e97184cce81906952b0119eb8415f5edfc5ac5ee0"
+    },
+    "m4_bacteria/data/Streptococcus_pneumoniae.jsonl": {
+      "bytes": 8071034,
+      "sha256": "c36eae3e3ef0214822a10cd23523cba00cae33e5c5df0908b95da71dbaf1657f"
+    },
+    "m4_bacteria/data/Streptococcus_pyogenes.jsonl": {
+      "bytes": 6827476,
+      "sha256": "6123551f415e30372d51152f26789362f55a31cebb69dd808e81f32bdf488869"
+    },
+    "m4_bacteria/data/Toxoplasma_gondii.jsonl": {
+      "bytes": 2283262,
+      "sha256": "9544854468c1b2156b6600fd33987627c1fd4a00637c5ebea8ebe514a4f4f5c5"
+    },
+    "m4_bacteria/data/Trypanosoma_brucei.jsonl": {
+      "bytes": 2522542,
+      "sha256": "b8844c53b3e99de4a4b3e683a7386bbb10c7f4b03a2bbf00f2c8543f98f0d78a"
+    },
+    "m4_bacteria/data/Trypanosoma_cruzi.jsonl": {
+      "bytes": 7001296,
+      "sha256": "ac0141b20925565528f053f451ac367ca90b3e1d268220872854a1806b31fe0c"
+    },
+    "m8_scoping/data/raw/Aspergillus_flavus.jsonl": {
+      "bytes": 5536890,
+      "sha256": "2eeef227e2a885d856e7cf6e32c35ec5e7fda8a8e74ab1a4119d377294df2b4e"
+    },
+    "m8_scoping/data/raw/Aspergillus_niger.jsonl": {
+      "bytes": 10020540,
+      "sha256": "0f1be5093eedd0295e4f212a9ba53d6bac8f30f0753d1c1c9e534c2efa6d377b"
+    },
+    "m8_scoping/data/raw/Aspergillus_terreus.jsonl": {
+      "bytes": 587144,
+      "sha256": "a39fed6c027f6e563461919b6022e2f76448ad8c995f5d35b00e548897867fee"
+    },
+    "m8_scoping/data/raw/Candida_dubliniensis.jsonl": {
+      "bytes": 384560,
+      "sha256": "52055c743598084706cc495036533488f589a84d49a58c712b250f289eece17b"
+    },
+    "m8_scoping/data/raw/Epidermophyton_floccosum.jsonl": {
+      "bytes": 324232,
+      "sha256": "e4c2984d8ca2893277c555915d9c9e315e47163d7b12c07a9607e880fab76ab8"
+    },
+    "m8_scoping/data/raw/Fusarium_oxysporum.jsonl": {
+      "bytes": 2443825,
+      "sha256": "5166c5190e257e1b22b196852e7cdbb61d8ef2a686d40eb6f11a58051e264119"
+    },
+    "m8_scoping/data/raw/Fusarium_solani.jsonl": {
+      "bytes": 796443,
+      "sha256": "9ccc4cd060dab084f1013c07305bc10a563696d60052fa13346872671c602827"
+    },
+    "m8_scoping/data/raw/Microsporum_canis.jsonl": {
+      "bytes": 497454,
+      "sha256": "bff989c9a92801322a3b3d10422ff0a02e22d0f314740416e947ccaed2d1bf89"
+    },
+    "m8_scoping/data/raw/Nakaseomyces_glabratus.jsonl": {
+      "bytes": 6442733,
+      "sha256": "d67741102cc24d117f62f17e71507ef933dbc1cf3baaed8476e624a50b921808"
+    },
+    "m8_scoping/data/raw/Pichia_kudriavzevii.jsonl": {
+      "bytes": 4954333,
+      "sha256": "0e7289e3dc1c9cf54a1831230166a21ab599db736a16b73628f529ee61270fc2"
+    },
+    "m8_scoping/data/raw/Saccharomyces_cerevisiae.jsonl": {
+      "bytes": 13842398,
+      "sha256": "31df9d0dba33a6390c12040dc39e8cde576e5135f9937a3bb2dffb017e5a4a66"
+    },
+    "m8_scoping/data/raw/Sporothrix_schenckii.jsonl": {
+      "bytes": 931196,
+      "sha256": "57ba021cfdfb9092534ca19a4454f6d634c0493e6d710c240911c5bc9ec4c490"
+    },
+    "m8_scoping/data/raw/Talaromyces_marneffei.jsonl": {
+      "bytes": 669587,
+      "sha256": "c23faadafa3d1980e0b8630dccc337e61c7448e4f42e66d080b1be5ec36408d3"
+    },
+    "m8_scoping/data/raw/Trichophyton_mentagrophytes.jsonl": {
+      "bytes": 2911551,
+      "sha256": "0e5ac87674797e1a34e97d1dfa752e4fc6e0aed3da9dbdee9820d60023efb52f"
+    },
+    "m8_scoping/data/raw/Trichophyton_rubrum.jsonl": {
+      "bytes": 2149987,
+      "sha256": "fa82e440fa7945aa4732c6cb3af2b1fe3a3c53bd3953bb24f7f33857d6bc49ac"
+    },
+    "m8_scoping/data/species_counts.json": {
+      "bytes": 2529,
+      "sha256": "ade2ae4d262bd1220cacf1c46278e74a41862facf91f8c8b0c3a3b11392feca0"
+    },
+    "m9_crypto/data/doc_types.json": {
+      "bytes": 280376,
+      "sha256": "7ea4798f3bc18bc1162d7c752eee8995801010944b67152c04d3abb6a8e10c33"
+    }
+  }
+}

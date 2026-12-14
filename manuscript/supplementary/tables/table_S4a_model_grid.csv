@@ -1,0 +1,15 @@
+grid,family,hyperparameters
+CN-MIC case study,L2 logistic regression,C = 0.01
+CN-MIC case study,L2 logistic regression,C = 0.05
+CN-MIC case study,L2 logistic regression,C = 0.5
+CN-MIC case study,LightGBM,"num_leaves = 31, lr = 0.05"
+CN-MIC case study,LightGBM,"num_leaves = 63, lr = 0.05"
+CN-MIC case study,LightGBM,"num_leaves = 15, lr = 0.02, reg_lambda = 10"
+CN-MIC case study,XGBoost,"max_depth = 4, lr = 0.05"
+CN-MIC case study,XGBoost,"max_depth = 6, lr = 0.05"
+CN-MIC case study,XGBoost,"max_depth = 3, lr = 0.02, reg_lambda = 10"
+CN-MIC case study,ExtraTrees,"min_samples_leaf = 1, n = 250"
+CN-MIC case study,ExtraTrees,"min_samples_leaf = 4, n = 250"
+CN-MIC case study,RandomForest,"min_samples_leaf = 2, n = 250"
+CN-MIC case study,MLP,"hidden = (256, 64), alpha = 1e-4"
+CN-MIC case study,MLP,"hidden = (512,), alpha = 1e-3"

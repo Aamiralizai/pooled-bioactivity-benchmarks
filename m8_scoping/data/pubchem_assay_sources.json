@@ -1,0 +1,2723 @@
+{
+  "Table": {
+    "Columns": {
+      "Column": [
+        "Source Name",
+        "Live BioAssay Count",
+        "On-Hold BioAssay Count",
+        "Linked Substance Count",
+        "Source Category",
+        "Source URL",
+        "DSN",
+        "Organization",
+        "Contact Full Name",
+        "Address",
+        "City",
+        "State",
+        "Postcode",
+        "Country",
+        "Last Update"
+      ]
+    },
+    "Row": [
+      {
+        "Cell": [
+          "Abbott Labs",
+          "2",
+          "",
+          "7667",
+          "Literature Author",
+          "https://www.abbott.com/",
+          "Abbott Labs",
+          "Abbott",
+          "Philip Hajduk",
+          "100 Abbott Park Road",
+          "Abbott Park",
+          "IL",
+          "60064",
+          "United States",
+          "2011/12/02"
+        ]
+      },
+      {
+        "Cell": [
+          "Abe Lab, University of Texas MD Anderson Cancer Center",
+          "1",
+          "",
+          "2000",
+          "Other",
+          "https://faculty.mdanderson.org/profiles/jun-ichi_abe.html",
+          "24565",
+          "University of Texas MD Anderson Cancer Center",
+          "Jun-ichi Abe",
+          "1515 Holcombe Boulevard, Unit 1057",
+          "Houston",
+          "TX",
+          "77030",
+          "United States",
+          "2021/02/06"
+        ]
+      },
+      {
+        "Cell": [
+          "Ambit Biosciences",
+          "1",
+          "",
+          "38",
+          "Other",
+          "http://www.ambitbio.com/",
+          "Ambit Biosciences",
+          "Ambit Biosciences",
+          "Patrick Zarrinkar",
+          "4215 Sorrento Valley Blvd",
+          "San Diego",
+          "CA",
+          "92121",
+          "United States",
+          "2017/01/24"
+        ]
+      },
+      {
+        "Cell": [
+          "Bar-Sagi Lab, NYU School of Medicine",
+          "1",
+          "",
+          "1140",
+          "Other",
+          "https://med.nyu.edu/faculty/dafna-bar-sagi",
+          "23659",
+          "NYU Langone Health",
+          "Craig Ramirez",
+          "522 First Avenue",
+          "New York",
+          "New York",
+          "10016",
+          "United States",
+          "2020/01/03"
+        ]
+      },
+      {
+        "Cell": [
+          "BindingDB",
+          "15866",
+          "",
+          "727526",
+          "Literature Extracted",
+          "https://www.bindingdb.org/rwd/bind/",
+          "BindingDB",
+          "Skaggs School of Pharmacy and Pharmaceutical Sciences, UCSD",
+          "Michael Gilson",
+          "9500 Gilman Drive",
+          "La Jolla",
+          "CA",
+          "92093-0736",
+          "United States",
+          "2026/09/10"
+        ]
+      },
+      {
+        "Cell": [
+          "Bradner/Qi Labs at DFCI",
+          "1",
+          "",
+          "65740",
+          "Other",
+          "https://qilab.dana-farber.org/",
+          "15290",
+          "Dana Farber Cancer Institute",
+          "Jun Qi",
+          "450 Brookline Ave",
+          "Boston",
+          "MA",
+          "02115",
+          "United States",
+          "2016/10/24"
+        ]
+      },
+      {
+        "Cell": [
+          "Broad Institute",
+          "1326",
+          "",
+          "596338",
+          "Assay Vendor, MLPCN Assay Provider, MLSCN Assay Provider, Molecular Libraries Probe Production Centers Network, Other",
+          "https://www.broadinstitute.org/",
+          "Broad Institute",
+          "The Broad Institute of MIT and Harvard",
+          "Karen Emmith",
+          "7 Cambridge Center",
+          "Cambridge",
+          "MA",
+          "02134",
+          "United States",
+          "2018/07/27"
+        ]
+      },
+      {
+        "Cell": [
+          "Buhrlage Lab, Dana-Farber Cancer Institute and Novartis Institutes for BioMedical Research (Cambridge, Mass)",
+          "17",
+          "",
+          "47480",
+          "Other",
+          "https://buhrlagelab.dana-farber.org/",
+          "24642",
+          "Dana-Farber Cancer Institute",
+          "Anthony Varca",
+          "360 Longwood Avenue, LC-3101",
+          "Boston",
+          "MA",
+          "02215",
+          "United States",
+          "2021/07/01"
+        ]
+      },
+      {
+        "Cell": [
+          "Burek Lab, Department of Anaesthesiology, Intensive Care, Emergency and Pain Med, University Hospital Wuerzburg",
+          "1",
+          "",
+          "1260",
+          "Other",
+          "https://www.ukw.de/anaesthesie/team/detail/name/burek-malgorzata/",
+          "26908",
+          "University Hospital Wuerzburg, Department of Anaesthesiology, Intensive Care, Emergency and Pain Med",
+          "Malgorzata Burek",
+          "Oberduerrbacher Str. 6",
+          "Wuerzburg",
+          "Bawaria",
+          "97080",
+          "Germany",
+          "2024/06/17"
+        ]
+      },
+      {
+        "Cell": [
+          "C. David Weaver Laboratory, Vanderbilt University",
+          "2",
+          "",
+          "96718",
+          "Other",
+          "https://lab.vanderbilt.edu/weaver-lab/",
+          "15621",
+          "Vanderbilt University",
+          "Krystian Kozek",
+          "2220 Pierce Ave, Room 459 Preston Research Building",
+          "Nashville",
+          "TN",
+          "37232",
+          "United States",
+          "2018/03/07"
+        ]
+      },
+      {
+        "Cell": [
+          "Cancer Functional Genomics, Wellcome Trust Sanger Institute",
+          "50",
+          "",
+          "954",
+          "Other",
+          "https://www.sanger.ac.uk/",
+          "15471",
+          "Wellcome Trust Sanger Institute",
+          "Steven Williams",
+          "Wellcome Trust Genome Campus",
+          "Cambridge",
+          "",
+          "",
+          "United Kingdom",
+          "2017/10/11"
+        ]
+      },
+      {
+        "Cell": [
+          "Cancer Research UK Cambridge Research Institute",
+          "1",
+          "",
+          "331",
+          "Literature Author",
+          "https://crukcambridgecentre.org.uk/",
+          "867",
+          "CRUK CRI",
+          "Klaas Mulder",
+          "Robinson way",
+          "Cambridge",
+          "Cambridgeshire",
+          "CB2 0RE",
+          "United Kingdom",
+          "2012/06/26"
+        ]
+      },
+      {
+        "Cell": [
+          "Carcinogenic Potency Database (CPDB)",
+          "1",
+          "",
+          "1547",
+          "",
+          "https://www.nlm.nih.gov/databases/download/cpdb.html",
+          "25294",
+          "National Library of Medicine",
+          "CPDB Staff",
+          "8600 Rockville Pike",
+          "Bethesda",
+          "MD",
+          "20894",
+          "United States",
+          "2022/03/29"
+        ]
+      },
+      {
+        "Cell": [
+          "CC_PMLSC",
+          "1",
+          "",
+          "47",
+          "",
+          "http://ccc.chem.pitt.edu/",
+          "CC_PMLSC",
+          "University of Pittsburgh Chemistry",
+          "Peter Wipf",
+          "University Drive",
+          "Pittsburgh",
+          "PA",
+          "15260",
+          "United States",
+          "2007/09/12"
+        ]
+      },
+      {
+        "Cell": [
+          "Center for Chemical Genomics, University of Michigan",
+          "3",
+          "",
+          "154566",
+          "Other",
+          "https://www.lsi.umich.edu/science/centers-technologies/center-chemical-genomics",
+          "Center for Chemical Genomics, University of Michigan",
+          "University of Michigan",
+          "Renju Jacob",
+          "210 Washtenaw Ave",
+          "Ann Arbor",
+          "MI",
+          "48104",
+          "United States",
+          "2019/07/29"
+        ]
+      },
+      {
+        "Cell": [
+          "ChemBank",
+          "106",
+          "",
+          "5329",
+          "",
+          "https://data.broadinstitute.org/chembank/",
+          "ChemBank",
+          "Broad Institute of Harvard & MIT/Chemical Biology Program",
+          "Paul Clemons",
+          "7 Cambridge Center, Room 3018",
+          "Cambridge",
+          "MA",
+          "02142",
+          "United States",
+          "2008/10/24"
+        ]
+      },
+      {
+        "Cell": [
+          "ChEMBL",
+          "1953598",
+          "",
+          "1912069",
+          "Literature Extracted, Other",
+          "https://www.ebi.ac.uk/chembl/",
+          "ChEMBL",
+          "European Bioinformatics Institute (EMBL-EBI)",
+          "Barbara Zdrazil",
+          "EMBL Outstation",
+          "Hinxton",
+          "Cambridge",
+          "CB10 1SD",
+          "United Kingdom",
+          "2026/06/15"
+        ]
+      },
+      {
+        "Cell": [
+          "ChemBlock",
+          "1",
+          "",
+          "122",
+          "",
+          "http://www.chemblock.com",
+          "ChemBlock",
+          "Chemical Block Ltd.",
+          "Victor  Semenov",
+          "Leninsky Pr.40-144",
+          "Moscow",
+          "Moskvoskaya Obl.",
+          "119334",
+          "Russia",
+          "2007/08/13"
+        ]
+      },
+      {
+        "Cell": [
+          "Chemical Biology Department, Max Planck Institute of Molecular Physiology",
+          "1",
+          "",
+          "9",
+          "",
+          "https://www.mpi-dortmund.mpg.de/en",
+          "Chemical Biology Department, Max Planck Institute of Molecular Physiology",
+          "Max Planck Institute of Molecular Physiology",
+          "Prof. Dr. Herbert Waldmann",
+          "Otto-Hahn-Strasse 11",
+          "Dortmund",
+          "Northrhine Westphali",
+          "44227",
+          "Germany",
+          "2009/04/20"
+        ]
+      },
+      {
+        "Cell": [
+          "Chemical Carcinogenesis Research Information System (CCRIS)",
+          "4",
+          "",
+          "9562",
+          "Other",
+          "https://toxnet.nlm.nih.gov/newtoxnet/ccris.htm",
+          "22070",
+          "National Library of Medicine",
+          "CCRIS Staff",
+          "8600 Rockville Pike",
+          "Bethesda",
+          "MD",
+          "20894",
+          "United States",
+          "2018/05/23"
+        ]
+      },
+      {
+        "Cell": [
+          "chemical genetic matrix",
+          "2",
+          "",
+          "13646",
+          "Other",
+          "http://chemgrid.org/cgm/",
+          "11924",
+          "Institute for Research in Immunology and Cancer",
+          "Jan Wildenhain",
+          "2950 Chemin de Polytechnique, Marcelle-Coutu Pavilion",
+          "Montreal",
+          "QC",
+          "H3C 3J7",
+          "Canada",
+          "2016/02/22"
+        ]
+      },
+      {
+        "Cell": [
+          "Cheminformatics & Chemogenomics Research Group (CCRG), Indiana University School of Informatics",
+          "36",
+          "",
+          "2510",
+          "Other",
+          "https://david-wild-knzl.squarespace.com/",
+          "846",
+          "Indiana University School of Informatics and Computing",
+          "David Wild",
+          "150 S. Woodlawn Rm 330B",
+          "Bloomington",
+          "IN",
+          "47405",
+          "United States",
+          "2015/03/08"
+        ]
+      },
+      {
+        "Cell": [
+          "Chen Lab, School of Medicine, Emory University",
+          "1",
+          "",
+          "2000",
+          "Literature Author",
+          "https://med.emory.edu/departments/hematology-medical-oncology/index.html",
+          "11827",
+          "Emory University",
+          "JING CHEN",
+          "1365 Clifton Rd NE",
+          "Atlanta",
+          "GA",
+          "30322",
+          "United States",
+          "2015/11/12"
+        ]
+      },
+      {
+        "Cell": [
+          "Chung Lab, Department of Pediatrics, Emory University",
+          "1",
+          "",
+          "2000",
+          "Other",
+          "http://directory.service.emory.edu/?eodentry=P6768264",
+          "15218",
+          "Emory University",
+          "Wook Joon Chung",
+          "1760 Haygood Drive, Suite E-294",
+          "Atlanta",
+          "Georgia",
+          "35233",
+          "United States",
+          "2016/11/22"
+        ]
+      },
+      {
+        "Cell": [
+          "Circadian Research, Kay Laboratory, University of California at San Diego (UCSD)",
+          "2",
+          "",
+          "1281",
+          "",
+          "https://ccb.ucsd.edu/",
+          "Circadian Research, Kay Laboratory, University of California at San Diego (UCSD)",
+          "Cell and Developmental Biology, Division of Biological Sciences, University of California San Diego",
+          "Steve Kay",
+          "9500 Gilman Drive",
+          "La Jolla",
+          "CA",
+          "92093",
+          "United States",
+          "2011/10/20"
+        ]
+      },
+      {
+        "Cell": [
+          "Columbia University Molecular Screening Center",
+          "33",
+          "",
+          "197177",
+          "Molecular Libraries Screening Center Network",
+          "http://ycmd.yale.edu/",
+          "Columbia University Molecular Screening Center",
+          "Columbia University",
+          "Lars Branden",
+          "1150 St.Nicholas Avenue, Russ Berrie Med.Sci.Pav. 5th floor",
+          "New York",
+          "NY",
+          "10032",
+          "United States",
+          "2011/03/04"
+        ]
+      },
+      {
+        "Cell": [
+          "Corson Lab, School of Medicine, Indiana University",
+          "1",
+          "",
+          "20231",
+          "Other",
+          "https://medicine.iu.edu/faculty-labs/corson",
+          "24913",
+          "IUSM-Ophthalmology",
+          "Kamakshi Sishtla",
+          "1160 W. Michigan St",
+          "Indianapolis",
+          "IN",
+          "46202",
+          "United States",
+          "2021/11/24"
+        ]
+      },
+      {
+        "Cell": [
+          "Cure First",
+          "2",
+          "",
+          "2501",
+          "Other",
+          "http://curefirst.org/",
+          "24139",
+          "Cure First",
+          "Reid Shaw",
+          "401 Terry Ave N.",
+          "Seattle",
+          "WA",
+          "98109",
+          "United States",
+          "2020/07/07"
+        ]
+      },
+      {
+        "Cell": [
+          "Department of Molecular Cell Biology, Weizmann Institute of Science",
+          "1",
+          "",
+          "85",
+          "Literature Author",
+          "http://www.weizmann.ac.il/mcb/",
+          "808",
+          "Weizmann Institute of Science",
+          "Alexandra Lichtenstein",
+          "P.O.B. 26",
+          "Rehovot",
+          "IL",
+          "76100",
+          "Israel",
+          "2011/12/02"
+        ]
+      },
+      {
+        "Cell": [
+          "Derbyshire Lab, Chemistry Department, Duke University",
+          "1",
+          "",
+          "7",
+          "Other",
+          "https://www.derbylab.org/",
+          "26854",
+          "Chemistry Department, Duke University",
+          "Emily Derbyshire",
+          "124 Science Drive",
+          "Durham",
+          "",
+          "27708",
+          "United States",
+          "2024/03/06"
+        ]
+      },
+      {
+        "Cell": [
+          "DerMardirossian Lab, San Diego Biomedical Research Institute",
+          "1",
+          "",
+          "6",
+          "Other",
+          "https://sdbri.org/",
+          "24885",
+          "San Diego Biomedical Research Institute",
+          "Celine DerMardirossian",
+          "10865 Road to the Cure, Suite 100",
+          "San Diego",
+          "CA",
+          "92121",
+          "United States",
+          "2021/08/18"
+        ]
+      },
+      {
+        "Cell": [
+          "Dharmacon, a Horizon Discovery Group company",
+          "1",
+          "",
+          "840",
+          "",
+          "https://horizondiscovery.com/products/custom-synthesis/custom-rna-synthesis",
+          "Thermo Scientific Dharmacon RNAi Technologies",
+          "GE Healthcare Dharmacon",
+          "Shawn McClelland",
+          "2650 Crescent Dr suite 100",
+          "Lafayette",
+          "CO",
+          "80026",
+          "United States",
+          "2011/05/10"
+        ]
+      },
+      {
+        "Cell": [
+          "Diabetic Complications Screening",
+          "14",
+          "",
+          "1040",
+          "",
+          "https://www.niddk.nih.gov/research-funding/research-programs/diabetes-treatment-prevention-complications",
+          "Diabetic Complications Screening",
+          "NIDDK/JDRF",
+          "Teresa Jones",
+          "6707 Democracy Blvd. #6075",
+          "Bethesda",
+          "MD",
+          "20892",
+          "United States",
+          "2006/11/30"
+        ]
+      },
+      {
+        "Cell": [
+          "DiRusso Lab, Biochemistry Department, University of Nebraska",
+          "2",
+          "",
+          "43715",
+          "Other",
+          "https://biochem.unl.edu/concetta-c-dirusso",
+          "11812",
+          "University of Nebraska-Lincoln",
+          "Nishikant Wase",
+          "1901 Vine St. Beadle Center",
+          "Lincoln",
+          "NE",
+          "68503",
+          "United States",
+          "2017/07/24"
+        ]
+      },
+      {
+        "Cell": [
+          "Dr Amee George, Victorian Centre for Functional Genomics, Peter MacCallum Cancer Centre",
+          "2",
+          "",
+          "914",
+          "Other",
+          "http://www.petermac.org/research/enabling-research/victorian-centre-functional-genomics",
+          "1169",
+          "Peter MacCallum Cancer Centre",
+          "Amee George",
+          "St Andrews Place",
+          "East Melbourne",
+          "Victoria",
+          "3002",
+          "Australia",
+          "2013/10/29"
+        ]
+      },
+      {
+        "Cell": [
+          "Drosophila RNAi Screening Center (DRSC)",
+          "48",
+          "",
+          "32226",
+          "Assay Vendor, Other",
+          "https://fgr.hms.harvard.edu/",
+          "Drosophila RNAi Screening Center (DRSC)",
+          "Drosophila RNAi Screening Center",
+          "Ian Flockhart",
+          "77 Avenue Louis Pasteur",
+          "Boston",
+          "MA",
+          "02115",
+          "United States",
+          "2018/06/20"
+        ]
+      },
+      {
+        "Cell": [
+          "DTP/NCI",
+          "305",
+          "",
+          "262768",
+          "Other",
+          "https://dtp.cancer.gov/",
+          "DTP/NCI",
+          "NIH / National Cancer Institute",
+          "Brian Peyser",
+          "457 Miller Dr RM 26",
+          "Frederick",
+          "MD",
+          "21702",
+          "United States",
+          "2026/07/20"
+        ]
+      },
+      {
+        "Cell": [
+          "Emory University Molecular Libraries Screening Center",
+          "56",
+          "",
+          "370189",
+          "Molecular Libraries Screening Center Network",
+          "https://bdci.emory.edu/",
+          "Emory University Molecular Libraries Screening Center",
+          "Emory University",
+          "Brian Revennaugh",
+          "RRC #5001, 1510 Clifton Rd",
+          "Atlanta",
+          "GA",
+          "30322",
+          "United States",
+          "2011/03/16"
+        ]
+      },
+      {
+        "Cell": [
+          "EPA DSSTox",
+          "12",
+          "",
+          "4099",
+          "",
+          "https://www.epa.gov/chemical-research/distributed-structure-searchable-toxicity-dsstox-database",
+          "EPA DSSTox",
+          "National Center for Computational Toxicology (NCCT) Office of Research and Development, US EPA",
+          "Ann Richard",
+          "Mail Drop D343-03",
+          "Research Triangle Park",
+          "NC",
+          "27711",
+          "United States",
+          "2010/08/26"
+        ]
+      },
+      {
+        "Cell": [
+          "EPA ToxCast",
+          "1536",
+          "",
+          "47950",
+          "",
+          "https://www.epa.gov/comptox-tools/toxicity-forecasting-toxcast",
+          "30476",
+          "US EPA/OCSPP",
+          "Madison Feshuk",
+          "109 TW Alexander Dr",
+          "Durham",
+          "NC",
+          "27709",
+          "United States",
+          "2026/09/08"
+        ]
+      },
+      {
+        "Cell": [
+          "fcenuba",
+          "1",
+          "",
+          "6",
+          "Other",
+          "http://www.uba.ar",
+          "1228",
+          "School of Natural and Exact Sciences, Buenos Aires University",
+          "Lia Gerschenson",
+          "Intendente Guiraldes 2620",
+          "Buenos Aires",
+          "Buenos Aires",
+          "1428",
+          "Argentina",
+          "2013/12/15"
+        ]
+      },
+      {
+        "Cell": [
+          "Fernandez-Hernando Lab, Department of Comparative Medicine, Yale University",
+          "1",
+          "",
+          "21690",
+          "Other",
+          "https://medicine.yale.edu/profile/carlos_fernandez/",
+          "24861",
+          "Department of Comparative Medicine, Yale University",
+          "Leigh Goedeke",
+          "10 Amistad St",
+          "New Haven",
+          "CT",
+          "06519",
+          "United States",
+          "2021/09/08"
+        ]
+      },
+      {
+        "Cell": [
+          "Finley and King Labs, Harvard Medical School",
+          "1",
+          "",
+          "1",
+          "Literature Author",
+          "https://king.med.harvard.edu/",
+          "Finley and King Labs, Harvard Medical School",
+          "Harvard Medical School",
+          "Randall King",
+          "240 Longwood Ave",
+          "Boston",
+          "MA",
+          "02115",
+          "United States",
+          "2010/09/16"
+        ]
+      },
+      {
+        "Cell": [
+          "Fisher Drug Discovery Resource Center",
+          "6",
+          "",
+          "287414",
+          "Other",
+          "https://www.rockefeller.edu/htsrc/",
+          "15619",
+          "The Rockefeller University",
+          "Jeanne Chiaravalli",
+          "1230 York Avenue",
+          "New York",
+          "NY",
+          "10065",
+          "United States",
+          "2019/01/04"
+        ]
+      },
+      {
+        "Cell": [
+          "Fredberg Lab, Harvard T.H. Chan School of Public Health",
+          "2",
+          "",
+          "11200",
+          "Literature Author",
+          "https://www.hsph.harvard.edu/jeffrey-fredberg/",
+          "24015",
+          "Harvard T.H. Chan School of Public Health",
+          "Chan Young Park",
+          "665 Huntington Ave",
+          "Boston",
+          "MA",
+          "02115",
+          "United States",
+          "2020/06/18"
+        ]
+      },
+      {
+        "Cell": [
+          "Functional Genomics Laboratory (NCATS/FGL)",
+          "16",
+          "1",
+          "122008",
+          "Literature Author, Other",
+          "https://ncats.nih.gov/functional-genomics-lab",
+          "15316",
+          "NIH/NCATS",
+          "Ken Cheng",
+          "9800 Medical Center Drive",
+          "Rockville",
+          "MD",
+          "20850",
+          "United States",
+          "2026/04/28"
+        ]
+      },
+      {
+        "Cell": [
+          "Genentech",
+          "7",
+          "",
+          "1",
+          "Other",
+          "https://www.gene.com",
+          "15373",
+          "Genentech",
+          "Joachim Rudolph",
+          "1 DNA Way",
+          "South San Francisco",
+          "CA",
+          "94080",
+          "United States",
+          "2016/12/08"
+        ]
+      },
+      {
+        "Cell": [
+          "Genetic Toxicology Data Bank (GENE-TOX)",
+          "1",
+          "",
+          "3214",
+          "Other",
+          "https://toxnet.nlm.nih.gov/newtoxnet/genetox.htm",
+          "22071",
+          "National Library of Medicine",
+          "GENE-TOX Staff",
+          "8600 Rockville Pike",
+          "Bethesda",
+          "MD",
+          "20894",
+          "United States",
+          "2018/05/23"
+        ]
+      },
+      {
+        "Cell": [
+          "Genome Instability in Tumors (B420) group, DKFZ",
+          "15",
+          "",
+          "378",
+          "Other",
+          "https://www.dkfz.de/en/forschung/schwerpunkte/fsp-b.php",
+          "25008",
+          "German Cancer Research Center (DKFZ), Genome Instability in Tumors (B420)",
+          "Umar Khalid",
+          "Im Neuenheimer Feld 580",
+          "Heidelberg",
+          "",
+          "69120",
+          "Germany",
+          "2022/02/09"
+        ]
+      },
+      {
+        "Cell": [
+          "GlaxoSmithKline (GSK)",
+          "15",
+          "",
+          "14115",
+          "Literature Extracted",
+          "https://www.gsk.com/en-gb/",
+          "GlaxoSmithKline (GSK)",
+          "GlaxoSmithKline",
+          "Rick Keenan",
+          "1250 S. Collegeville Rd",
+          "Collegeville",
+          "PA",
+          "19460",
+          "United States",
+          "2015/10/13"
+        ]
+      },
+      {
+        "Cell": [
+          "GLIDA, GPCR-Ligand Database",
+          "6",
+          "",
+          "19474",
+          "Literature Extracted",
+          "http://pharminfo.pharm.kyoto-u.ac.jp/services/glida/",
+          "GLIDA, GPCR-Ligand Database",
+          "Department of Systems Biosciences for Drug Discovery, Kyoto UNIV.",
+          "Yasushi Okuno",
+          "46-29 Yoshida-Shimo-Adachi-cho, Sakyo-ku",
+          "Kyoto",
+          "Kyoto",
+          "606-8501",
+          "Japan",
+          "2010/07/07"
+        ]
+      },
+      {
+        "Cell": [
+          "Global Health Medicines R&D, GSK",
+          "3",
+          "",
+          "33",
+          "Other",
+          "https://www.gsk.com/en-gb/responsibility/global-health-and-health-security/global-health/",
+          "29104",
+          "GlaxoSmithKline (GSK) Global Health Medicines R&D",
+          "Irene Molina",
+          "GSK PTM Severo Ochoa 2,",
+          "Tres Cantos",
+          "",
+          "",
+          "Spain",
+          "2025/04/15"
+        ]
+      },
+      {
+        "Cell": [
+          "GNF / Scripps  Winzeler lab",
+          "1",
+          "",
+          "5697",
+          "Literature Author",
+          "https://www.novartis.com/",
+          "784",
+          "Scripps",
+          "Stephan Meister",
+          "10550 N. Torrey Pines Rd",
+          "La Jolla",
+          "CA",
+          "92037",
+          "United States",
+          "2011/12/13"
+        ]
+      },
+      {
+        "Cell": [
+          "Gregory J. Crowther",
+          "6",
+          "",
+          "13453",
+          "Other",
+          "http://www.washington.edu",
+          "1187",
+          "University of Washington",
+          "Gregory Crowther",
+          "Box 358584",
+          "Bothell",
+          "WA",
+          "98011",
+          "United States",
+          "2016/04/27"
+        ]
+      },
+      {
+        "Cell": [
+          "Gulick Lab, Department of Structural Biology, University at Buffalo",
+          "3",
+          "",
+          "4400",
+          "Other",
+          "http://www.acsu.buffalo.edu/~amgulick/",
+          "23265",
+          "University at Buffalo Jacobs School of Medicine and Biomedical Sciences",
+          "Andrew Gulick",
+          "955 Main St",
+          "Buffalo",
+          "NY",
+          "12403",
+          "United States",
+          "2018/11/19"
+        ]
+      },
+      {
+        "Cell": [
+          "Horrigan Lab, Baylor College of Medicine",
+          "1",
+          "",
+          "951",
+          "",
+          "https://www.bcm.edu/research/labs/frank-horrigan/",
+          "22072",
+          "Baylor College of Medicine, Dept. of Molecular Physiology and Biophysics",
+          "Frank Horrigan",
+          "One Baylor Plaza, BCM335",
+          "Houston",
+          "TX",
+          "77030",
+          "United States",
+          "2018/05/18"
+        ]
+      },
+      {
+        "Cell": [
+          "Iain Fraser",
+          "20",
+          "",
+          "43742",
+          "Other",
+          "https://www.niaid.nih.gov/research/iain-dc-fraser-phd",
+          "11962",
+          "NIAID, NIH",
+          "Iain Fraser",
+          "9000 Rockville Pike, Building 4, Rm. 109A",
+          "Bethesda",
+          "MD",
+          "20892",
+          "United States",
+          "2017/02/23"
+        ]
+      },
+      {
+        "Cell": [
+          "ICCB-Longwood Screening Facility, Harvard Medical School",
+          "41",
+          "",
+          "680477",
+          "Other",
+          "https://iccb.med.harvard.edu/",
+          "ICCB-Longwood/NSRB Screening Facility, Harvard Medical School",
+          "Harvard Medical School",
+          "Jennifer Splaine",
+          "250 Longwood Ave.",
+          "Boston",
+          "MA",
+          "02115",
+          "United States",
+          "2026/07/14"
+        ]
+      },
+      {
+        "Cell": [
+          "InfectX Consortium",
+          "1",
+          "",
+          "115372",
+          "Literature Author",
+          "http://www.systemsx.ch/projects/research-technology-and-development-projects/completed-rtd-projects/infectx-2010-2013/",
+          "10589",
+          "ETH Zurich",
+          "Fabian Schmich",
+          "Mattenstrasse 26",
+          "Basel",
+          "Basel",
+          "4058",
+          "Switzerland",
+          "2016/03/04"
+        ]
+      },
+      {
+        "Cell": [
+          "Innovative Therapeutics Lab",
+          "10",
+          "",
+          "2",
+          "Other",
+          "https://www.ed.ac.uk/cancer-centre/research/unciti-broceta-group",
+          "15254",
+          "University of Edinburgh",
+          "Asier Unciti-Broceta",
+          "Crewe Road South",
+          "Edinburgh",
+          "",
+          "EH4 2XR",
+          "United Kingdom",
+          "2016/12/09"
+        ]
+      },
+      {
+        "Cell": [
+          "INSERM, Institut National de la Sante et de la Recherche Medicale",
+          "2",
+          "",
+          "22950",
+          "RNAi Global Initiative",
+          "https://www.inserm.fr/en",
+          "830",
+          "INSERM",
+          "Lorenzo Galluzzi",
+          "62, rue Nationale",
+          "Paris",
+          "--",
+          "75013",
+          "France",
+          "2012/01/18"
+        ]
+      },
+      {
+        "Cell": [
+          "IUPHAR/BPS Guide to PHARMACOLOGY",
+          "1917",
+          "",
+          "6887",
+          "Literature Extracted",
+          "https://www.guidetopharmacology.org/",
+          "IUPHAR-DB",
+          "International Union of Basic and Clinical Pharmacology",
+          "Simon Harding",
+          "Centre for Discovery Brain Sciences, School of Biomedical Sciences, Hugh Robson Building, George Squ",
+          "Edinburgh",
+          "Midlothian",
+          "EH8 9XD",
+          "United Kingdom",
+          "2020/03/02"
+        ]
+      },
+      {
+        "Cell": [
+          "Jackson Lab, Gurdon Institute, University of Cambridge",
+          "12",
+          "",
+          "49",
+          "Other",
+          "https://www.stevejacksonlab.org/",
+          "11820",
+          "Gurdon Institute, Steve P. Jackson Laboratory",
+          "Stephen Jackson",
+          "Tennis Court Road",
+          "Cambridge",
+          "",
+          "CB21QN",
+          "United Kingdom",
+          "2015/11/02"
+        ]
+      },
+      {
+        "Cell": [
+          "Johns Hopkins Ion Channel Center",
+          "245",
+          "",
+          "354331",
+          "MLPCN Assay Provider, Molecular Libraries Probe Production Centers Network, Molecular Libraries Screening Center Network",
+          "http://www.jhicc.org",
+          "Johns Hopkins Ion Channel Center",
+          "Johns Hopkins Ion Channel Center",
+          "Alison Neal",
+          "733 N Broadway, BRB 372",
+          "Baltimore",
+          "MD",
+          "21205",
+          "United States",
+          "2013/11/04"
+        ]
+      },
+      {
+        "Cell": [
+          "Karki Laboratory of Innate Immunity and Cell Death, Seoul National University",
+          "1",
+          "",
+          "1140",
+          "",
+          "https://www.karkilab.com/",
+          "29652",
+          "Seoul National University",
+          "Rajendra Karki",
+          "Gwanak-ro 1",
+          "Seoul",
+          "",
+          "",
+          "South Korea",
+          "2025/08/13"
+        ]
+      },
+      {
+        "Cell": [
+          "Keith Lab, Institute of Cancer Science, University of Glasgow",
+          "5",
+          "",
+          "5505",
+          "Other",
+          "https://www.gla.ac.uk/researchinstitutes/cancersciences/research/units/experimentaltherapeutics/nkeith/",
+          "15378",
+          "University of Glasgow",
+          "Nicol Keith",
+          "Wolfson Wohl Cancer Research Centre, Garscube Estate, Switchback Road",
+          "Glasgow",
+          "",
+          "G61 1QH",
+          "United Kingdom",
+          "2019/06/13"
+        ]
+      },
+      {
+        "Cell": [
+          "Laboratorio de Genomica e Expressao (LGE), UNICAMP",
+          "1",
+          "",
+          "117",
+          "Literature Author",
+          "http://lge.ibi.unicamp.br/",
+          "20989",
+          "Laboratorio de Genomica e Expressao",
+          "Mario Barsottini",
+          "Rua Carl Von Linaeus, Cidade Universitaria",
+          "Campinas",
+          "Sao Paulo",
+          "13083-970",
+          "Brazil",
+          "2019/01/24"
+        ]
+      },
+      {
+        "Cell": [
+          "Laboratory of Environmental Genomics, Carolina Center for Computational Toxicology, University of North Carolina at Chapel Hill",
+          "2",
+          "",
+          "14",
+          "",
+          "http://comptox.unc.edu",
+          "Laboratory of Environmental Genomics, Carolina Center for Computational Toxicology, University of North Carolina at Chapel Hill",
+          "University of North Carolina",
+          "Ivan Rusyn",
+          "0031 MHRC",
+          "Chapel Hill",
+          "NC",
+          "27599",
+          "United States",
+          "2011/04/18"
+        ]
+      },
+      {
+        "Cell": [
+          "Lewis Laboratory, University of Nebraska Medical Center",
+          "3",
+          "",
+          "14305",
+          "RNAi Global Initiative",
+          "https://www.unmc.edu/eppley/lewislab/",
+          "22084",
+          "University of Nebraska Medical Center",
+          "Robert Lewis",
+          "987696 Nebraska Medical Center",
+          "Omaha",
+          "NE",
+          "68198",
+          "United States",
+          "2018/08/15"
+        ]
+      },
+      {
+        "Cell": [
+          "McMaster CMCB",
+          "1",
+          "",
+          "366",
+          "Other",
+          "http://iidr.mcmaster.ca/cmcb/",
+          "12078",
+          "McMaster CMCB",
+          "Fazmin Nizam",
+          "1200 Main Street West",
+          "Hamilton",
+          "Ontario",
+          "",
+          "Canada",
+          "2016/11/07"
+        ]
+      },
+      {
+        "Cell": [
+          "Meiler Lab, Vanderbilt University",
+          "10",
+          "",
+          "11585",
+          "Other",
+          "http://www.meilerlab.org",
+          "1043",
+          "Vanderbilt University",
+          "Jens Meiler",
+          "MRBIII, Room 5144 B, 465 21st Ave ",
+          "Nashville",
+          "TN",
+          "37232",
+          "United States",
+          "2016/03/07"
+        ]
+      },
+      {
+        "Cell": [
+          "Milbrandt Lab, Department of Genetics, Washington University School of Medicine",
+          "2",
+          "",
+          "3190",
+          "Other",
+          "http://milbrandt.wustl.edu/",
+          "24386",
+          "Department of Genetics, Washington University School of Medicine",
+          "Xianrong Mao",
+          "660 S Euclid Ave",
+          "St Louis",
+          "MO",
+          "63110",
+          "United States",
+          "2020/10/19"
+        ]
+      },
+      {
+        "Cell": [
+          "Milwaukee Institute for Drug Discovery",
+          "13",
+          "",
+          "18007",
+          "Literature Author",
+          "https://uwm.edu/drug-discovery/",
+          "1102",
+          "University of Wisconsin-Milwaukee",
+          "David Frick",
+          "3210 N. Cramer St.",
+          "Milwaukee",
+          "WI",
+          "53211",
+          "United States",
+          "2014/02/03"
+        ]
+      },
+      {
+        "Cell": [
+          "Molecular Libraries Program, Specialized Chemistry Center, University of Kansas",
+          "26",
+          "",
+          "2960",
+          "MLPCN Assay Provider, Molecular Libraries Probe Production Centers Network",
+          "https://scc.ku.edu/",
+          "Molecular Libraries Program, Specialized Chemistry Center, University of Kansas",
+          "The University of Kansas",
+          "David Hill",
+          "2121 Simons Drive",
+          "Lawrence",
+          "KS",
+          "66047",
+          "United States",
+          "2014/11/20"
+        ]
+      },
+      {
+        "Cell": [
+          "Molecular Pharmacology Branch, DTP, NCI",
+          "323",
+          "47",
+          "979",
+          "Other",
+          "https://dtp.cancer.gov/organization/mpb/default.htm",
+          "25622",
+          "National Cancer Institute",
+          "Thomas Silvers",
+          "Fort Detrick, Building 432",
+          "Frederick",
+          "MD",
+          "21702",
+          "United States",
+          "2026/01/20"
+        ]
+      },
+      {
+        "Cell": [
+          "MTDP",
+          "4",
+          "",
+          "99933",
+          "",
+          "https://home.ncifcrf.gov/mtdp/Catalog/catalog.html",
+          "MTDP",
+          "MTDP, CCR, NCI",
+          "John Beutler",
+          "BLDG 560-15 NCI at Frederick",
+          "Frederick",
+          "MD",
+          "21702",
+          "United States",
+          "2008/08/22"
+        ]
+      },
+      {
+        "Cell": [
+          "National Center for Advancing Translational Sciences (NCATS)",
+          "1843",
+          "14",
+          "834670",
+          "MLSCN Assay Provider, Molecular Libraries Probe Production Centers Network, Molecular Libraries Screening Center Network, Other",
+          "https://ncats.nih.gov/about/center/org/dpi",
+          "NCGC",
+          "NIH/National Center for Advancing Translational Sciences (NCATS)",
+          "Min Shen",
+          "9800 Medical Center Drive",
+          "Rockville",
+          "MD",
+          "20850",
+          "United States",
+          "2026/08/12"
+        ]
+      },
+      {
+        "Cell": [
+          "NCBI ProbeDB",
+          "5",
+          "",
+          "279",
+          "",
+          "https://www.ncbi.nlm.nih.gov/probe",
+          "ProbeDB",
+          "National Center for Biotechnology Information, National Library of Medicine",
+          "Svetlana Iazvovskaia",
+          "45 Center Dr.",
+          "Bethesda",
+          "MD",
+          "20894",
+          "United States",
+          "2007/11/06"
+        ]
+      },
+      {
+        "Cell": [
+          "Neumann Lab, Biomedicine Discovery Institute, Monash University",
+          "1",
+          "",
+          "700",
+          "Other",
+          "https://www.neumannlab.com/",
+          "22068",
+          "Monash University",
+          "Brent Neumann",
+          "Level 3 STRIP, 15 Innovation Walk, Monash University",
+          "Clayton",
+          "Victoria",
+          "3800",
+          "Australia",
+          "2018/06/18"
+        ]
+      },
+      {
+        "Cell": [
+          "NIAID ChemDB",
+          "8",
+          "",
+          "310766",
+          "",
+          "https://chemdb.niaid.nih.gov/",
+          "NIAID",
+          "National Institute of Allergy and Infectious Diseases, NIH",
+          "Mohamed Nasr",
+          "5601 Fishers Lane",
+          "Bethesda",
+          "MD",
+          "20892",
+          "United States",
+          "2025/09/24"
+        ]
+      },
+      {
+        "Cell": [
+          "NIEHS Division of Translational Toxicology (DTT)",
+          "5",
+          "",
+          "2302",
+          "",
+          "https://www.niehs.nih.gov/research/atniehs/dtt",
+          "30443",
+          "NIEHS Division of Translational Toxicology (DTT)",
+          "Jennifer Fostel",
+          "111 T.W. Alexander Drive",
+          "Research Triangle Park",
+          "NC",
+          "27709",
+          "United States",
+          "2026/04/02"
+        ]
+      },
+      {
+        "Cell": [
+          "NINDS Approved Drug Screening Program",
+          "34",
+          "",
+          "1040",
+          "",
+          "https://www.ninds.nih.gov/",
+          "NINDS Approved Drug Screening Program",
+          "National Institute of Neurological Disorders and Stroke",
+          "Jill Heemskerk",
+          "6001 Executive Blvd MSC 9527",
+          "Bethesda",
+          "MD",
+          "20892",
+          "United States",
+          "2009/03/24"
+        ]
+      },
+      {
+        "Cell": [
+          "NMMLSC",
+          "493",
+          "",
+          "388794",
+          "MLPCN Assay Provider, Molecular Libraries Probe Production Centers Network, Molecular Libraries Screening Center Network",
+          "http://nmmlsc.health.unm.edu",
+          "NMMLSC",
+          "University of New Mexico",
+          "Cristian Bologa",
+          "2703 Frontier NE, MSC11 6145, ",
+          "Albuquerque",
+          "NM",
+          "87131",
+          "United States",
+          "2015/08/21"
+        ]
+      },
+      {
+        "Cell": [
+          "Novartis Institutes for BioMedical Research",
+          "1",
+          "",
+          "2",
+          "Other",
+          "https://www.novartis.com/our-science/novartis-institutes-biomedical-research",
+          "10630",
+          "NIBRI",
+          "Joseph Loureiro",
+          "250 Massachusetts Ave.,  6A-144",
+          "Cambridge",
+          "MA",
+          "02139",
+          "United States",
+          "2015/03/25"
+        ]
+      },
+      {
+        "Cell": [
+          "Nyati Lab, University of Michigan Medical School",
+          "1",
+          "",
+          "714",
+          "Literature Author",
+          "https://medicine.umich.edu/dept/radonc/research/CanBio/index.html",
+          "4436",
+          "University of Michigan Medical School",
+          "Shyam Nyati",
+          "109 Zina Pitcher Place",
+          "Ann Arbor",
+          "MI",
+          "48109",
+          "United States",
+          "2016/05/02"
+        ]
+      },
+      {
+        "Cell": [
+          "Paczesny and Yang Labs, IUPUI and University of Michigan",
+          "1",
+          "",
+          "77700",
+          "Literature Author",
+          "https://medicine.iu.edu/research-centers/pediatrics",
+          "20881",
+          "U of Michigan",
+          "Chao-Yie Yang",
+          "B520-1230A, NCRC, 1600 Huron Parkway",
+          "Ann Arbor",
+          "MI",
+          "48109",
+          "United States",
+          "2018/01/02"
+        ]
+      },
+      {
+        "Cell": [
+          "Pan Lab, Icahn School of Medicine at Mount Sinai",
+          "4",
+          "",
+          "144067",
+          "Other",
+          "https://icahn.mssm.edu/profiles/zhen-qiang-pan",
+          "23798",
+          "Icahn School of Medicine at Mount Sinai, Department of Oncological Sciences",
+          "Kenneth Wu",
+          "One Gustave L. Levy Place, Box 1130, Icahn 15-52",
+          "New York",
+          "New York",
+          "10029",
+          "United States",
+          "2020/03/13"
+        ]
+      },
+      {
+        "Cell": [
+          "Parasite Biology Lab, Institute for Biomedicine and Glycomics",
+          "1",
+          "",
+          "2451",
+          "Literature Author",
+          "https://www.griffith.edu.au/institute-drug-discovery",
+          "23651",
+          "Griffith Institute for Drug Discovery",
+          "Tina Skinner-Adams",
+          "46 Don Young Rd",
+          "Nathan",
+          "Queensland",
+          "4108",
+          "Australia",
+          "2023/01/03"
+        ]
+      },
+      {
+        "Cell": [
+          "PCMD",
+          "57",
+          "",
+          "226345",
+          "Molecular Libraries Screening Center Network",
+          "https://www.seas.upenn.edu/~pcmd/",
+          "PCMD",
+          "Penn Center for Molecular Discovery",
+          "Andrew Napper",
+          "Vagelos Research Labs, 3340 Smith Walk",
+          "Philadelphia",
+          "PA",
+          "19104",
+          "United States",
+          "2011/03/04"
+        ]
+      },
+      {
+        "Cell": [
+          "PDSP",
+          "2",
+          "",
+          "2739",
+          "",
+          "https://pdsp.unc.edu/pdspweb/",
+          "PDSP",
+          "Pharmacology School of Medicine UNC Chapel Hill",
+          "Estela Lopez",
+          "99 Manning Drive 8032 Burnett-Womack Bldg",
+          "Chapel Hill",
+          "NC",
+          "27599",
+          "United States",
+          "2007/04/24"
+        ]
+      },
+      {
+        "Cell": [
+          "Peterson Lab, Genentech",
+          "1",
+          "",
+          "158",
+          "Literature Author",
+          "http://www.gene.com/scientists/our-scientists/andrew-peterson",
+          "807",
+          "Genentech",
+          "Ben Chih",
+          "1 DNA Ave. MS 37",
+          "South San Francisco",
+          "CA",
+          "94080",
+          "United States",
+          "2012/01/09"
+        ]
+      },
+      {
+        "Cell": [
+          "Pharmacoinformatics Research Group Wien",
+          "1",
+          "",
+          "12",
+          "Literature Author",
+          "https://pharminfo.univie.ac.at/",
+          "23415",
+          "University Vienna/Pharmacoinformatics Research Group",
+          "Gerhard Ecker",
+          "Althanstrasse 14",
+          "Vienna",
+          "Vienna",
+          "1090",
+          "Austria",
+          "2019/05/31"
+        ]
+      },
+      {
+        "Cell": [
+          "Pistoia Alliance DataFAIRy Bioassay Pilot",
+          "245",
+          "",
+          "8",
+          "Other",
+          "https://www.pistoiaalliance.org/projects/current-projects/datafairy-project/",
+          "24682",
+          "Pistoia Alliance",
+          "Vladimir Makarov",
+          "401 Edgewater Place, Suite 600",
+          "Wakefield",
+          "MA",
+          "01880",
+          "United States",
+          "2021/11/08"
+        ]
+      },
+      {
+        "Cell": [
+          "Public Access to Neuroactive & Anticonvulsant Chemical Evaluations (PANAChE)",
+          "2",
+          "",
+          "10",
+          "",
+          "https://panache.ninds.nih.gov/",
+          "PANACHE",
+          "NINDS",
+          "Dhananjaya Kempegowda",
+          "6001 Executive Blvd",
+          "Rockville",
+          "MD",
+          "20852",
+          "United States",
+          "2006/06/01"
+        ]
+      },
+      {
+        "Cell": [
+          "Ralph Tripp Lab, Department of Infectious Diseases, College of Veterinary Medicine at The University of Georgia",
+          "5",
+          "",
+          "14301",
+          "Other, RNAi Global Initiative",
+          "https://vet.uga.edu/person/ralph_a-_tripp/",
+          "14182",
+          "Department of Infectious Diseases, College of Veterinary Medicine at The University of Georgia",
+          "Ralph Tripp",
+          "111 Carlton St",
+          "Athens",
+          "GA",
+          "30605",
+          "United States",
+          "2017/02/28"
+        ]
+      },
+      {
+        "Cell": [
+          "Raney Lab, University of Arkansas for Medical Sciences (UAMS)",
+          "1",
+          "",
+          "21",
+          "Literature Author",
+          "https://biochemistry.uams.edu/faculty/primary-faculty/raney/",
+          "23292",
+          "University of Arkansas for Medical Sciences",
+          "John Marecki",
+          "4301 W. Markham Street, Slot 516",
+          "Little Rock",
+          "AR",
+          "72205",
+          "United States",
+          "2019/02/06"
+        ]
+      },
+      {
+        "Cell": [
+          "Ras Initiative Chemistry Research Team, Frederick National Laboratory for Cancer Research",
+          "1",
+          "",
+          "2150",
+          "Other",
+          "https://frederick.cancer.gov/innovation-initiatives/initiatives/ras-initiative/chemistry-research-team",
+          "29867",
+          "Frederick National Laboratory for Cancer Research, National Cancer Institute (NCI)",
+          "David Turner",
+          "8560 Progress dr",
+          "Frederick",
+          "MD",
+          "21701",
+          "United States",
+          "2026/04/02"
+        ]
+      },
+      {
+        "Cell": [
+          "Research group of Professor Matthew Todd, School of Pharmacy, University College London",
+          "1",
+          "",
+          "96",
+          "",
+          "https://todd-lers.github.io/about/",
+          "29469",
+          "University College London",
+          "Matthew Todd",
+          "School of Pharmacy, 29-39 Brunswick Square",
+          "London",
+          "",
+          "WC1N 1AX",
+          "United Kingdom",
+          "2025/08/07"
+        ]
+      },
+      {
+        "Cell": [
+          "RESOLUTE - Research Empowerment on Solute Carriers",
+          "36",
+          "",
+          "69",
+          "Other",
+          "https://re-solute.eu",
+          "24749",
+          "CeMM - Research Center for Molecular Medicine of the Austrian Academy of Sciences",
+          "Ulrich Goldmann",
+          "Lazarettgasse 14, AKH BT 25.3",
+          "Vienna",
+          "",
+          "1090",
+          "Austria",
+          "2023/10/19"
+        ]
+      },
+      {
+        "Cell": [
+          "Rodriguez Lab, Pathology & Laboratory Medicine at UCLA",
+          "1",
+          "",
+          "1",
+          "Molecular Libraries Probe Production Centers Network",
+          "https://www.uclahealth.org/cancer/researchers/spores/ucla-spore-brain-cancer/meet-team/fausto-rodriquez-md",
+          "28685",
+          "Pathology & Laboratory Medicine, UCLA",
+          "Fausto Rodriguez",
+          "630 Charles E Young Dr S",
+          "Los Angeles",
+          "CA",
+          "90095",
+          "United States",
+          "2025/02/08"
+        ]
+      },
+      {
+        "Cell": [
+          "Salvino Lab, The Wistar Institute",
+          "1",
+          "",
+          "5",
+          "Other",
+          "https://wistar.org/",
+          "23455",
+          "The Wistar Institute",
+          "Joseph Salvino",
+          "3601 Spruce Street",
+          "Philadelphia",
+          "PA",
+          "19104-4265",
+          "United States",
+          "2019/04/18"
+        ]
+      },
+      {
+        "Cell": [
+          "Sanford-Burnham Center for Chemical Genomics",
+          "1029",
+          "",
+          "464359",
+          "MLPCN Assay Provider, Molecular Libraries Probe Production Centers Network, Molecular Libraries Screening Center Network, Other",
+          "https://www.sbpdiscovery.org/",
+          "Burnham Center for Chemical Genomics",
+          "Sanford-Burnham Medical Research Institute",
+          "Paul Kung",
+          "10901 Torrey Pines Road",
+          "La Jolla",
+          "CA",
+          "92037",
+          "United States",
+          "2024/02/16"
+        ]
+      },
+      {
+        "Cell": [
+          "Santagata Laboratory - Brigham and Women's Hospital and Harvard Medical School",
+          "1",
+          "",
+          "384",
+          "Other",
+          "https://santagata.bwh.harvard.edu/",
+          "23814",
+          "Santagata Laboratory, Pathology Department, Brigham and Women's Hospital and Harvard Medical School",
+          "Giorgio Gaglia",
+          "60 Fenwood Road, BTM Hale Building, Room 8006",
+          "Boston",
+          "MA",
+          "02115",
+          "United States",
+          "2019/12/04"
+        ]
+      },
+      {
+        "Cell": [
+          "Sattelle Laboratory, UCL Respiratory, Division of Medicine, University College London",
+          "5",
+          "",
+          "409",
+          "Literature Author, Other",
+          "https://iris.ucl.ac.uk/iris/browse/profile?upi=DBSAT61",
+          "15286",
+          "UCL Respiratory, Division of Medicine, University College London",
+          "David Sattelle",
+          "Gower Street",
+          "London",
+          "",
+          "WC1E 6BT",
+          "United Kingdom",
+          "2018/02/05"
+        ]
+      },
+      {
+        "Cell": [
+          "SciLifeLab",
+          "4",
+          "",
+          "24800",
+          "Literature Author, Other",
+          "https://www.scilifelab.se/",
+          "30605",
+          "Chemical Biology Consortium Sweden",
+          "Evert Homan",
+          "Tomtebodavägen 23A",
+          "Solna",
+          "Stockholm",
+          "17165",
+          "Sweden",
+          "2026/07/10"
+        ]
+      },
+      {
+        "Cell": [
+          "SGCOxCompounds",
+          "43",
+          "",
+          "319",
+          "",
+          "https://www.thesgc.org/",
+          "SGCOxCompounds",
+          "SGC Oxford",
+          "Brian Marsden",
+          "Botnar Research Centre, Old Road, Headington",
+          "Oxford",
+          "NA",
+          "OX3 9LA",
+          "United Kingdom",
+          "2011/03/04"
+        ]
+      },
+      {
+        "Cell": [
+          "SGCStoCompounds",
+          "1",
+          "",
+          "17",
+          "",
+          "https://www.thesgc.org/karolinska",
+          "SGCStoCompounds",
+          "SGC Stockholm",
+          "Helena Berglund",
+          "Fogdevreten 2",
+          "Stockholm",
+          "Stockholm",
+          "17177",
+          "Sweden",
+          "2006/10/16"
+        ]
+      },
+      {
+        "Cell": [
+          "Shanghai Institute of Organic Chemistry",
+          "4",
+          "",
+          "11824",
+          "Literature Extracted",
+          "http://www.pdbbind-cn.org/",
+          "Shanghai Institute of Organic Chemistry",
+          "Shanghai Institute of Organic Chemistry",
+          "Renxiao Wang",
+          "Fenglin Road NO.354",
+          "Shanghai",
+          "Shanghai",
+          "200032",
+          "China",
+          "2016/02/03"
+        ]
+      },
+      {
+        "Cell": [
+          "Small Molecule Screening Facility, UW Madison",
+          "4",
+          "",
+          "541739",
+          "Literature Author, Other",
+          "https://cancer.wisc.edu/research/",
+          "11908",
+          "University of Wisconsin Carbone Cancer Center, UW-Madison",
+          "Spencer Ericksen",
+          "WIMR, 1111 Highland Ave, Room 6131",
+          "Madison",
+          "WI",
+          "53705",
+          "United States",
+          "2026/09/09"
+        ]
+      },
+      {
+        "Cell": [
+          "Soto Lab, Mitchell Center for Alzheimers Disease and Related Brain Disorders, UT Medical School Houston",
+          "1",
+          "",
+          "222",
+          "Other",
+          "https://med.uth.edu/neurology/mitchell-center/soto-lab/",
+          "29710",
+          "The University of Texas Medical School at Houston",
+          "Damian Gorski",
+          "6431 Fannin St",
+          "Houston",
+          "Texas",
+          "77030",
+          "United States",
+          "2025/09/04"
+        ]
+      },
+      {
+        "Cell": [
+          "Southern Research Institute",
+          "11",
+          "",
+          "398032",
+          "Other",
+          "https://southernresearch.org/",
+          "Southern Research Institute",
+          "Southern Research Institute",
+          "Melinda Sosa",
+          "2000 South 9th Ave",
+          "Birmingham",
+          "AL",
+          "35205",
+          "United States",
+          "2016/08/23"
+        ]
+      },
+      {
+        "Cell": [
+          "Southern Research Specialized Biocontainment Screening Center",
+          "308",
+          "",
+          "366774",
+          "Molecular Libraries Probe Production Centers Network",
+          "https://southernresearch.org/",
+          "Southern Research Specialized Biocontainment Screening Center",
+          "Southern Research Institute",
+          "Melinda Sosa",
+          "2000 9th Avenue South",
+          "Birmingham",
+          "AL",
+          "35205",
+          "United States",
+          "2014/06/30"
+        ]
+      },
+      {
+        "Cell": [
+          "SRMLSC",
+          "89",
+          "",
+          "226666",
+          "Molecular Libraries Screening Center Network",
+          "https://southernresearch.org/",
+          "SRMLSC",
+          "Southern Research Institute",
+          "Melinda Sosa",
+          "2000 9th Avenue South",
+          "Birmingham",
+          "AL",
+          "35205",
+          "United States",
+          "2013/08/27"
+        ]
+      },
+      {
+        "Cell": [
+          "Structural Genomics Consortium",
+          "2",
+          "",
+          "28",
+          "",
+          "https://www.thesgc.org/",
+          "Structural Genomics Consortium",
+          "Structural Genomics Consortium",
+          "Raymond Hui",
+          "100 College St",
+          "Toronto",
+          "ON",
+          "M5G1L6",
+          "Canada",
+          "2008/08/12"
+        ]
+      },
+      {
+        "Cell": [
+          "Taunton Lab, Cellular Molecular Pharmacology, UCSF",
+          "1",
+          "",
+          "2",
+          "Literature Author",
+          "https://profiles.ucsf.edu/jack.taunton",
+          "14206",
+          "UCSF Taunton Lab",
+          "Geoffrey Smith",
+          "600 16th Street",
+          "San Francisco",
+          "CA",
+          "94143",
+          "United States",
+          "2016/09/09"
+        ]
+      },
+      {
+        "Cell": [
+          "TB Discovery Research, Infectious Disease Research Institute",
+          "1",
+          "",
+          "1105",
+          "Other",
+          "https://www.idri.org/research/tuberculosis/",
+          "22143",
+          "Infectious Disease Research Institute",
+          "Anuradha Kumar",
+          "1616 Eastlake Ave E",
+          "Seattle",
+          "WA",
+          "98102",
+          "United States",
+          "2018/11/16"
+        ]
+      },
+      {
+        "Cell": [
+          "ten Dijke Lab, Leiden University Medical Center",
+          "1",
+          "",
+          "70",
+          "Literature Extracted",
+          "https://www.lumc.nl/org/moleculaire-celbiologie/medewerkers/PetertenDijke?setlanguage=English&setcountry=en",
+          "891",
+          "Leiden University Medical Center",
+          "Long Zhang",
+          "Einthovenweg 20 Building 2, Room R-0-02",
+          "leiden",
+          "Leiden",
+          "Postbus 96",
+          "Netherlands",
+          "2014/10/23"
+        ]
+      },
+      {
+        "Cell": [
+          "The Genomics Institute of the Novartis Research Foundation (GNF)",
+          "1",
+          "",
+          "33364",
+          "Literature Author",
+          "http://biogps.org/circadian/",
+          "The Genomics Institute of the Novartis Research Foundation (GNF)",
+          "GNF",
+          "Eric Zhang",
+          "10675 John Jay Hopkins Drive",
+          "SAN DIEGO",
+          "CA",
+          "92121",
+          "United States",
+          "2010/07/01"
+        ]
+      },
+      {
+        "Cell": [
+          "The Scripps Research Institute Molecular Screening Center",
+          "1638",
+          "",
+          "1066340",
+          "MLPCN Assay Provider, MLSCN Assay Provider, Molecular Libraries Probe Production Centers Network, Molecular Libraries Screening Center Network, Other",
+          "https://hts.florida.scripps.edu/",
+          "The Scripps Research Institute Molecular Screening Center",
+          "The Scripps Research Institute",
+          "Lindsay Krainock",
+          "10550 N Torrey Pines Rd, ICND118",
+          "La Jolla",
+          "CA",
+          "92037",
+          "United States",
+          "2020/08/21"
+        ]
+      },
+      {
+        "Cell": [
+          "Tox21",
+          "269",
+          "4",
+          "14406",
+          "Other",
+          "https://tripod.nih.gov/tox/",
+          "824",
+          "NIH/NCATS",
+          "Ruili Huang",
+          "9800 Medical Center Drive",
+          "Rockville",
+          "MD",
+          "20850",
+          "United States",
+          "2026/08/24"
+        ]
+      },
+      {
+        "Cell": [
+          "UCLA Molecular Screening Shared Resource",
+          "1",
+          "",
+          "1395",
+          "Molecular Libraries Screening Center Network",
+          "https://www.mssr.ucla.edu/",
+          "UCLA Molecular Screening Shared Resource",
+          "UCLA",
+          "April Pyle",
+          "277A BSRB",
+          "Los Angeles",
+          "CA",
+          "90095",
+          "United States",
+          "2011/02/01"
+        ]
+      },
+      {
+        "Cell": [
+          "UCSF-DeRisi Lab",
+          "1",
+          "",
+          "1",
+          "Other",
+          "http://derisilab.ucsf.edu/index.php",
+          "1200",
+          "UCSF",
+          "Wesley Wu",
+          "Byers Hall, Rm s403c 1700 4th St.",
+          "San Francisco",
+          "CA",
+          "94158",
+          "United States",
+          "2013/11/15"
+        ]
+      },
+      {
+        "Cell": [
+          "University of Iowa High-Throughput Screening Core (UIHTS)",
+          "1",
+          "",
+          "2640",
+          "Other",
+          "https://hts.research.uiowa.edu/",
+          "23209",
+          "University of Iowa",
+          "Meng Wu",
+          "115 S. Grand Ave",
+          "Iowa City",
+          "IA",
+          "52242",
+          "United States",
+          "2018/10/02"
+        ]
+      },
+      {
+        "Cell": [
+          "University of Kansas High Throughput Screening Laboratory",
+          "2",
+          "",
+          "211261",
+          "Other",
+          "https://hts.ku.edu/",
+          "24983",
+          "University of Kansas",
+          "Anuradha Roy",
+          "2034 Becker Drive SBC3, HTS laboratory",
+          "Lawrence",
+          "KS",
+          "66047",
+          "United States",
+          "2022/10/06"
+        ]
+      },
+      {
+        "Cell": [
+          "University of Pittsburgh Molecular Library Screening Center",
+          "85",
+          "",
+          "224004",
+          "Molecular Libraries Screening Center Network",
+          "http://pmlsc.pitt.edu/",
+          "University of Pittsburgh Molecular Library Screening Center",
+          "University of Pittsburgh",
+          "Paul Johnston",
+          "3501 Fifth Avenue",
+          "Pittsburgh",
+          "PA",
+          "15260",
+          "United States",
+          "2015/11/24"
+        ]
+      },
+      {
+        "Cell": [
+          "UTHSCSA",
+          "1",
+          "",
+          "12",
+          "Other",
+          "https://www.uthscsa.edu/",
+          "11762",
+          "University of texas Health Science Center",
+          "Zhonghua Wang",
+          "7703 Floyd curl Dr. MC7760",
+          "San Antonio",
+          "Texas",
+          "78229",
+          "United States",
+          "2015/09/22"
+        ]
+      },
+      {
+        "Cell": [
+          "Vander Kooi Lab UKY",
+          "1",
+          "",
+          "446",
+          "Literature Author",
+          "http://biochemistry.med.uky.edu/users/cwva222",
+          "1290",
+          "University of Kentucky",
+          "Matthew Parker",
+          "741 S. Limestone BBSRB",
+          "Lexington",
+          "KY",
+          "40536",
+          "United States",
+          "2014/02/12"
+        ]
+      },
+      {
+        "Cell": [
+          "Vanderbilt High Throughput Screening Facility",
+          "139",
+          "",
+          "265354",
+          "Molecular Libraries Probe Production Centers Network, Molecular Libraries Screening Center Network, Other",
+          "https://www.vanderbilt.edu/hts/",
+          "Vanderbilt Screening Center for GPCRs, Ion Channels and Transporters",
+          "Vanderbilt University",
+          "Paige Vinson",
+          "802 Robinson Research Building",
+          "Nashville",
+          "TN",
+          "37232-0146",
+          "United States",
+          "2017/02/22"
+        ]
+      },
+      {
+        "Cell": [
+          "Vanderbilt Specialized Chemistry Center",
+          "193",
+          "",
+          "1768",
+          "Molecular Libraries Probe Production Centers Network",
+          "http://www.mc.vanderbilt.edu/centers/mlpcn/index.html",
+          "Vanderbilt Specialized Chemistry Center",
+          "Vanderbilt University Medical Center",
+          "Julie Engers",
+          "476 Robinson Research Building",
+          "Nashville",
+          "TN",
+          "37232-6600",
+          "United States",
+          "2015/01/08"
+        ]
+      },
+      {
+        "Cell": [
+          "VanderVen Lab, College of Veterinary Medicine, Cornell University",
+          "1",
+          "",
+          "6225",
+          "Other",
+          "https://vandervenlab.com/home/",
+          "15607",
+          "Cornell University",
+          "Naman Shah",
+          "930 Campus Road",
+          "Ithaca",
+          "NY",
+          "14850",
+          "United States",
+          "2017/10/10"
+        ]
+      },
+      {
+        "Cell": [
+          "Victor Tsetlin Lab, Institute of Bioorganic Chemistry RAS",
+          "3",
+          "",
+          "6",
+          "Literature Author",
+          "http://www.ibch.ru/en/structure/groups/neurosignalization",
+          "2321",
+          "Institute of Bioorganic Chemistry of Russian Academy of Sciences",
+          "Denis Kudryavtsev",
+          "GSP-7, Ul. Miklukho-Maklaya, 16/10",
+          "Moscow",
+          "Moscow",
+          "117997",
+          "Russia",
+          "2014/04/02"
+        ]
+      },
+      {
+        "Cell": [
+          "Victorian Centre for Functional Genomics, Peter MacCallum Cancer Centre",
+          "16",
+          "",
+          "60668",
+          "Other",
+          "https://www.petermac.org/research/core-facilities/victorian-centre-functional-genomics",
+          "1154",
+          "Peter MacCallum Cancer Centre",
+          "Kaylene Simpson",
+          "St Andrews Place",
+          "Melbourne",
+          "Victoria",
+          "3002",
+          "Australia",
+          "2021/02/18"
+        ]
+      },
+      {
+        "Cell": [
+          "VTT Technical Research Centre of Finland (CSMA)",
+          "1",
+          "",
+          "1380",
+          "Other",
+          "https://www.vttresearch.com/en",
+          "1192",
+          "VTT Technical Research Centre of Finland",
+          "Juha Rantala",
+          "Itainen pitkakatu 4 C",
+          "Turku",
+          "Varsinais-Suomi",
+          "20520",
+          "Finland",
+          "2014/01/14"
+        ]
+      },
+      {
+        "Cell": [
+          "Wald Lab, School of Medicine, Case Western Reserve University",
+          "1",
+          "",
+          "799",
+          "Other",
+          "https://case.edu/medicine/pathology/faculty/david-wald",
+          "24555",
+          "Case Western Reserve University - Wald Lab",
+          "David Wald",
+          "2106 Cornell Rd room 3-404",
+          "Cleveland",
+          "OH",
+          "44106",
+          "United States",
+          "2021/01/28"
+        ]
+      },
+      {
+        "Cell": [
+          "WashU High Throughput Screening Center",
+          "1",
+          "",
+          "476",
+          "Other",
+          "https://htsc.wustl.edu/",
+          "23773",
+          "Washington University",
+          "Maxene Ilagan",
+          "660 South Euclid Ave",
+          "St. Louis",
+          "MO",
+          "63110",
+          "United States",
+          "2019/12/09"
+        ]
+      },
+      {
+        "Cell": [
+          "Wong's Lab, Department of Immunology, School of Medical Sciences, Health Campus, Universiti Sains Malaysia",
+          "2",
+          "",
+          "2",
+          "Other",
+          "http://medic.usm.my/ms/",
+          "12063",
+          "Universiti Sains Malaysia",
+          "Kah Keng Wong",
+          "Department of Immunology, School of Medical Sciences, Health Campus, Universiti Sains Malaysia",
+          "Kubang Kerian",
+          "Kelantan",
+          "16150",
+          "Malaysia",
+          "2016/03/16"
+        ]
+      },
+      {
+        "Cell": [
+          "Xavier Lab, Infectious Disease and Microbiome Program, Broad Institute of MIT and Harvard",
+          "6",
+          "",
+          "13",
+          "Other",
+          "https://www.broadinstitute.org/xavier-lab",
+          "28673",
+          "Broad Institute",
+          "Michael Fitzgerald",
+          "415 Main Street",
+          "Cambridge",
+          "MA",
+          "02142",
+          "United States",
+          "2025/01/06"
+        ]
+      },
+      {
+        "Cell": [
+          "Xiaojiang Lab, Kunming Institute of Botany, CAS",
+          "1",
+          "",
+          "10",
+          "Other",
+          "http://groups.english.kib.cas.cn/Phytochem/hxj/",
+          "14195",
+          "Kunming Institute of botany, CAS",
+          "Yingtong Di",
+          "134 LANHEI Road",
+          "Kunming",
+          "",
+          "650201",
+          "China",
+          "2016/09/18"
+        ]
+      },
+      {
+        "Cell": [
+          "Yan Lab, Georgia Cancer Center, Augusta University",
+          "1",
+          "",
+          "2017",
+          "Other",
+          "https://www.augusta.edu/cancer/research/labs/chunhong-yan.php",
+          "13133",
+          "Georgia Cancer Center",
+          "Chunhong Yan",
+          "1410 Laney Walker Blvd",
+          "Augusta",
+          "GA",
+          "30912",
+          "United States",
+          "2016/05/27"
+        ]
+      },
+      {
+        "Cell": [
+          "Yang Lab, CAS-MPG Partner Institute for Computational Biology, Shanghai Institute of Nutrition and Health, Shanghai Institutes for Biological Sciences, Chinese Academy of Sciences",
+          "1",
+          "",
+          "18041",
+          "Other",
+          "https://www.picb.ac.cn/picb/",
+          "22148",
+          "CAS-MPG Partner Institute for Computational Biology,Shanghai Institute of Nutrition and Health, CAS",
+          "Li Yang",
+          "320 Yue-Yang Road, Xuhui District",
+          "Shanghai",
+          "Shanghai",
+          "200031",
+          "China",
+          "2018/08/24"
+        ]
+      },
+      {
+        "Cell": [
+          "Yongcheng Song lab at Baylor College of Medicine",
+          "7",
+          "",
+          "77",
+          "Literature Author, Other",
+          "https://www.bcm.edu/people-search/yongcheng-song-31069",
+          "25623",
+          "Baylor College of Medicine",
+          "Yongcheng Song",
+          "1 Baylor Plz",
+          "Houston",
+          "TX",
+          "77030",
+          "United States",
+          "2022/10/02"
+        ]
+      },
+      {
+        "Cell": [
+          "Zoeller Lab, School of Medicine, Boston University",
+          "7",
+          "",
+          "21741",
+          "Other",
+          "https://www.bumc.bu.edu/phys-biophys/profile/raphael-a-zoeller/",
+          "23666",
+          "Boston University School of Medicine",
+          "Raphael Zoeller",
+          "700 Albany Street",
+          "Boston",
+          "Massachusetts",
+          "02118",
+          "United States",
+          "2020/03/09"
+        ]
+      }
+    ]
+  }
+}

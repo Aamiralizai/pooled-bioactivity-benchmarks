@@ -1,0 +1,21 @@
+{
+ "n_bootstrap": 600,
+ "n_evaluable": 380,
+ "median_auc": 0.6777,
+ "iqr": [
+  0.516,
+  0.8571
+ ],
+ "median_ci_width": 0.36,
+ "n_below_chance": 86,
+ "frac_below_chance": 0.2263,
+ "n_below_chance_significant": 17,
+ "frac_below_chance_significant": 0.0447,
+ "n_above_chance_significant": 155,
+ "frac_above_chance_significant": 0.4079,
+ "n_indeterminate": 208,
+ "median_n": 30,
+ "median_positives": 11,
+ "spearman_n_vs_auc": 0.017,
+ "spearman_n_vs_auc_p": 0.741668222316891
+}

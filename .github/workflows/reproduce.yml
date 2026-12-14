@@ -1,0 +1,23 @@
+name: Benchmark verification
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11.15'
+          cache: pip
+          cache-dependency-path: reproduction/requirements-linux-x86_64.txt
+      - name: Install analysis and document dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libgomp1
+          python -m pip install -r reproduction/requirements-linux-x86_64.txt
+      - name: Check source download handling
+        run: python tests/test_download_recovery.py
+      - name: Build and verify benchmark outputs
+        run: bash run_all.sh verify

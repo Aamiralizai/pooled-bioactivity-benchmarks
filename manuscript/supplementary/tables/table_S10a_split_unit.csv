@@ -1,0 +1,4 @@
+split_unit,n_units,n_test,roc_auc,sd,AUC_W_assay,AUC_W_publication,f_W_assay,f_W_publication,n
+scaffold,2822,2612.875,0.872,0.0105,0.6593,0.6469,0.0064,0.0034,8
+assay,884,2756.75,0.7826,0.0207,0.6222,0.6271,0.015,0.0073,8
+publication,557,2647.375,0.7852,0.0303,0.6573,0.6457,0.0112,0.0081,8

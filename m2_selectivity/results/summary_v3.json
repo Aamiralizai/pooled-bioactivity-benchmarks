@@ -1,0 +1,188 @@
+{
+  "PRIMARY: direct cytotox, non-cancer": {
+    "Aspergillus fumigatus": {
+      "label": "Aspergillus fumigatus",
+      "n": 38,
+      "n_active": 17,
+      "sel_median": 0.29411764705882354,
+      "med_SI": 3.7850100000000015,
+      "sel_worst": 0.23529411764705882,
+      "med_SI_worst": 3.7850100000000015,
+      "indet": 0.4117647058823529
+    },
+    "Candida albicans": {
+      "label": "Candida albicans",
+      "n": 1095,
+      "n_active": 320,
+      "sel_median": 0.140625,
+      "med_SI": 1.0,
+      "sel_worst": 0.134375,
+      "med_SI_worst": 1.0,
+      "indet": 0.621875
+    },
+    "Candida parapsilosis": {
+      "label": "Candida parapsilosis",
+      "n": 76,
+      "n_active": 31,
+      "sel_median": 0.6129032258064516,
+      "med_SI": 22.9507425,
+      "sel_worst": 0.5806451612903226,
+      "med_SI_worst": 22.9507425,
+      "indet": 0.16129032258064516
+    },
+    "Candida tropicalis": {
+      "label": "Candida tropicalis",
+      "n": 72,
+      "n_active": 23,
+      "sel_median": 0.6956521739130435,
+      "med_SI": 30.929370000000002,
+      "sel_worst": 0.6521739130434783,
+      "med_SI_worst": 30.929370000000002,
+      "indet": 0.08695652173913043
+    },
+    "Candidozyma auris": {
+      "label": "Candidozyma auris",
+      "n": 10,
+      "n_active": 6,
+      "sel_median": 0.0,
+      "med_SI": 6.083900343262413,
+      "sel_worst": 0.0,
+      "med_SI_worst": 4.245196199672669,
+      "indet": 0.5
+    },
+    "Cryptococcus neoformans": {
+      "label": "Cryptococcus neoformans",
+      "n": 977,
+      "n_active": 322,
+      "sel_median": 0.11801242236024845,
+      "med_SI": 1.0,
+      "sel_worst": 0.10248447204968944,
+      "med_SI_worst": 1.0,
+      "indet": 0.6583850931677019
+    }
+  },
+  "SENSITIVITY: all retained cytotox": {
+    "Aspergillus fumigatus": {
+      "label": "Aspergillus fumigatus",
+      "n": 581,
+      "n_active": 80,
+      "sel_median": 0.35,
+      "med_SI": 5.2417250000000015,
+      "sel_worst": 0.275,
+      "med_SI_worst": 3.715275600000001,
+      "indet": 0.075
+    },
+    "Candida albicans": {
+      "label": "Candida albicans",
+      "n": 3434,
+      "n_active": 780,
+      "sel_median": 0.31025641025641026,
+      "med_SI": 3.147556587590625,
+      "sel_worst": 0.2705128205128205,
+      "med_SI_worst": 1.5428262500000003,
+      "indet": 0.2076923076923077
+    },
+    "Candida parapsilosis": {
+      "label": "Candida parapsilosis",
+      "n": 455,
+      "n_active": 180,
+      "sel_median": 0.7388888888888889,
+      "med_SI": 22.6285085,
+      "sel_worst": 0.6833333333333333,
+      "med_SI_worst": 18.69388,
+      "indet": 0.03888888888888889
+    },
+    "Candida tropicalis": {
+      "label": "Candida tropicalis",
+      "n": 483,
+      "n_active": 106,
+      "sel_median": 0.7830188679245284,
+      "med_SI": 29.874636999999996,
+      "sel_worst": 0.6981132075471698,
+      "med_SI_worst": 20.525,
+      "indet": 0.009433962264150943
+    },
+    "Candidozyma auris": {
+      "label": "Candidozyma auris",
+      "n": 26,
+      "n_active": 16,
+      "sel_median": 0.25,
+      "med_SI": 2.4143509494999993,
+      "sel_worst": 0.1875,
+      "med_SI_worst": 0.6475716062499997,
+      "indet": 0.0
+    },
+    "Cryptococcus neoformans": {
+      "label": "Cryptococcus neoformans",
+      "n": 1626,
+      "n_active": 533,
+      "sel_median": 0.26454033771106944,
+      "med_SI": 2.1,
+      "sel_worst": 0.2101313320825516,
+      "med_SI_worst": 1.0,
+      "indet": 0.2795497185741088
+    }
+  },
+  "c_auris_sensitivity": {
+    "endpoint: direct_cytotox": {
+      "label": "endpoint: direct_cytotox",
+      "n": 16,
+      "n_active": 11,
+      "sel_median": 0.09090909090909091,
+      "med_SI": 5.667758133333336,
+      "sel_worst": 0.09090909090909091,
+      "med_SI_worst": 5.577806250000001,
+      "indet": 0.18181818181818182
+    },
+    "endpoint: growth_inhibition": {
+      "label": "endpoint: growth_inhibition",
+      "n": 7,
+      "n_active": 3,
+      "sel_median": 0.0,
+      "med_SI": 0.07056470000000002,
+      "sel_worst": 0.0,
+      "med_SI_worst": 0.07056470000000002,
+      "indet": 0.0
+    },
+    "endpoint: ic50_cytotox": {
+      "label": "endpoint: ic50_cytotox",
+      "n": 20,
+      "n_active": 12,
+      "sel_median": 0.25,
+      "med_SI": 1.0125608406249995,
+      "sel_worst": 0.25,
+      "med_SI_worst": 0.8246973392628205,
+      "indet": 0.0
+    },
+    "cells: non_cancer": {
+      "label": "cells: non_cancer",
+      "n": 17,
+      "n_active": 9,
+      "sel_median": 0.2222222222222222,
+      "med_SI": 6.5000425531914905,
+      "sel_worst": 0.2222222222222222,
+      "med_SI_worst": 1.990349846153847,
+      "indet": 0.1111111111111111
+    },
+    "cells: hepatic": {
+      "label": "cells: hepatic",
+      "n": 6,
+      "n_active": 5,
+      "sel_median": 0.2,
+      "med_SI": 4.170256820512822,
+      "sel_worst": 0.2,
+      "med_SI_worst": 1.3883604725000003,
+      "indet": 0.0
+    },
+    "cells: cancer_panel": {
+      "label": "cells: cancer_panel",
+      "n": 17,
+      "n_active": 11,
+      "sel_median": 0.09090909090909091,
+      "med_SI": 1.2027438749999995,
+      "sel_worst": 0.09090909090909091,
+      "med_SI_worst": 0.7016090374999996,
+      "indet": 0.09090909090909091
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "mean_pooled": 0.7982243450497056,
+  "mean_between": 0.7962325916233282,
+  "mean_within": 0.5844521320568058,
+  "mean_median_paper": 0.6191762394324037,
+  "inflation": 0.2137722129928996,
+  "n_organisms": 25,
+  "r_hitrate_sd": 0.006255453889406869,
+  "p_hitrate_sd": 0.9763253143582781
+}

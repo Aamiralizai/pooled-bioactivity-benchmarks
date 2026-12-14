@@ -1,0 +1,21 @@
+Data licence
+============
+
+The code in this repository is released under the MIT Licence (see LICENSE).
+The datasets are covered separately, because they are derived works.
+
+CN-MIC (m9_crypto/data/cn_mic.csv, cn_mic.parquet) and every other curated
+activity table in this repository are derived from ChEMBL, which is released
+by the European Bioinformatics Institute under the Creative Commons
+Attribution-ShareAlike 3.0 Unported licence (CC BY-SA 3.0). The derived
+tables are therefore redistributed under the same licence.
+
+If you use them, cite ChEMBL:
+
+  Zdrazil B, Felix E, Hunter F, et al. The ChEMBL Database in 2023: a drug
+  discovery platform spanning multiple bioactivity data types and time
+  periods. Nucleic Acids Research. 2024;52(D1):D1180-D1192.
+
+Transcriptome counts under m3_transcriptome/ are derived from NCBI GEO
+series, which are in the public domain in the United States; the original
+accessions are listed in that module.

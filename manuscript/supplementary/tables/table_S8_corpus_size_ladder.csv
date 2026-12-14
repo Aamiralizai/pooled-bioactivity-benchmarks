@@ -1,0 +1,13 @@
+donor_organism,n_studies_sampled,auc_study,auc_scaffold,auc_study_pooled,auc_scaffold_pooled,auc_drop,pool_gain_doc
+Candida albicans,33,0.5576,0.736,0.7562,0.7919,0.1785,0.1987
+Candida albicans,80,0.573,0.8035,0.6768,0.8925,0.2305,0.1038
+Candida albicans,150,0.6387,0.8255,0.6602,0.8427,0.1867,0.0215
+Candida albicans,300,0.726,0.878,0.7304,0.8927,0.152,0.0044
+Escherichia coli,33,0.6613,0.8937,0.852,0.8693,0.2324,0.1907
+Escherichia coli,80,0.7757,0.9317,0.8746,0.9316,0.156,0.0988
+Escherichia coli,150,0.8084,0.9098,0.8796,0.91,0.1014,0.0712
+Escherichia coli,300,0.8506,0.9542,0.8533,0.9338,0.1036,0.0027
+Mycobacterium tuberculosis,33,0.703,0.7827,0.7276,0.796,0.0797,0.0246
+Mycobacterium tuberculosis,80,0.5664,0.747,0.5996,0.7648,0.1805,0.0331
+Mycobacterium tuberculosis,150,0.6,0.7929,0.6591,0.8211,0.1929,0.0591
+Mycobacterium tuberculosis,300,0.6305,0.7604,0.6584,0.8012,0.1299,0.0279

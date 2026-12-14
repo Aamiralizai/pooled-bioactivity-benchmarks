@@ -1,0 +1,16 @@
+{
+ "settings": 12,
+ "unanimous_everywhere": true,
+ "drop_range": [
+  0.0829,
+  0.0854
+ ],
+ "gap_range": [
+  0.1425,
+  0.1454
+ ],
+ "auc_w_range": [
+  0.6556,
+  0.6587
+ ]
+}

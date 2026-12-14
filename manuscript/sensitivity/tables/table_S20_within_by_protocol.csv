@@ -1,0 +1,3 @@
+protocol,folds,pooled,AUC_W,AUC_W_sd,AUC_B,f_B,within_pairs_per_fold
+study-disjoint,10,0.7821,0.6451,0.0379,0.7832,0.9922,12544
+scaffold-disjoint,10,0.8749,0.6535,0.0281,0.8757,0.9966,5415

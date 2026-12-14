@@ -1,0 +1,9 @@
+{
+ "n_targets": 20,
+ "n_excludes_zero": 1,
+ "n_interval_above_zero": 1,
+ "n_interval_below_zero": 0,
+ "n_positive_mean": 18,
+ "nboot": 600,
+ "median_ci_width": 0.46427622750003616
+}

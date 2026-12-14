@@ -1,0 +1,2 @@
+rep,n_test,best_target,best_target_inner,best_pooled,best_pooled_inner,auc_target,auc_pooled,delta
+0,64,Logistic [C=0.01],0.7790178571428572,Logistic [C=0.01] w=400,0.7834821428571428,0.6796536796536796,0.8441558441558442,0.1645021645021646

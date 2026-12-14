@@ -1,0 +1,11 @@
+{
+ "labelled_records": 11338,
+ "retained_compounds": 8683,
+ "retained_records": 10584,
+ "distinct_assays_labelled": 929,
+ "distinct_assays_retained": 884,
+ "distinct_documents_labelled": 563,
+ "distinct_documents_retained": 557,
+ "censored_record_frac_labelled": 0.2334,
+ "censored_record_frac_retained": 0.2478
+}

@@ -1,0 +1,27 @@
+organism,kingdom,clade,compounds,linked_studies,active_frac,eligible
+Candida albicans,Fungi,Saccharomycetes,28166,6097,0.211,yes
+Enterococcus faecalis,Bacteria,Firmicutes,13771,4594,0.38,yes
+Bacillus subtilis,Bacteria,Firmicutes,12143,4854,0.214,yes
+Klebsiella pneumoniae,Bacteria,Gammaproteobacteria,11730,4152,0.272,yes
+Mycobacterium tuberculosis,Bacteria,Actinobacteria,11511,4317,0.339,yes
+Escherichia coli,Bacteria,Gammaproteobacteria,10616,4384,0.376,yes
+Cryptococcus neoformans,Fungi,Tremellomycetes,9451,4511,0.383,yes
+Aspergillus fumigatus,Fungi,Eurotiomycetes,9069,3365,0.164,yes
+Staphylococcus aureus,Bacteria,Firmicutes,8869,3136,0.583,yes
+Trypanosoma cruzi,Protozoa,Kinetoplastida,8495,3709,0.509,yes
+Acinetobacter baumannii,Bacteria,Gammaproteobacteria,8329,5225,0.214,yes
+Streptococcus pyogenes,Bacteria,Firmicutes,7204,3963,0.537,yes
+Plasmodium falciparum,Protozoa,Apicomplexa,7197,3245,0.75,yes
+Pseudomonas aeruginosa,Bacteria,Gammaproteobacteria,6917,3483,0.253,yes
+Enterococcus faecium,Bacteria,Firmicutes,6869,3068,0.438,yes
+Leishmania donovani,Protozoa,Kinetoplastida,6856,3281,0.434,yes
+Candida tropicalis,Fungi,Saccharomycetes,5593,2829,0.377,yes
+Candida parapsilosis,Fungi,Saccharomycetes,5353,2883,0.392,yes
+Streptococcus pneumoniae,Bacteria,Firmicutes,4819,2513,0.722,yes
+Haemophilus influenzae,Bacteria,Gammaproteobacteria,4288,2710,0.477,yes
+Trypanosoma brucei,Protozoa,Kinetoplastida,4105,1647,0.637,yes
+Leishmania infantum,Protozoa,Kinetoplastida,3940,1764,0.35,yes
+Enterobacter cloacae,Bacteria,Gammaproteobacteria,3355,2925,0.514,yes
+Toxoplasma gondii,Protozoa,Apicomplexa,2533,2469,0.645,yes
+Mycobacterium avium,Bacteria,Actinobacteria,1923,2025,0.232,yes
+Candidozyma auris,Fungi,Saccharomycetes,210,1596,0.462,no (<400 compounds)

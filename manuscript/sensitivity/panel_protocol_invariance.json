@@ -1,0 +1,15 @@
+{
+ "organisms": 25,
+ "reps": 4,
+ "pooled_study": 0.7982720000000002,
+ "pooled_scaffold": 0.8834599999999999,
+ "auc_w_study": 0.655116,
+ "auc_w_scaffold": 0.698076,
+ "auc_b_study": 0.7995759999999998,
+ "auc_b_scaffold": 0.8844279999999999,
+ "d_pooled": 0.08518400000000001,
+ "d_auc_w": 0.042963999999999995,
+ "d_auc_b": 0.08486400000000001,
+ "auc_w_higher_scaffold": 19,
+ "auc_w_p": 0.0006313323974609375
+}

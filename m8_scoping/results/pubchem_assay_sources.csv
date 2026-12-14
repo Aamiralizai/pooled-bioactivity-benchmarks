@@ -1,0 +1,143 @@
+source,category,live_assays,linked_substances,substances_per_assay,frac_of_assays
+ChEMBL,"Literature Extracted, Other",1953598,1912069,1.0,0.98547
+BindingDB,Literature Extracted,15866,727526,45.9,0.008
+IUPHAR/BPS Guide to PHARMACOLOGY,Literature Extracted,1917,6887,3.6,0.00097
+National Center for Advancing Translational Sciences (NCATS),"MLSCN Assay Provider, Molecular Libraries Probe Production Centers Network, Molecular Libraries Screening Center Network, Other",1843,834670,452.9,0.00093
+The Scripps Research Institute Molecular Screening Center,"MLPCN Assay Provider, MLSCN Assay Provider, Molecular Libraries Probe Production Centers Network, Molecular Libraries Screening Center Network, Other",1638,1066340,651.0,0.00083
+EPA ToxCast,,1536,47950,31.2,0.00077
+Broad Institute,"Assay Vendor, MLPCN Assay Provider, MLSCN Assay Provider, Molecular Libraries Probe Production Centers Network, Other",1326,596338,449.7,0.00067
+Sanford-Burnham Center for Chemical Genomics,"MLPCN Assay Provider, Molecular Libraries Probe Production Centers Network, Molecular Libraries Screening Center Network, Other",1029,464359,451.3,0.00052
+NMMLSC,"MLPCN Assay Provider, Molecular Libraries Probe Production Centers Network, Molecular Libraries Screening Center Network",493,388794,788.6,0.00025
+"Molecular Pharmacology Branch, DTP, NCI",Other,323,979,3.0,0.00016
+Southern Research Specialized Biocontainment Screening Center,Molecular Libraries Probe Production Centers Network,308,366774,1190.8,0.00016
+DTP/NCI,Other,305,262768,861.5,0.00015
+Tox21,Other,269,14406,53.6,0.00014
+Pistoia Alliance DataFAIRy Bioassay Pilot,Other,245,8,0.0,0.00012
+Johns Hopkins Ion Channel Center,"MLPCN Assay Provider, Molecular Libraries Probe Production Centers Network, Molecular Libraries Screening Center Network",245,354331,1446.2,0.00012
+Vanderbilt Specialized Chemistry Center,Molecular Libraries Probe Production Centers Network,193,1768,9.2,0.0001
+Vanderbilt High Throughput Screening Facility,"Molecular Libraries Probe Production Centers Network, Molecular Libraries Screening Center Network, Other",139,265354,1909.0,7e-05
+ChemBank,,106,5329,50.3,5e-05
+SRMLSC,Molecular Libraries Screening Center Network,89,226666,2546.8,4e-05
+University of Pittsburgh Molecular Library Screening Center,Molecular Libraries Screening Center Network,85,224004,2635.3,4e-05
+PCMD,Molecular Libraries Screening Center Network,57,226345,3971.0,3e-05
+Emory University Molecular Libraries Screening Center,Molecular Libraries Screening Center Network,56,370189,6610.5,3e-05
+"Cancer Functional Genomics, Wellcome Trust Sanger Institute",Other,50,954,19.1,3e-05
+Drosophila RNAi Screening Center (DRSC),"Assay Vendor, Other",48,32226,671.4,2e-05
+SGCOxCompounds,,43,319,7.4,2e-05
+"ICCB-Longwood Screening Facility, Harvard Medical School",Other,41,680477,16597.0,2e-05
+"Cheminformatics & Chemogenomics Research Group (CCRG), Indiana University School of Informatics",Other,36,2510,69.7,2e-05
+RESOLUTE - Research Empowerment on Solute Carriers,Other,36,69,1.9,2e-05
+NINDS Approved Drug Screening Program,,34,1040,30.6,2e-05
+Columbia University Molecular Screening Center,Molecular Libraries Screening Center Network,33,197177,5975.1,2e-05
+"Molecular Libraries Program, Specialized Chemistry Center, University of Kansas","MLPCN Assay Provider, Molecular Libraries Probe Production Centers Network",26,2960,113.8,1e-05
+Iain Fraser,Other,20,43742,2187.1,1e-05
+"Buhrlage Lab, Dana-Farber Cancer Institute and Novartis Institutes for BioMedical Research (Cambridge, Mass)",Other,17,47480,2792.9,1e-05
+"Victorian Centre for Functional Genomics, Peter MacCallum Cancer Centre",Other,16,60668,3791.8,1e-05
+Functional Genomics Laboratory (NCATS/FGL),"Literature Author, Other",16,122008,7625.5,1e-05
+GlaxoSmithKline (GSK),Literature Extracted,15,14115,941.0,1e-05
+"Genome Instability in Tumors (B420) group, DKFZ",Other,15,378,25.2,1e-05
+Diabetic Complications Screening,,14,1040,74.3,1e-05
+Milwaukee Institute for Drug Discovery,Literature Author,13,18007,1385.2,1e-05
+EPA DSSTox,,12,4099,341.6,1e-05
+"Jackson Lab, Gurdon Institute, University of Cambridge",Other,12,49,4.1,1e-05
+Southern Research Institute,Other,11,398032,36184.7,1e-05
+"Meiler Lab, Vanderbilt University",Other,10,11585,1158.5,1e-05
+Innovative Therapeutics Lab,Other,10,2,0.2,1e-05
+NIAID ChemDB,,8,310766,38845.8,0.0
+Genentech,Other,7,1,0.1,0.0
+Yongcheng Song lab at Baylor College of Medicine,"Literature Author, Other",7,77,11.0,0.0
+"Zoeller Lab, School of Medicine, Boston University",Other,7,21741,3105.9,0.0
+"Xavier Lab, Infectious Disease and Microbiome Program, Broad Institute of MIT and Harvard",Other,6,13,2.2,0.0
+Gregory J. Crowther,Other,6,13453,2242.2,0.0
+"GLIDA, GPCR-Ligand Database",Literature Extracted,6,19474,3245.7,0.0
+Fisher Drug Discovery Resource Center,Other,6,287414,47902.3,0.0
+"Keith Lab, Institute of Cancer Science, University of Glasgow",Other,5,5505,1101.0,0.0
+"Sattelle Laboratory, UCL Respiratory, Division of Medicine, University College London","Literature Author, Other",5,409,81.8,0.0
+NCBI ProbeDB,,5,279,55.8,0.0
+"Ralph Tripp Lab, Department of Infectious Diseases, College of Veterinary Medicine at The University of Georgia","Other, RNAi Global Initiative",5,14301,2860.2,0.0
+NIEHS Division of Translational Toxicology (DTT),,5,2302,460.4,0.0
+"Pan Lab, Icahn School of Medicine at Mount Sinai",Other,4,144067,36016.8,0.0
+Chemical Carcinogenesis Research Information System (CCRIS),Other,4,9562,2390.5,0.0
+SciLifeLab,"Literature Author, Other",4,24800,6200.0,0.0
+Shanghai Institute of Organic Chemistry,Literature Extracted,4,11824,2956.0,0.0
+"Small Molecule Screening Facility, UW Madison","Literature Author, Other",4,541739,135434.8,0.0
+MTDP,,4,99933,24983.2,0.0
+"Global Health Medicines R&D, GSK",Other,3,33,11.0,0.0
+"Victor Tsetlin Lab, Institute of Bioorganic Chemistry RAS",Literature Author,3,6,2.0,0.0
+"Gulick Lab, Department of Structural Biology, University at Buffalo",Other,3,4400,1466.7,0.0
+"Center for Chemical Genomics, University of Michigan",Other,3,154566,51522.0,0.0
+"Lewis Laboratory, University of Nebraska Medical Center",RNAi Global Initiative,3,14305,4768.3,0.0
+Structural Genomics Consortium,,2,28,14.0,0.0
+"INSERM, Institut National de la Sante et de la Recherche Medicale",RNAi Global Initiative,2,22950,11475.0,0.0
+Abbott Labs,Literature Author,2,7667,3833.5,0.0
+"C. David Weaver Laboratory, Vanderbilt University",Other,2,96718,48359.0,0.0
+"Circadian Research, Kay Laboratory, University of California at San Diego (UCSD)",,2,1281,640.5,0.0
+Cure First,Other,2,2501,1250.5,0.0
+"Fredberg Lab, Harvard T.H. Chan School of Public Health",Literature Author,2,11200,5600.0,0.0
+"DiRusso Lab, Biochemistry Department, University of Nebraska",Other,2,43715,21857.5,0.0
+"Dr Amee George, Victorian Centre for Functional Genomics, Peter MacCallum Cancer Centre",Other,2,914,457.0,0.0
+"Milbrandt Lab, Department of Genetics, Washington University School of Medicine",Other,2,3190,1595.0,0.0
+"Laboratory of Environmental Genomics, Carolina Center for Computational Toxicology, University of North Carolina at Chapel Hill",,2,14,7.0,0.0
+University of Kansas High Throughput Screening Laboratory,Other,2,211261,105630.5,0.0
+"Wong's Lab, Department of Immunology, School of Medical Sciences, Health Campus, Universiti Sains Malaysia",Other,2,2,1.0,0.0
+chemical genetic matrix,Other,2,13646,6823.0,0.0
+Public Access to Neuroactive & Anticonvulsant Chemical Evaluations (PANAChE),,2,10,5.0,0.0
+PDSP,,2,2739,1369.5,0.0
+"Bar-Sagi Lab, NYU School of Medicine",Other,1,1140,1140.0,0.0
+Bradner/Qi Labs at DFCI,Other,1,65740,65740.0,0.0
+CC_PMLSC,,1,47,47.0,0.0
+Carcinogenic Potency Database (CPDB),,1,1547,1547.0,0.0
+Cancer Research UK Cambridge Research Institute,Literature Author,1,331,331.0,0.0
+"Burek Lab, Department of Anaesthesiology, Intensive Care, Emergency and Pain Med, University Hospital Wuerzburg",Other,1,1260,1260.0,0.0
+"Abe Lab, University of Texas MD Anderson Cancer Center",Other,1,2000,2000.0,0.0
+Ambit Biosciences,Other,1,38,38.0,0.0
+McMaster CMCB,Other,1,366,366.0,0.0
+"Karki Laboratory of Innate Immunity and Cell Death, Seoul National University",,1,1140,1140.0,0.0
+"Chung Lab, Department of Pediatrics, Emory University",Other,1,2000,2000.0,0.0
+"Chemical Biology Department, Max Planck Institute of Molecular Physiology",,1,9,9.0,0.0
+ChemBlock,,1,122,122.0,0.0
+InfectX Consortium,Literature Author,1,115372,115372.0,0.0
+GNF / Scripps  Winzeler lab,Literature Author,1,5697,5697.0,0.0
+Genetic Toxicology Data Bank (GENE-TOX),Other,1,3214,3214.0,0.0
+"Horrigan Lab, Baylor College of Medicine",,1,951,951.0,0.0
+"Chen Lab, School of Medicine, Emory University",Literature Author,1,2000,2000.0,0.0
+"Derbyshire Lab, Chemistry Department, Duke University",Other,1,7,7.0,0.0
+"Department of Molecular Cell Biology, Weizmann Institute of Science",Literature Author,1,85,85.0,0.0
+"Corson Lab, School of Medicine, Indiana University",Other,1,20231,20231.0,0.0
+"DerMardirossian Lab, San Diego Biomedical Research Institute",Other,1,6,6.0,0.0
+"Dharmacon, a Horizon Discovery Group company",,1,840,840.0,0.0
+fcenuba,Other,1,6,6.0,0.0
+"Fernandez-Hernando Lab, Department of Comparative Medicine, Yale University",Other,1,21690,21690.0,0.0
+"Finley and King Labs, Harvard Medical School",Literature Author,1,1,1.0,0.0
+"Laboratorio de Genomica e Expressao (LGE), UNICAMP",Literature Author,1,117,117.0,0.0
+"Soto Lab, Mitchell Center for Alzheimers Disease and Related Brain Disorders, UT Medical School Houston",Other,1,222,222.0,0.0
+Santagata Laboratory - Brigham and Women's Hospital and Harvard Medical School,Other,1,384,384.0,0.0
+SGCStoCompounds,,1,17,17.0,0.0
+"Research group of Professor Matthew Todd, School of Pharmacy, University College London",,1,96,96.0,0.0
+"Ras Initiative Chemistry Research Team, Frederick National Laboratory for Cancer Research",Other,1,2150,2150.0,0.0
+"Rodriguez Lab, Pathology & Laboratory Medicine at UCLA",Molecular Libraries Probe Production Centers Network,1,1,1.0,0.0
+"Raney Lab, University of Arkansas for Medical Sciences (UAMS)",Literature Author,1,21,21.0,0.0
+"Paczesny and Yang Labs, IUPUI and University of Michigan",Literature Author,1,77700,77700.0,0.0
+"Nyati Lab, University of Michigan Medical School",Literature Author,1,714,714.0,0.0
+Novartis Institutes for BioMedical Research,Other,1,2,2.0,0.0
+"Neumann Lab, Biomedicine Discovery Institute, Monash University",Other,1,700,700.0,0.0
+Pharmacoinformatics Research Group Wien,Literature Author,1,12,12.0,0.0
+"Parasite Biology Lab, Institute for Biomedicine and Glycomics",Literature Author,1,2451,2451.0,0.0
+"Peterson Lab, Genentech",Literature Author,1,158,158.0,0.0
+"Salvino Lab, The Wistar Institute",Other,1,5,5.0,0.0
+UTHSCSA,Other,1,12,12.0,0.0
+University of Iowa High-Throughput Screening Core (UIHTS),Other,1,2640,2640.0,0.0
+UCLA Molecular Screening Shared Resource,Molecular Libraries Screening Center Network,1,1395,1395.0,0.0
+UCSF-DeRisi Lab,Other,1,1,1.0,0.0
+"Taunton Lab, Cellular Molecular Pharmacology, UCSF",Literature Author,1,2,2.0,0.0
+"TB Discovery Research, Infectious Disease Research Institute",Other,1,1105,1105.0,0.0
+"ten Dijke Lab, Leiden University Medical Center",Literature Extracted,1,70,70.0,0.0
+The Genomics Institute of the Novartis Research Foundation (GNF),Literature Author,1,33364,33364.0,0.0
+"Wald Lab, School of Medicine, Case Western Reserve University",Other,1,799,799.0,0.0
+VTT Technical Research Centre of Finland (CSMA),Other,1,1380,1380.0,0.0
+Vander Kooi Lab UKY,Literature Author,1,446,446.0,0.0
+"VanderVen Lab, College of Veterinary Medicine, Cornell University",Other,1,6225,6225.0,0.0
+"Xiaojiang Lab, Kunming Institute of Botany, CAS",Other,1,10,10.0,0.0
+WashU High Throughput Screening Center,Other,1,476,476.0,0.0
+"Yang Lab, CAS-MPG Partner Institute for Computational Biology, Shanghai Institute of Nutrition and Health, Shanghai Institutes for Biological Sciences, Chinese Academy of Sciences",Other,1,18041,18041.0,0.0
+"Yan Lab, Georgia Cancer Center, Augusta University",Other,1,2017,2017.0,0.0

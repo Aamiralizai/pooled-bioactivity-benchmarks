@@ -1,0 +1,26 @@
+organism,excess_study_test_fraction,scaffold_minus_study_auc
+Acinetobacter baumannii,0.0067,0.0964
+Aspergillus fumigatus,0.0249,0.1595
+Bacillus subtilis,0.0046,0.0887
+Candida albicans,0.0145,0.0889
+Candida parapsilosis,0.0292,0.0382
+Candida tropicalis,0.0062,0.0648
+Cryptococcus neoformans,0.0188,0.1
+Enterobacter cloacae,0.0406,0.0434
+Enterococcus faecalis,0.0188,0.0752
+Enterococcus faecium,0.0198,0.1296
+Escherichia coli,0.0249,0.0449
+Haemophilus influenzae,0.0369,0.0778
+Klebsiella pneumoniae,0.0255,0.0688
+Leishmania donovani,0.0156,0.1265
+Leishmania infantum,0.0583,0.1627
+Mycobacterium avium,0.0473,0.0801
+Mycobacterium tuberculosis,0.0253,0.0983
+Plasmodium falciparum,0.0314,0.0468
+Pseudomonas aeruginosa,0.0318,0.0517
+Staphylococcus aureus,0.0249,0.0614
+Streptococcus pneumoniae,0.0349,0.0565
+Streptococcus pyogenes,0.0416,0.0685
+Toxoplasma gondii,0.0828,0.059
+Trypanosoma brucei,-0.0083,0.1582
+Trypanosoma cruzi,0.0563,0.0843

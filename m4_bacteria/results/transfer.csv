@@ -1,0 +1,211 @@
+target,target_clade,pool,pool_clade,same_clade,rep,roc,delta
+Enterococcus faecium,Firmicutes,(none),-,,0,0.6794805194805195,0.0
+Enterococcus faecium,Firmicutes,Acinetobacter baumannii,Gammaproteobacteria,False,0,0.758961038961039,0.07948051948051948
+Enterococcus faecium,Firmicutes,Enterococcus faecalis,Firmicutes,True,0,0.8051948051948052,0.12571428571428578
+Enterococcus faecium,Firmicutes,Escherichia coli,Gammaproteobacteria,False,0,0.758961038961039,0.07948051948051948
+Enterococcus faecium,Firmicutes,Klebsiella pneumoniae,Gammaproteobacteria,False,0,0.7350649350649351,0.055584415584415625
+Enterococcus faecium,Firmicutes,Mycobacterium tuberculosis,Actinobacteria,False,0,0.732987012987013,0.0535064935064935
+Enterococcus faecium,Firmicutes,Staphylococcus aureus,Firmicutes,True,0,0.7516883116883116,0.07220779220779217
+Enterococcus faecium,Firmicutes,(none),-,,1,0.7689954105048445,0.0
+Enterococcus faecium,Firmicutes,Acinetobacter baumannii,Gammaproteobacteria,False,1,0.807751147373789,0.0387557368689444
+Enterococcus faecium,Firmicutes,Enterococcus faecalis,Firmicutes,True,1,0.8077511473737888,0.03875573686894429
+Enterococcus faecium,Firmicutes,Escherichia coli,Gammaproteobacteria,False,1,0.7797042325344212,0.010708822029576681
+Enterococcus faecium,Firmicutes,Klebsiella pneumoniae,Gammaproteobacteria,False,1,0.7613462519122897,-0.007649158592554883
+Enterococcus faecium,Firmicutes,Mycobacterium tuberculosis,Actinobacteria,False,1,0.8199898011218767,0.05099439061703215
+Enterococcus faecium,Firmicutes,Staphylococcus aureus,Firmicutes,True,1,0.7429882712901582,-0.026007139214686337
+Enterococcus faecium,Firmicutes,(none),-,,2,0.7129446640316206,0.0
+Enterococcus faecium,Firmicutes,Acinetobacter baumannii,Gammaproteobacteria,False,2,0.7238142292490118,0.010869565217391242
+Enterococcus faecium,Firmicutes,Enterococcus faecalis,Firmicutes,True,2,0.8097826086956522,0.09683794466403162
+Enterococcus faecium,Firmicutes,Escherichia coli,Gammaproteobacteria,False,2,0.7119565217391305,-0.0009881422924901129
+Enterococcus faecium,Firmicutes,Klebsiella pneumoniae,Gammaproteobacteria,False,2,0.7504940711462451,0.03754940711462451
+Enterococcus faecium,Firmicutes,Mycobacterium tuberculosis,Actinobacteria,False,2,0.7208498023715415,0.007905138339920903
+Enterococcus faecium,Firmicutes,Staphylococcus aureus,Firmicutes,True,2,0.7238142292490118,0.010869565217391242
+Enterococcus faecium,Firmicutes,(none),-,,3,0.6375308641975309,0.0
+Enterococcus faecium,Firmicutes,Acinetobacter baumannii,Gammaproteobacteria,False,3,0.7076543209876544,0.07012345679012344
+Enterococcus faecium,Firmicutes,Enterococcus faecalis,Firmicutes,True,3,0.8009876543209875,0.1634567901234566
+Enterococcus faecium,Firmicutes,Escherichia coli,Gammaproteobacteria,False,3,0.7288888888888888,0.0913580246913579
+Enterococcus faecium,Firmicutes,Klebsiella pneumoniae,Gammaproteobacteria,False,3,0.762962962962963,0.12543209876543204
+Enterococcus faecium,Firmicutes,Mycobacterium tuberculosis,Actinobacteria,False,3,0.7066666666666666,0.06913580246913564
+Enterococcus faecium,Firmicutes,Staphylococcus aureus,Firmicutes,True,3,0.8148148148148148,0.17728395061728386
+Enterococcus faecium,Firmicutes,(none),-,,4,0.7446490791438526,0.0
+Enterococcus faecium,Firmicutes,Acinetobacter baumannii,Gammaproteobacteria,False,4,0.7839721254355401,0.03932304629168748
+Enterococcus faecium,Firmicutes,Enterococcus faecalis,Firmicutes,True,4,0.8581383773021404,0.11348929815828779
+Enterococcus faecium,Firmicutes,Escherichia coli,Gammaproteobacteria,False,4,0.7784967645594822,0.03384768541562966
+Enterococcus faecium,Firmicutes,Klebsiella pneumoniae,Gammaproteobacteria,False,4,0.7969138875062219,0.05226480836236935
+Enterococcus faecium,Firmicutes,Mycobacterium tuberculosis,Actinobacteria,False,4,0.8003982080637133,0.055749128919860724
+Enterococcus faecium,Firmicutes,Staphylococcus aureus,Firmicutes,True,4,0.8317570930811349,0.08710801393728229
+Enterococcus faecium,Firmicutes,(none),-,,5,0.7914979757085021,0.0
+Enterococcus faecium,Firmicutes,Acinetobacter baumannii,Gammaproteobacteria,False,5,0.7322874493927126,-0.05921052631578949
+Enterococcus faecium,Firmicutes,Enterococcus faecalis,Firmicutes,True,5,0.7884615384615384,-0.0030364372469636747
+Enterococcus faecium,Firmicutes,Escherichia coli,Gammaproteobacteria,False,5,0.7763157894736843,-0.015182186234817818
+Enterococcus faecium,Firmicutes,Klebsiella pneumoniae,Gammaproteobacteria,False,5,0.785425101214575,-0.006072874493927127
+Enterococcus faecium,Firmicutes,Mycobacterium tuberculosis,Actinobacteria,False,5,0.7586032388663967,-0.03289473684210542
+Enterococcus faecium,Firmicutes,Staphylococcus aureus,Firmicutes,True,5,0.8157894736842105,0.024291497975708398
+Enterococcus faecium,Firmicutes,(none),-,,6,0.7773379515091539,0.0
+Enterococcus faecium,Firmicutes,Acinetobacter baumannii,Gammaproteobacteria,False,6,0.7511133102424542,-0.026224641266699655
+Enterococcus faecium,Firmicutes,Enterococcus faecalis,Firmicutes,True,6,0.7689262741217219,-0.008411677387431982
+Enterococcus faecium,Firmicutes,Escherichia coli,Gammaproteobacteria,False,6,0.7263730826323602,-0.050964868876793634
+Enterococcus faecium,Firmicutes,Klebsiella pneumoniae,Gammaproteobacteria,False,6,0.7486392874814448,-0.028698664027709042
+Enterococcus faecium,Firmicutes,Mycobacterium tuberculosis,Actinobacteria,False,6,0.8035625927758535,0.026224641266699655
+Enterococcus faecium,Firmicutes,Staphylococcus aureus,Firmicutes,True,6,0.7461652647204354,-0.03117268678871843
+Enterococcus faecium,Firmicutes,(none),-,,7,0.676923076923077,0.0
+Enterococcus faecium,Firmicutes,Acinetobacter baumannii,Gammaproteobacteria,False,7,0.7221153846153846,0.04519230769230764
+Enterococcus faecium,Firmicutes,Enterococcus faecalis,Firmicutes,True,7,0.7682692307692308,0.09134615384615385
+Enterococcus faecium,Firmicutes,Escherichia coli,Gammaproteobacteria,False,7,0.7043269230769231,0.027403846153846168
+Enterococcus faecium,Firmicutes,Klebsiella pneumoniae,Gammaproteobacteria,False,7,0.73125,0.054326923076922995
+Enterococcus faecium,Firmicutes,Mycobacterium tuberculosis,Actinobacteria,False,7,0.7014423076923076,0.024519230769230682
+Enterococcus faecium,Firmicutes,Staphylococcus aureus,Firmicutes,True,7,0.7913461538461538,0.11442307692307685
+Enterococcus faecium,Firmicutes,(none),-,,8,0.7200000000000001,0.0
+Enterococcus faecium,Firmicutes,Acinetobacter baumannii,Gammaproteobacteria,False,8,0.7060000000000001,-0.014000000000000012
+Enterococcus faecium,Firmicutes,Enterococcus faecalis,Firmicutes,True,8,0.7695,0.04949999999999988
+Enterococcus faecium,Firmicutes,Escherichia coli,Gammaproteobacteria,False,8,0.721,0.0009999999999998899
+Enterococcus faecium,Firmicutes,Klebsiella pneumoniae,Gammaproteobacteria,False,8,0.7294999999999999,0.009499999999999842
+Enterococcus faecium,Firmicutes,Mycobacterium tuberculosis,Actinobacteria,False,8,0.7300000000000001,0.010000000000000009
+Enterococcus faecium,Firmicutes,Staphylococcus aureus,Firmicutes,True,8,0.77,0.04999999999999993
+Enterococcus faecium,Firmicutes,(none),-,,9,0.6892911010558069,0.0
+Enterococcus faecium,Firmicutes,Acinetobacter baumannii,Gammaproteobacteria,False,9,0.799396681749623,0.11010558069381604
+Enterococcus faecium,Firmicutes,Enterococcus faecalis,Firmicutes,True,9,0.8129713423831071,0.12368024132730016
+Enterococcus faecium,Firmicutes,Escherichia coli,Gammaproteobacteria,False,9,0.7285067873303168,0.03921568627450989
+Enterococcus faecium,Firmicutes,Klebsiella pneumoniae,Gammaproteobacteria,False,9,0.7812971342383108,0.09200603318250389
+Enterococcus faecium,Firmicutes,Mycobacterium tuberculosis,Actinobacteria,False,9,0.7078934137757668,0.018602312719959824
+Enterococcus faecium,Firmicutes,Staphylococcus aureus,Firmicutes,True,9,0.759175465057818,0.06988436400201103
+Acinetobacter baumannii,Gammaproteobacteria,(none),-,,0,0.830781627719581,0.0
+Acinetobacter baumannii,Gammaproteobacteria,Enterococcus faecalis,Firmicutes,False,0,0.8533440773569702,0.02256244963738918
+Acinetobacter baumannii,Gammaproteobacteria,Escherichia coli,Gammaproteobacteria,True,0,0.8340048348106366,0.003223207091055613
+Acinetobacter baumannii,Gammaproteobacteria,Klebsiella pneumoniae,Gammaproteobacteria,True,0,0.8009669621273167,-0.02981466559226431
+Acinetobacter baumannii,Gammaproteobacteria,Mycobacterium tuberculosis,Actinobacteria,False,0,0.8058017727639001,-0.02497985495568089
+Acinetobacter baumannii,Gammaproteobacteria,Staphylococcus aureus,Firmicutes,False,0,0.821917808219178,-0.008863819500402936
+Acinetobacter baumannii,Gammaproteobacteria,Enterococcus faecium,Firmicutes,False,0,0.8751007252215954,0.04431909750201446
+Acinetobacter baumannii,Gammaproteobacteria,(none),-,,1,0.7363699102829537,0.0
+Acinetobacter baumannii,Gammaproteobacteria,Enterococcus faecalis,Firmicutes,False,1,0.6942719116632161,-0.04209799861973762
+Acinetobacter baumannii,Gammaproteobacteria,Escherichia coli,Gammaproteobacteria,True,1,0.6597653554175293,-0.07660455486542439
+Acinetobacter baumannii,Gammaproteobacteria,Klebsiella pneumoniae,Gammaproteobacteria,True,1,0.7211870255348516,-0.015182884748102143
+Acinetobacter baumannii,Gammaproteobacteria,Mycobacterium tuberculosis,Actinobacteria,False,1,0.5824706694271912,-0.15389924085576256
+Acinetobacter baumannii,Gammaproteobacteria,Staphylococcus aureus,Firmicutes,False,1,0.7135955831608005,-0.022774327122153215
+Acinetobacter baumannii,Gammaproteobacteria,Enterococcus faecium,Firmicutes,False,1,0.6680469289164942,-0.06832298136645953
+Acinetobacter baumannii,Gammaproteobacteria,(none),-,,2,0.8487768717568569,0.0
+Acinetobacter baumannii,Gammaproteobacteria,Enterococcus faecalis,Firmicutes,False,2,0.9058561897702001,0.057079318013343205
+Acinetobacter baumannii,Gammaproteobacteria,Escherichia coli,Gammaproteobacteria,True,2,0.8628613787991104,0.014084507042253502
+Acinetobacter baumannii,Gammaproteobacteria,Klebsiella pneumoniae,Gammaproteobacteria,True,2,0.832468495181616,-0.016308376575240868
+Acinetobacter baumannii,Gammaproteobacteria,Mycobacterium tuberculosis,Actinobacteria,False,2,0.7368421052631579,-0.11193476649369904
+Acinetobacter baumannii,Gammaproteobacteria,Staphylococcus aureus,Firmicutes,False,2,0.8754633061527057,0.026686434395848835
+Acinetobacter baumannii,Gammaproteobacteria,Enterococcus faecium,Firmicutes,False,2,0.8813936249073387,0.03261675315048185
+Acinetobacter baumannii,Gammaproteobacteria,(none),-,,3,0.7733957219251337,0.0
+Acinetobacter baumannii,Gammaproteobacteria,Enterococcus faecalis,Firmicutes,False,3,0.7613636363636365,-0.012032085561497263
+Acinetobacter baumannii,Gammaproteobacteria,Escherichia coli,Gammaproteobacteria,True,3,0.8201871657754011,0.046791443850267345
+Acinetobacter baumannii,Gammaproteobacteria,Klebsiella pneumoniae,Gammaproteobacteria,True,3,0.7774064171122995,0.004010695187165791
+Acinetobacter baumannii,Gammaproteobacteria,Mycobacterium tuberculosis,Actinobacteria,False,3,0.7901069518716578,0.016711229946524075
+Acinetobacter baumannii,Gammaproteobacteria,Staphylococcus aureus,Firmicutes,False,3,0.8088235294117647,0.03542780748663099
+Acinetobacter baumannii,Gammaproteobacteria,Enterococcus faecium,Firmicutes,False,3,0.7667112299465241,-0.006684491978609652
+Acinetobacter baumannii,Gammaproteobacteria,(none),-,,4,0.7345679012345679,0.0
+Acinetobacter baumannii,Gammaproteobacteria,Enterococcus faecalis,Firmicutes,False,4,0.786302175191064,0.0517342739564961
+Acinetobacter baumannii,Gammaproteobacteria,Escherichia coli,Gammaproteobacteria,True,4,0.7833627278071722,0.048794826572604255
+Acinetobacter baumannii,Gammaproteobacteria,Klebsiella pneumoniae,Gammaproteobacteria,True,4,0.7351557907113463,0.0005878894767783471
+Acinetobacter baumannii,Gammaproteobacteria,Mycobacterium tuberculosis,Actinobacteria,False,4,0.718694885361552,-0.015873015873015928
+Acinetobacter baumannii,Gammaproteobacteria,Staphylococcus aureus,Firmicutes,False,4,0.7627865961199295,0.02821869488536155
+Acinetobacter baumannii,Gammaproteobacteria,Enterococcus faecium,Firmicutes,False,4,0.7592592592592592,0.024691358024691246
+Acinetobacter baumannii,Gammaproteobacteria,(none),-,,5,0.6889605157131345,0.0
+Acinetobacter baumannii,Gammaproteobacteria,Enterococcus faecalis,Firmicutes,False,5,0.7082997582594681,0.019339242546333568
+Acinetobacter baumannii,Gammaproteobacteria,Escherichia coli,Gammaproteobacteria,True,5,0.7002417405318292,0.011281224818694646
+Acinetobacter baumannii,Gammaproteobacteria,Klebsiella pneumoniae,Gammaproteobacteria,True,5,0.734085414987913,0.045124899274778474
+Acinetobacter baumannii,Gammaproteobacteria,Mycobacterium tuberculosis,Actinobacteria,False,5,0.6019339242546333,-0.08702659145850122
+Acinetobacter baumannii,Gammaproteobacteria,Staphylococcus aureus,Firmicutes,False,5,0.5519742143432715,-0.136986301369863
+Acinetobacter baumannii,Gammaproteobacteria,Enterococcus faecium,Firmicutes,False,5,0.8025785656728445,0.11361804995970992
+Acinetobacter baumannii,Gammaproteobacteria,(none),-,,6,0.7168272794662712,0.0
+Acinetobacter baumannii,Gammaproteobacteria,Enterococcus faecalis,Firmicutes,False,6,0.8443291326908822,0.12750185322461094
+Acinetobacter baumannii,Gammaproteobacteria,Escherichia coli,Gammaproteobacteria,True,6,0.7590808005930318,0.04225352112676062
+Acinetobacter baumannii,Gammaproteobacteria,Klebsiella pneumoniae,Gammaproteobacteria,True,6,0.8065233506300964,0.08969607116382516
+Acinetobacter baumannii,Gammaproteobacteria,Mycobacterium tuberculosis,Actinobacteria,False,6,0.6945885841363973,-0.02223869532987388
+Acinetobacter baumannii,Gammaproteobacteria,Staphylococcus aureus,Firmicutes,False,6,0.7131208302446257,-0.003706449221645536
+Acinetobacter baumannii,Gammaproteobacteria,Enterococcus faecium,Firmicutes,False,6,0.8695329873980726,0.15270570793180138
+Acinetobacter baumannii,Gammaproteobacteria,(none),-,,7,0.7026591458501208,0.0
+Acinetobacter baumannii,Gammaproteobacteria,Enterococcus faecalis,Firmicutes,False,7,0.75825946817083,0.05560032232070922
+Acinetobacter baumannii,Gammaproteobacteria,Escherichia coli,Gammaproteobacteria,True,7,0.7485898468976631,0.045930701047542266
+Acinetobacter baumannii,Gammaproteobacteria,Klebsiella pneumoniae,Gammaproteobacteria,True,7,0.7268331990330378,0.024174053182916988
+Acinetobacter baumannii,Gammaproteobacteria,Mycobacterium tuberculosis,Actinobacteria,False,7,0.6099919419822724,-0.09266720386784844
+Acinetobacter baumannii,Gammaproteobacteria,Staphylococcus aureus,Firmicutes,False,7,0.750201450443191,0.047542304593070184
+Acinetobacter baumannii,Gammaproteobacteria,Enterococcus faecium,Firmicutes,False,7,0.7590652699435939,0.05640612409347312
+Acinetobacter baumannii,Gammaproteobacteria,(none),-,,8,0.6731283422459893,0.0
+Acinetobacter baumannii,Gammaproteobacteria,Enterococcus faecalis,Firmicutes,False,8,0.7486631016042781,0.0755347593582888
+Acinetobacter baumannii,Gammaproteobacteria,Escherichia coli,Gammaproteobacteria,True,8,0.7700534759358288,0.09692513368983957
+Acinetobacter baumannii,Gammaproteobacteria,Klebsiella pneumoniae,Gammaproteobacteria,True,8,0.8262032085561497,0.15307486631016043
+Acinetobacter baumannii,Gammaproteobacteria,Mycobacterium tuberculosis,Actinobacteria,False,8,0.6731283422459894,1.1102230246251565e-16
+Acinetobacter baumannii,Gammaproteobacteria,Staphylococcus aureus,Firmicutes,False,8,0.6985294117647058,0.025401069518716568
+Acinetobacter baumannii,Gammaproteobacteria,Enterococcus faecium,Firmicutes,False,8,0.767379679144385,0.09425133689839571
+Acinetobacter baumannii,Gammaproteobacteria,(none),-,,9,0.7784045124899275,0.0
+Acinetobacter baumannii,Gammaproteobacteria,Enterococcus faecalis,Firmicutes,False,9,0.7485898468976633,-0.0298146655922642
+Acinetobacter baumannii,Gammaproteobacteria,Escherichia coli,Gammaproteobacteria,True,9,0.7389202256244963,-0.03948428686543115
+Acinetobacter baumannii,Gammaproteobacteria,Klebsiella pneumoniae,Gammaproteobacteria,True,9,0.8025785656728445,0.024174053182916988
+Acinetobacter baumannii,Gammaproteobacteria,Mycobacterium tuberculosis,Actinobacteria,False,9,0.6736502820306205,-0.10475423045930699
+Acinetobacter baumannii,Gammaproteobacteria,Staphylococcus aureus,Firmicutes,False,9,0.7550362610797744,-0.023368251410153085
+Acinetobacter baumannii,Gammaproteobacteria,Enterococcus faecium,Firmicutes,False,9,0.7155519742143432,-0.06285253827558424
+Mycobacterium tuberculosis,Actinobacteria,(none),-,,0,0.5802469135802469,0.0
+Mycobacterium tuberculosis,Actinobacteria,Acinetobacter baumannii,Gammaproteobacteria,False,0,0.6554967666078777,0.07524985302763076
+Mycobacterium tuberculosis,Actinobacteria,Enterococcus faecalis,Firmicutes,False,0,0.5667254556143445,-0.013521457965902428
+Mycobacterium tuberculosis,Actinobacteria,Escherichia coli,Gammaproteobacteria,False,0,0.5878894767783657,0.007642563198118735
+Mycobacterium tuberculosis,Actinobacteria,Klebsiella pneumoniae,Gammaproteobacteria,False,0,0.6519694297472075,0.07172251616696057
+Mycobacterium tuberculosis,Actinobacteria,Staphylococcus aureus,Firmicutes,False,0,0.5737801293356849,-0.0064667842445620405
+Mycobacterium tuberculosis,Actinobacteria,Enterococcus faecium,Firmicutes,False,0,0.569077013521458,-0.011169900058788929
+Mycobacterium tuberculosis,Actinobacteria,(none),-,,1,0.6012931034482758,0.0
+Mycobacterium tuberculosis,Actinobacteria,Acinetobacter baumannii,Gammaproteobacteria,False,1,0.6481681034482758,0.046875
+Mycobacterium tuberculosis,Actinobacteria,Enterococcus faecalis,Firmicutes,False,1,0.6201508620689655,0.018857758620689724
+Mycobacterium tuberculosis,Actinobacteria,Escherichia coli,Gammaproteobacteria,False,1,0.6632543103448275,0.06196120689655171
+Mycobacterium tuberculosis,Actinobacteria,Klebsiella pneumoniae,Gammaproteobacteria,False,1,0.6530172413793104,0.051724137931034586
+Mycobacterium tuberculosis,Actinobacteria,Staphylococcus aureus,Firmicutes,False,1,0.6697198275862069,0.06842672413793105
+Mycobacterium tuberculosis,Actinobacteria,Enterococcus faecium,Firmicutes,False,1,0.6287715517241379,0.0274784482758621
+Mycobacterium tuberculosis,Actinobacteria,(none),-,,2,0.5667067307692307,0.0
+Mycobacterium tuberculosis,Actinobacteria,Acinetobacter baumannii,Gammaproteobacteria,False,2,0.6388221153846154,0.07211538461538469
+Mycobacterium tuberculosis,Actinobacteria,Enterococcus faecalis,Firmicutes,False,2,0.6947115384615384,0.1280048076923077
+Mycobacterium tuberculosis,Actinobacteria,Escherichia coli,Gammaproteobacteria,False,2,0.6388221153846154,0.07211538461538469
+Mycobacterium tuberculosis,Actinobacteria,Klebsiella pneumoniae,Gammaproteobacteria,False,2,0.6141826923076923,0.047475961538461564
+Mycobacterium tuberculosis,Actinobacteria,Staphylococcus aureus,Firmicutes,False,2,0.703125,0.13641826923076927
+Mycobacterium tuberculosis,Actinobacteria,Enterococcus faecium,Firmicutes,False,2,0.7566105769230769,0.18990384615384615
+Mycobacterium tuberculosis,Actinobacteria,(none),-,,3,0.5858294930875576,0.0
+Mycobacterium tuberculosis,Actinobacteria,Acinetobacter baumannii,Gammaproteobacteria,False,3,0.7096774193548387,0.12384792626728114
+Mycobacterium tuberculosis,Actinobacteria,Enterococcus faecalis,Firmicutes,False,3,0.738479262672811,0.15264976958525345
+Mycobacterium tuberculosis,Actinobacteria,Escherichia coli,Gammaproteobacteria,False,3,0.7223502304147466,0.13652073732718895
+Mycobacterium tuberculosis,Actinobacteria,Klebsiella pneumoniae,Gammaproteobacteria,False,3,0.744815668202765,0.1589861751152074
+Mycobacterium tuberculosis,Actinobacteria,Staphylococcus aureus,Firmicutes,False,3,0.7177419354838709,0.13191244239631328
+Mycobacterium tuberculosis,Actinobacteria,Enterococcus faecium,Firmicutes,False,3,0.706221198156682,0.12039170506912444
+Mycobacterium tuberculosis,Actinobacteria,(none),-,,4,0.6576289207868156,0.0
+Mycobacterium tuberculosis,Actinobacteria,Acinetobacter baumannii,Gammaproteobacteria,False,4,0.698032961190856,0.04040404040404044
+Mycobacterium tuberculosis,Actinobacteria,Enterococcus faecalis,Firmicutes,False,4,0.7565124933545986,0.09888357256778302
+Mycobacterium tuberculosis,Actinobacteria,Escherichia coli,Gammaproteobacteria,False,4,0.735778841041999,0.07814992025518341
+Mycobacterium tuberculosis,Actinobacteria,Klebsiella pneumoniae,Gammaproteobacteria,False,4,0.6661350345560871,0.008506113769271573
+Mycobacterium tuberculosis,Actinobacteria,Staphylococcus aureus,Firmicutes,False,4,0.745879851143009,0.08825093035619347
+Mycobacterium tuberculosis,Actinobacteria,Enterococcus faecium,Firmicutes,False,4,0.7097288676236044,0.05209994683678887
+Mycobacterium tuberculosis,Actinobacteria,(none),-,,5,0.7021889400921659,0.0
+Mycobacterium tuberculosis,Actinobacteria,Acinetobacter baumannii,Gammaproteobacteria,False,5,0.771889400921659,0.0697004608294931
+Mycobacterium tuberculosis,Actinobacteria,Enterococcus faecalis,Firmicutes,False,5,0.824884792626728,0.12269585253456206
+Mycobacterium tuberculosis,Actinobacteria,Escherichia coli,Gammaproteobacteria,False,5,0.7021889400921659,0.0
+Mycobacterium tuberculosis,Actinobacteria,Klebsiella pneumoniae,Gammaproteobacteria,False,5,0.8271889400921659,0.125
+Mycobacterium tuberculosis,Actinobacteria,Staphylococcus aureus,Firmicutes,False,5,0.7920506912442397,0.08986175115207373
+Mycobacterium tuberculosis,Actinobacteria,Enterococcus faecium,Firmicutes,False,5,0.7707373271889401,0.06854838709677413
+Mycobacterium tuberculosis,Actinobacteria,(none),-,,6,0.5805422647527911,0.0
+Mycobacterium tuberculosis,Actinobacteria,Acinetobacter baumannii,Gammaproteobacteria,False,6,0.6103136629452419,0.029771398192450782
+Mycobacterium tuberculosis,Actinobacteria,Enterococcus faecalis,Firmicutes,False,6,0.686868686868687,0.10632642211589582
+Mycobacterium tuberculosis,Actinobacteria,Escherichia coli,Gammaproteobacteria,False,6,0.6555023923444976,0.07496012759170645
+Mycobacterium tuberculosis,Actinobacteria,Klebsiella pneumoniae,Gammaproteobacteria,False,6,0.6140350877192983,0.03349282296650713
+Mycobacterium tuberculosis,Actinobacteria,Staphylococcus aureus,Firmicutes,False,6,0.6783625730994152,0.09782030834662403
+Mycobacterium tuberculosis,Actinobacteria,Enterococcus faecium,Firmicutes,False,6,0.7017543859649122,0.1212121212121211
+Mycobacterium tuberculosis,Actinobacteria,(none),-,,7,0.5596382136800452,0.0
+Mycobacterium tuberculosis,Actinobacteria,Acinetobacter baumannii,Gammaproteobacteria,False,7,0.686263425664217,0.12662521198417187
+Mycobacterium tuberculosis,Actinobacteria,Enterococcus faecalis,Firmicutes,False,7,0.6970039570378745,0.13736574335782936
+Mycobacterium tuberculosis,Actinobacteria,Escherichia coli,Gammaproteobacteria,False,7,0.7360090446579989,0.1763708309779537
+Mycobacterium tuberculosis,Actinobacteria,Klebsiella pneumoniae,Gammaproteobacteria,False,7,0.6924816280384398,0.13284341435839464
+Mycobacterium tuberculosis,Actinobacteria,Staphylococcus aureus,Firmicutes,False,7,0.637648388920294,0.07801017524024878
+Mycobacterium tuberculosis,Actinobacteria,Enterococcus faecium,Firmicutes,False,7,0.7162238552854719,0.15658564160542676
+Mycobacterium tuberculosis,Actinobacteria,(none),-,,8,0.6716666666666666,0.0
+Mycobacterium tuberculosis,Actinobacteria,Acinetobacter baumannii,Gammaproteobacteria,False,8,0.7183333333333334,0.046666666666666745
+Mycobacterium tuberculosis,Actinobacteria,Enterococcus faecalis,Firmicutes,False,8,0.6538888888888889,-0.01777777777777778
+Mycobacterium tuberculosis,Actinobacteria,Escherichia coli,Gammaproteobacteria,False,8,0.6905555555555556,0.018888888888888955
+Mycobacterium tuberculosis,Actinobacteria,Klebsiella pneumoniae,Gammaproteobacteria,False,8,0.5638888888888889,-0.10777777777777775
+Mycobacterium tuberculosis,Actinobacteria,Staphylococcus aureus,Firmicutes,False,8,0.7227777777777779,0.05111111111111122
+Mycobacterium tuberculosis,Actinobacteria,Enterococcus faecium,Firmicutes,False,8,0.6972222222222222,0.025555555555555554
+Mycobacterium tuberculosis,Actinobacteria,(none),-,,9,0.6066810344827587,0.0
+Mycobacterium tuberculosis,Actinobacteria,Acinetobacter baumannii,Gammaproteobacteria,False,9,0.7661637931034483,0.1594827586206896
+Mycobacterium tuberculosis,Actinobacteria,Enterococcus faecalis,Firmicutes,False,9,0.6955818965517241,0.08890086206896541
+Mycobacterium tuberculosis,Actinobacteria,Escherichia coli,Gammaproteobacteria,False,9,0.7230603448275862,0.11637931034482751
+Mycobacterium tuberculosis,Actinobacteria,Klebsiella pneumoniae,Gammaproteobacteria,False,9,0.6837284482758621,0.07704741379310343
+Mycobacterium tuberculosis,Actinobacteria,Staphylococcus aureus,Firmicutes,False,9,0.6821120689655172,0.07543103448275856
+Mycobacterium tuberculosis,Actinobacteria,Enterococcus faecium,Firmicutes,False,9,0.6869612068965517,0.08028017241379304
